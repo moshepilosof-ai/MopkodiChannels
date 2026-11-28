@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fgerman-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fgerman-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294736",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294860",
    "plot": "",
-   "updated": "2026-11-28 13:56",
+   "updated": "2026-11-29 00:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר ליגה גרמנית: ורדר ברמן – בורוסיה מנשנגלדבאך 3:3",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294736",
+       "name": "תקציר: שטוטגרט – פרנקפורט 2:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294860",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122666/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2008804/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: שער של פולקרוג בתוספת הזמן העניק לורדר ברמן נקודה יקרה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294736",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122322/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/german-league/video/1985835/",
-       "season": ""
-      },
-      {
-       "name": "צפו: אוליסה כבש ובישל, באיירן מינכן ניצחה 1:3 את פרייבורג בסגל חסר",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1290447",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4113324/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/1981247/",
        "season": ""
       }
      ]

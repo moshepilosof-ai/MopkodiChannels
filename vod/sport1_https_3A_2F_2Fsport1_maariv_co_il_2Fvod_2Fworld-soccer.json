@@ -6,16 +6,66 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294738",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294860",
    "plot": "",
-   "updated": "2026-11-28 13:56",
+   "updated": "2026-11-29 00:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר ליגה אנגלית: נוטינגהאם פורסט – צ'לסי 2:3",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294738",
+       "name": "תקציר: שטוטגרט – פרנקפורט 2:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294860",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122666/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2008804/",
+       "season": ""
+      },
+      {
+       "name": "צפו: אסטון וילה סיימה ב-2:2 מול איפסוויץ' והמשיכה ברצף ללא ניצחון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294854",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122669/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2008785/",
+       "season": ""
+      },
+      {
+       "name": "צפו: לאציו ניצחה 1:2 את טורינו ושמרה על הפסגה בסרייה A",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294825",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122621/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/serie-a/video/2008722/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מנצ'סטר יונייטד הושפלה באולד טראפורד, עלולה לרדת למקום האחרון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294811",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122523/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2008518/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: מנצ'סטר יונייטד הושפלה 4:0 על ידי ברנטפורד באולד טראפורד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294807",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122495/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2008468/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: צ'לסי נכנעה 3:2 לנוטינגהאם פורסט ורשמה הפסד שלישי ברציפות",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294738",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122323/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -51,56 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/europa-league/video/2007451/",
-       "season": ""
-      },
-      {
-       "name": "צפו: 10 דקות לחלאילי, קריסטל פאלאס רשמה מהפך דרמטי ו-1:2 על סוסיאדד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294656",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122220/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/2007447/",
-       "season": ""
-      },
-      {
-       "name": "צפו: יובנטוס הפכה פיגור מוקדם ל-1:4 גדול על אומוניה ניקוסיה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294675",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122222/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/2007438/",
-       "season": ""
-      },
-      {
-       "name": "צפו: מילאן חזרה מפיגור 2:0 ל-2:4 מטורף על אולימפיאקוס בחוץ",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294639",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122219/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/2007431/",
-       "season": ""
-      },
-      {
-       "name": "מהומה ביציעי אוהדי בשיקטאש נגד הפועל באר שבע",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294643",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122196/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/video/2007164/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: ווסטהאם שוב אכזבה והפסידה 1:0 לפורטסמות', 69 דקות לסולומון",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1288877",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4121794/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2005846/",
        "season": ""
       }
      ]

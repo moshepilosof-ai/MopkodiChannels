@@ -6,16 +6,46 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294738",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294854",
    "plot": "",
-   "updated": "2026-11-28 13:56",
+   "updated": "2026-11-29 00:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר ליגה אנגלית: נוטינגהאם פורסט – צ'לסי 2:3",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294738",
+       "name": "תקציר: איפסוויץ – אסטון וילה 2:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294854",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122669/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2008785/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מנצ'סטר יונייטד הושפלה באולד טראפורד, עלולה לרדת למקום האחרון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294811",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122523/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2008518/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: מנצ'סטר יונייטד הושפלה 4:0 על ידי ברנטפורד באולד טראפורד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294807",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122495/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2008468/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: צ'לסי נכנעה 3:2 לנוטינגהאם פורסט ורשמה הפסד שלישי ברציפות",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294738",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122323/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -71,36 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2003832/",
-       "season": ""
-      },
-      {
-       "name": "צפו: ברייטון ספגה שני שערים מאוחרים והפסידה במפתיע להאל סיטי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294106",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4121227/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2003810/",
-       "season": ""
-      },
-      {
-       "name": "צפו: לידס השפילה את צ'לסי בסטמפורד ברידג' עם רביעייה מהדהדת",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1293949",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4120871/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2003248/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: ארסנל התקשתה וחילצה תיקו 2:2 מול ניוקאסל",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1293957",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4120939/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2003009/",
        "season": ""
       }
      ]

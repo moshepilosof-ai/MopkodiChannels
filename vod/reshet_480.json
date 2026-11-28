@@ -8,11 +8,21 @@
    "series_id": "480",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/be180a2ab5444b939f3a2bf20048b819/version/1/width/800/height/1200/quality/90",
    "plot": "תוכנית לייפסטייל נשית בתחומי הביוטי, הסטיילינג והטיפוח, כמו גם סוגיות שמעסיקות נשים ואימהות. מנחות התוכנית: סנדרה רינגלר, גליה תורן חן וד\"ר הדר ישראלי",
-   "updated": "2026-11-28 12:53",
+   "updated": "2026-11-28 23:56",
    "sub_categories": [
     {
      "name": "פרקים מלאים",
      "channels": [
+      {
+       "name": "מילון היופי - פרק 361 המלא",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8c78138a45854278b2ee30cda305066e/version/0/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_oo5c4p7l/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-11-28",
+       "plot": "",
+       "page": "",
+       "id": "--kaltura--1_oo5c4p7l===",
+       "season": "פרקים מלאים"
+      },
       {
        "name": "מילון היופי - פרק 360 המלא",
        "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8aa7f81f08bd43f7925104f45817b5d0/version/1/width/1280/height/720/quality/90",

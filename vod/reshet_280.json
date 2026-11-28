@@ -8,11 +8,21 @@
    "series_id": "280",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/27de40a62849461f852704b291dc0d4c/version/16/width/800/height/1200/quality/90",
    "plot": "מהדורת השבת של חדשות 13",
-   "updated": "2026-11-28 12:57",
+   "updated": "2026-11-29 00:00",
    "sub_categories": [
     {
      "name": "התוכניות המלאות",
      "channels": [
+      {
+       "name": "מהדורת השבת 28.11.26 - המהדורה המלאה",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d401a655d1964987b3cccfde04193e4a/version/1/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_tfbs8lel/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-11-28",
+       "plot": "",
+       "page": "",
+       "id": "--kaltura--1_tfbs8lel===",
+       "season": "התוכניות המלאות"
+      },
       {
        "name": "מהדורת השבת 21.11.26 - המהדורה המלאה",
        "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/88a4d92440734051b72e1dea7d70f187/version/2/width/1280/height/720/quality/90",
