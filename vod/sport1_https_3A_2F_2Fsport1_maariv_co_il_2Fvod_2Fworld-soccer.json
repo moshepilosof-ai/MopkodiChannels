@@ -6,16 +6,36 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294996",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295157",
    "plot": "",
-   "updated": "2026-11-30 18:13",
+   "updated": "2026-12-01 08:06",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר ליגה איטלקית: רומא – מונצה 0:4",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294996",
+       "name": "תקציר: לצ'ה – אטאלנטה 2:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295157",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123093/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/video/2010976/",
+       "season": ""
+      },
+      {
+       "name": "צפו: ראביו הקפיץ מעל השוער מ-25 מטרים וסידר למילאן ניצחון על קליארי",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295144",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123095/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/serie-a/video/2010859/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מאלן כבש, בישל ונפצע, רומא הביסה 0:4 את מונצה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294996",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122884/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -81,26 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2009781/",
-       "season": ""
-      },
-      {
-       "name": "צפו: ארסנל ומנצ'סטר סיטי נפרדו ב-2:2 מלהיב עם דרמת שיפוט",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294992",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122851/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2009736/",
-       "season": ""
-      },
-      {
-       "name": "צפו: הולאנד שבר בצורת, פרננדס העלה את סיטי ל-1:2 מול ארסנל",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294987",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122845/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2009704/",
        "season": ""
       }
      ]
