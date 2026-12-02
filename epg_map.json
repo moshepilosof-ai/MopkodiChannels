@@ -1,74 +1,565 @@
 {
   "_": "שם הערוץ ב-MopTV -> מקורות לוח שידורים מ-epgshare01.online (קובץ, מזהה ערוץ); הראשון שיש בו תוכניות קובע",
-  "kan 11": [["IL1", "ערוץ.11.כאן.שידור.חי.il"], ["IL1", "כאן.11.il"]],
-  "kan-11": [["IL1", "ערוץ.11.כאן.שידור.חי.il"], ["IL1", "כאן.11.il"]],
-  "keshet 12": [["IL1", "ערוץ.12.שידור.חי.il"], ["IL1", "קשת.il"]],
-  "keshet-12": [["IL1", "ערוץ.12.שידור.חי.il"], ["IL1", "קשת.il"]],
-  "reshet 13": [["IL1", "רשת.il"]],
-  "reshet-13": [["IL1", "רשת.il"]],
-  "channel 14": [["IL1", "ערוץ.14.שידור.חי.il"], ["IL1", "ערוץ.14.HD.il"]],
-  "channel 24": [["IL1", "ערוץ.24.בשידור.חי.il"]],
-  "Kneset 99": [["IL1", "ערוץ.הכנסת.il"]],
-  "kan edu 23": [["IL1", "כאן.חינוכית.il"]],
-  "Kan Educ.": [["IL1", "כאן.חינוכית.il"]],
-  "KAN 33": [["IL1", "מכאן.il"]],
-  "channel 9": [["IL1", "ערוץ.9.שידור.חי.il"], ["IL1", "ערוץ.9.il"]],
-  "VIVA Ins": [["IL1", "ויוה.איסטנבול.il"]],
-  "Sport 5": [["IL1", "ספורט.5.שידור.חי.il"]],
-  "i24NEWS English": [["IL1", "i24NEWS.ENGLISH.il"], ["US2", "i24.News.English.us2"]],
-  "i24NEWS English World": [["IL1", "i24NEWS.ENGLISH.il"], ["US2", "i24.News.English.us2"]],
-  "i24NEWS Arabic": [["IL1", "i24NEWS.ARABIC.il"], ["AE1", "I24.News.Arabic.ae"]],
-  "DW English": [["IL1", "DW.English.HD.il"]],
-  "CNN": [["US2", "CNN.HD.us2"], ["UK1", "CNN.uk"]],
-  "FOX": [["US2", "Fox.News.Channel.HD.us2"]],
-  "NBC": [["PLEX1", "plex.tv.NBC.News.NOW.plex"]],
-  "BLOOMBERG": [["US2", "Bloomberg.HD.us2"], ["UK1", "Bloomberg.HD.uk"]],
-  "France 24 English": [["AE1", "France.24.English.ae"]],
-  "TRT World": [["UK1", "TRT.World.uk"], ["UK1", "TRT.World.HD.uk"], ["AE1", "TRT.World.ae"]],
-  "CGTN": [["AE1", "CGTN.ae"], ["DISTROTV1", "CGTN.distro"]],
-  "CBS News 24/7": [["PLEX1", "plex.tv.CBS.News.24/7.plex"]],
-  "ABC News Live": [["US2", "ABC.News.Live.us2"]],
-  "Scripps News": [["US2", "Scripps.News.us2"], ["PLEX1", "plex.tv.Scripps.News.plex"]],
-  "Court TV": [["US2", "Court.TV.us2"], ["PLEX1", "plex.tv.Court.TV.plex"]],
-  "Bloomberg Originals": [["PLEX1", "plex.tv.Bloomberg.Originals.plex"]],
-  "Arirang TV": [["UK1", "Arirang.TV.HD.uk"]],
-  "WION": [["UK1", "WION.HD.uk"], ["AE1", "Wion.HD.ae"]],
-  "Al Arabiya": [["AE1", "Al.Arabiya.HD.ae"], ["FR1", "AL.ARABIYA.fr"]],
-  "Al Hadath": [["AE1", "Al.Hadath.ae"]],
-  "Sky News Arabia": [["AE1", "Sky.News.Arabia.HD.ae"], ["FR1", "Sky.News.Arabia.fr"]],
-  "Asharq News": [["AE1", "Asharq.News.HD.ae"], ["FR1", "Asharq.News.fr"]],
-  "France 24 Arabic": [["AE1", "France.24.Arabic.ae"]],
-  "DW Arabic": [["AE1", "DW.Arabia.HD.ae"]],
-  "CGTN Arabic": [["AE1", "CGTN.Arabic.ae"]],
-  "Al Araby TV": [["AE1", "Al.Araby.HD.ae"]],
-  "Al Ekhbariya": [["AE1", "Saudi.Al.Ekhbariya.HD.ae"], ["AE1", "Ekhbaria.ae"]],
-  "Oman TV Mubashir": [["AE1", "Oman.TV.Mubasher.HD.ae"]],
-  "MovieSphere": [["PLEX1", "plex.tv.MOVIESPHERE.plex"], ["AU1", "Moviesphere.au"]],
-  "MovieSphere UK": [["PLEX1", "plex.tv.MOVIESPHERE.plex"]],
-  "Hallmark Movies & More": [["PLEX1", "plex.tv.Hallmark.Movies.&amp;.More.plex"]],
-  "MyTime Movie Network (United Kingdom)": [["PLEX1", "plex.tv.MyTime.Movie.Network.plex"]],
-  "AMC Thrillers": [["PLEX1", "plex.tv.AMC.Thrillers.plex"]],
-  "OuterSphere": [["PLEX1", "plex.tv.OuterSphere.by.Lionsgate.plex"]],
-  "Grjngo Western Movies": [["US2", "Grjngo.-.Western.Movies.us2"], ["PLEX1", "plex.tv.Grjngo.-.Western.Movies.plex"]],
-  "Wu Tang Collection": [["PLEX1", "plex.tv.Wu.Tang.Collection.plex"]],
-  "CINDIE TV": [["PLEX1", "plex.tv.Cindie.TV.plex"]],
-  "Gravitas Movies": [["PLEX1", "plex.tv.Gravitas.Movies.plex"]],
-  "Maverick Black Cinema": [["PLEX1", "plex.tv.Maverick.Black.Cinema.plex"]],
-  "Red Bull TV": [["AE1", "en:.Red.Bull.TV.Live.ae"]],
-  "Teledeporte (RTVE)": [["ES1", "Teledeporte.es"]],
-  "FIFA+": [["PLEX1", "plex.tv.FIFA+.plex"]],
-  "beIN SPORTS XTRA": [["PLEX1", "plex.tv.beIN.SPORTS.XTRA.plex"], ["AU1", "beINSportsXtra.au"]],
-  "Tennis Channel": [["US2", "Tennis.Channel.HD.us2"]],
-  "NHL Network": [["US2", "NHL.Network.HD.us2"]],
-  "PGA Tour": [["PLEX1", "plex.tv.PGA.TOUR.plex"]],
-  "Rally TV": [["RALLY_TV1", "Rally.TV.de"]],
-  "FUEL TV": [["PLEX1", "plex.tv.FUEL.TV.plex"], ["DISTROTV1", "FUEL.TV.distro"]],
-  "L'Equipe": [["FR1", "L&apos;Equipe.fr"]],
-  "NBC Sports NOW": [["US2", "NBC.Sports.Now.us2"], ["PLEX1", "plex.tv.NBC.Sports.NOW.plex"]],
-  "SportsGrid": [["US2", "SportsGrid.us2"], ["PLEX1", "plex.tv.SportsGrid.plex"]],
-  "talkSPORT": [["UK1", "talkSPORT.uk"]],
-  "ACC Digital Network": [["US2", "ACC.Digital.Network.us2"]],
-  "Pac-12 Insider": [["PLEX1", "plex.tv.Pac-12.Insider.plex"]],
-  "World Poker Tour UK": [["DISTROTV1", "World.Poker.Tour.distro"], ["AE1", "World.Poker.Tour.ae"]],
-  "Trace Sport Stars": [["SG1", "TRACE.Sports.Stars.HD.sg"]]
+  "kan 11": [
+    [
+      "IL1",
+      "ערוץ.11.כאן.שידור.חי.il"
+    ],
+    [
+      "IL1",
+      "כאן.11.il"
+    ]
+  ],
+  "kan-11": [
+    [
+      "IL1",
+      "ערוץ.11.כאן.שידור.חי.il"
+    ],
+    [
+      "IL1",
+      "כאן.11.il"
+    ]
+  ],
+  "keshet 12": [
+    [
+      "IL1",
+      "ערוץ.12.שידור.חי.il"
+    ],
+    [
+      "IL1",
+      "קשת.il"
+    ]
+  ],
+  "keshet-12": [
+    [
+      "IL1",
+      "ערוץ.12.שידור.חי.il"
+    ],
+    [
+      "IL1",
+      "קשת.il"
+    ]
+  ],
+  "reshet 13": [
+    [
+      "IL1",
+      "רשת.il"
+    ]
+  ],
+  "reshet-13": [
+    [
+      "IL1",
+      "רשת.il"
+    ]
+  ],
+  "channel 14": [
+    [
+      "IL1",
+      "ערוץ.14.שידור.חי.il"
+    ],
+    [
+      "IL1",
+      "ערוץ.14.HD.il"
+    ]
+  ],
+  "channel 24": [
+    [
+      "IL1",
+      "ערוץ.24.בשידור.חי.il"
+    ]
+  ],
+  "Kneset 99": [
+    [
+      "IL1",
+      "ערוץ.הכנסת.il"
+    ]
+  ],
+  "kan edu 23": [
+    [
+      "IL1",
+      "כאן.חינוכית.il"
+    ]
+  ],
+  "Kan Educ.": [
+    [
+      "IL1",
+      "כאן.חינוכית.il"
+    ]
+  ],
+  "KAN 33": [
+    [
+      "IL1",
+      "מכאן.il"
+    ]
+  ],
+  "channel 9": [
+    [
+      "IL1",
+      "ערוץ.9.שידור.חי.il"
+    ],
+    [
+      "IL1",
+      "ערוץ.9.il"
+    ]
+  ],
+  "VIVA Ins": [
+    [
+      "IL1",
+      "ויוה.איסטנבול.il"
+    ]
+  ],
+  "Sport 5": [
+    [
+      "IL1",
+      "ספורט.5.שידור.חי.il"
+    ]
+  ],
+  "i24NEWS English": [
+    [
+      "IL1",
+      "i24NEWS.ENGLISH.il"
+    ],
+    [
+      "US2",
+      "i24.News.English.us2"
+    ]
+  ],
+  "i24NEWS English World": [
+    [
+      "IL1",
+      "i24NEWS.ENGLISH.il"
+    ],
+    [
+      "US2",
+      "i24.News.English.us2"
+    ]
+  ],
+  "i24NEWS Arabic": [
+    [
+      "IL1",
+      "i24NEWS.ARABIC.il"
+    ],
+    [
+      "AE1",
+      "I24.News.Arabic.ae"
+    ]
+  ],
+  "DW English": [
+    [
+      "IL1",
+      "DW.English.HD.il"
+    ]
+  ],
+  "CNN": [
+    [
+      "US2",
+      "CNN.HD.us2"
+    ],
+    [
+      "UK1",
+      "CNN.uk"
+    ]
+  ],
+  "FOX": [
+    [
+      "US2",
+      "Fox.News.Channel.HD.us2"
+    ]
+  ],
+  "NBC": [
+    [
+      "PLEX1",
+      "plex.tv.NBC.News.NOW.plex"
+    ]
+  ],
+  "BLOOMBERG": [
+    [
+      "US2",
+      "Bloomberg.HD.us2"
+    ],
+    [
+      "UK1",
+      "Bloomberg.HD.uk"
+    ]
+  ],
+  "France 24 English": [
+    [
+      "AE1",
+      "France.24.English.ae"
+    ]
+  ],
+  "TRT World": [
+    [
+      "UK1",
+      "TRT.World.uk"
+    ],
+    [
+      "UK1",
+      "TRT.World.HD.uk"
+    ],
+    [
+      "AE1",
+      "TRT.World.ae"
+    ]
+  ],
+  "CGTN": [
+    [
+      "AE1",
+      "CGTN.ae"
+    ],
+    [
+      "DISTROTV1",
+      "CGTN.distro"
+    ]
+  ],
+  "CBS News 24/7": [
+    [
+      "PLEX1",
+      "plex.tv.CBS.News.24/7.plex"
+    ]
+  ],
+  "ABC News Live": [
+    [
+      "US2",
+      "ABC.News.Live.us2"
+    ]
+  ],
+  "Scripps News": [
+    [
+      "US2",
+      "Scripps.News.us2"
+    ],
+    [
+      "PLEX1",
+      "plex.tv.Scripps.News.plex"
+    ]
+  ],
+  "Court TV": [
+    [
+      "US2",
+      "Court.TV.us2"
+    ],
+    [
+      "PLEX1",
+      "plex.tv.Court.TV.plex"
+    ]
+  ],
+  "Bloomberg Originals": [
+    [
+      "PLEX1",
+      "plex.tv.Bloomberg.Originals.plex"
+    ]
+  ],
+  "Arirang TV": [
+    [
+      "UK1",
+      "Arirang.TV.HD.uk"
+    ]
+  ],
+  "WION": [
+    [
+      "UK1",
+      "WION.HD.uk"
+    ],
+    [
+      "AE1",
+      "Wion.HD.ae"
+    ]
+  ],
+  "Al Arabiya": [
+    [
+      "AE1",
+      "Al.Arabiya.HD.ae"
+    ],
+    [
+      "FR1",
+      "AL.ARABIYA.fr"
+    ]
+  ],
+  "Al Hadath": [
+    [
+      "AE1",
+      "Al.Hadath.ae"
+    ]
+  ],
+  "Sky News Arabia": [
+    [
+      "AE1",
+      "Sky.News.Arabia.HD.ae"
+    ],
+    [
+      "FR1",
+      "Sky.News.Arabia.fr"
+    ]
+  ],
+  "Asharq News": [
+    [
+      "AE1",
+      "Asharq.News.HD.ae"
+    ],
+    [
+      "FR1",
+      "Asharq.News.fr"
+    ]
+  ],
+  "France 24 Arabic": [
+    [
+      "AE1",
+      "France.24.Arabic.ae"
+    ]
+  ],
+  "DW Arabic": [
+    [
+      "AE1",
+      "DW.Arabia.HD.ae"
+    ]
+  ],
+  "CGTN Arabic": [
+    [
+      "AE1",
+      "CGTN.Arabic.ae"
+    ]
+  ],
+  "Al Araby TV": [
+    [
+      "AE1",
+      "Al.Araby.HD.ae"
+    ]
+  ],
+  "Al Ekhbariya": [
+    [
+      "AE1",
+      "Saudi.Al.Ekhbariya.HD.ae"
+    ],
+    [
+      "AE1",
+      "Ekhbaria.ae"
+    ]
+  ],
+  "Oman TV Mubashir": [
+    [
+      "AE1",
+      "Oman.TV.Mubasher.HD.ae"
+    ]
+  ],
+  "MovieSphere": [
+    [
+      "PLEX1",
+      "plex.tv.MOVIESPHERE.plex"
+    ],
+    [
+      "AU1",
+      "Moviesphere.au"
+    ]
+  ],
+  "MovieSphere UK": [
+    [
+      "PLEX1",
+      "plex.tv.MOVIESPHERE.plex"
+    ]
+  ],
+  "Hallmark Movies & More": [
+    [
+      "PLEX1",
+      "plex.tv.Hallmark.Movies.&amp;.More.plex"
+    ]
+  ],
+  "MyTime Movie Network (United Kingdom)": [
+    [
+      "PLEX1",
+      "plex.tv.MyTime.Movie.Network.plex"
+    ]
+  ],
+  "AMC Thrillers": [
+    [
+      "PLEX1",
+      "plex.tv.AMC.Thrillers.plex"
+    ]
+  ],
+  "OuterSphere": [
+    [
+      "PLEX1",
+      "plex.tv.OuterSphere.by.Lionsgate.plex"
+    ]
+  ],
+  "Grjngo Western Movies": [
+    [
+      "US2",
+      "Grjngo.-.Western.Movies.us2"
+    ],
+    [
+      "PLEX1",
+      "plex.tv.Grjngo.-.Western.Movies.plex"
+    ]
+  ],
+  "Wu Tang Collection": [
+    [
+      "PLEX1",
+      "plex.tv.Wu.Tang.Collection.plex"
+    ]
+  ],
+  "CINDIE TV": [
+    [
+      "PLEX1",
+      "plex.tv.Cindie.TV.plex"
+    ]
+  ],
+  "Gravitas Movies": [
+    [
+      "PLEX1",
+      "plex.tv.Gravitas.Movies.plex"
+    ]
+  ],
+  "Maverick Black Cinema": [
+    [
+      "PLEX1",
+      "plex.tv.Maverick.Black.Cinema.plex"
+    ]
+  ],
+  "Red Bull TV": [
+    [
+      "AE1",
+      "en:.Red.Bull.TV.Live.ae"
+    ]
+  ],
+  "Teledeporte (RTVE)": [
+    [
+      "ES1",
+      "Teledeporte.es"
+    ]
+  ],
+  "FIFA+": [
+    [
+      "PLEX1",
+      "plex.tv.FIFA+.plex"
+    ]
+  ],
+  "beIN SPORTS XTRA": [
+    [
+      "PLEX1",
+      "plex.tv.beIN.SPORTS.XTRA.plex"
+    ],
+    [
+      "AU1",
+      "beINSportsXtra.au"
+    ]
+  ],
+  "Tennis Channel": [
+    [
+      "US2",
+      "Tennis.Channel.HD.us2"
+    ]
+  ],
+  "NHL Network": [
+    [
+      "US2",
+      "NHL.Network.HD.us2"
+    ]
+  ],
+  "PGA Tour": [
+    [
+      "PLEX1",
+      "plex.tv.PGA.TOUR.plex"
+    ]
+  ],
+  "Rally TV": [
+    [
+      "RALLY_TV1",
+      "Rally.TV.de"
+    ]
+  ],
+  "FUEL TV": [
+    [
+      "PLEX1",
+      "plex.tv.FUEL.TV.plex"
+    ],
+    [
+      "DISTROTV1",
+      "FUEL.TV.distro"
+    ]
+  ],
+  "L'Equipe": [
+    [
+      "FR1",
+      "L&apos;Equipe.fr"
+    ]
+  ],
+  "NBC Sports NOW": [
+    [
+      "US2",
+      "NBC.Sports.Now.us2"
+    ],
+    [
+      "PLEX1",
+      "plex.tv.NBC.Sports.NOW.plex"
+    ]
+  ],
+  "SportsGrid": [
+    [
+      "US2",
+      "SportsGrid.us2"
+    ],
+    [
+      "PLEX1",
+      "plex.tv.SportsGrid.plex"
+    ]
+  ],
+  "talkSPORT": [
+    [
+      "UK1",
+      "talkSPORT.uk"
+    ]
+  ],
+  "ACC Digital Network": [
+    [
+      "US2",
+      "ACC.Digital.Network.us2"
+    ]
+  ],
+  "Pac-12 Insider": [
+    [
+      "PLEX1",
+      "plex.tv.Pac-12.Insider.plex"
+    ]
+  ],
+  "World Poker Tour UK": [
+    [
+      "DISTROTV1",
+      "World.Poker.Tour.distro"
+    ],
+    [
+      "AE1",
+      "World.Poker.Tour.ae"
+    ]
+  ],
+  "Trace Sport Stars": [
+    [
+      "SG1",
+      "TRACE.Sports.Stars.HD.sg"
+    ]
+  ],
+  "SNL Vault": [
+    [
+      "PLEX1",
+      "plex.tv.SNL.Vault.plex"
+    ]
+  ],
+  "The Graham Norton Show": [
+    [
+      "PLEX1",
+      "plex.tv.The.Graham.Norton.Show.plex"
+    ]
+  ],
+  "The Carol Burnett Show": [
+    [
+      "PLEX1",
+      "plex.tv.The.Carol.Burnett.Show.plex"
+    ]
+  ],
+  "TalkTV": [
+    [
+      "UK1",
+      "TalkRadio.(TalkTV).uk"
+    ]
+  ]
 }
