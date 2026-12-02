@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "10202",
    "series_id": "10202",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1811416.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813610.jpg",
    "plot": "",
-   "updated": "2026-12-01 07:36",
+   "updated": "2026-12-02 15:16",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "20 נק` ושיא ריבאונדים עונתי לאבדיה בהפסד למינסוטה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813610.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsMinnesotaTimberwolves_179619406014/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsMinnesotaTimberwolves_179619406014/HLS/playlist.m3u8&live=False&referrer=https://vod.sport",
+       "season": ""
+      },
+      {
+       "name": "דאבל דאבל של אבדיה לא הספיק, פורטלנד נכנעה למינסוטה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1813612.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINPOR_0325_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINPOR_0325_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=569767&p",
+       "season": ""
+      },
       {
        "name": "26 נק' לאבדיה בניצחון על גולדן סטייט בגביע",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1811416.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MEMPOR_0146_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=565645&p",
-       "season": ""
-      },
-      {
-       "name": "דני אבדיה נגד הלייקרס - מבחן רציני ראשון #מעקבדיה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1795765.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP754633_MAAKAVDIJA281026/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP754633_MAAKAVDIJA281026/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=56551",
-       "season": ""
-      },
-      {
-       "name": "דני אבדיה כיכב, פורטלנד נותרה מושלמת מול הלייקרס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1795699.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsLosAngelesLakers_2_179316840006/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsLosAngelesLakers_2_179316840006/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.c",
        "season": ""
       }
      ]

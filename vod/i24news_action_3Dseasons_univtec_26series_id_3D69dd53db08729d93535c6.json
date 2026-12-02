@@ -8,8 +8,33 @@
    "series_id": "action_3Dseasons_univtec_26series_id_3D69dd53db08729d93535c6",
    "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel-aws.vod.immergo.tv/uploaded/99709729-fac9-45aa-ba65-0775dbe45193.jpeg",
    "plot": "נדב אלימלך – החדשות, הדעות והאנשים שמעצבים את המציאות. ישיר, חד וללא פילטרים – כל ערב בשבע.",
-   "updated": "2026-12-01 07:11",
+   "updated": "2026-12-02 14:50",
    "sub_categories": [
+    {
+     "name": "דצמבר 2026",
+     "channels": [
+      {
+       "name": "7 נוה דרומי 01-12-26",
+       "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71592985762.jpg",
+       "url": "https://i24israel.vod.immergo.tv/i24israel/transcoded/424b9c4e-7b7f-4f81-92df-3aa96c00b223/hls/master.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://i24israel.vod.immergo.tv/i24israel/transcoded/424b9c4e-7b7f-4f81-92df-3aa96c00b223/hls/master.m3u8",
+       "season": "דצמבר 2026"
+      },
+      {
+       "name": "7 נוה דרומי 01-12-26",
+       "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71592608839.jpg",
+       "url": "https://i24israel.vod.immergo.tv/i24israel/transcoded/df41e705-d7f1-4613-9786-3eefad1bf7ef/hls/master.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://i24israel.vod.immergo.tv/i24israel/transcoded/df41e705-d7f1-4613-9786-3eefad1bf7ef/hls/master.m3u8",
+       "season": "דצמבר 2026"
+      }
+     ]
+    },
     {
      "name": "נובמבר 2026",
      "channels": [
