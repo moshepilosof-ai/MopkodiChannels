@@ -589,5 +589,97 @@
       "PLEX1",
       "plex.tv.Get.Factual.plex"
     ]
+  ],
+  "CGTN Documentary": [
+    [
+      "DISTROTV1",
+      "CGTN.Documentary.distro"
+    ],
+    [
+      "AU1",
+      "CGTN-Documentary.au"
+    ],
+    [
+      "SG1",
+      "CGTN-Documentary.sg"
+    ]
+  ],
+  "NatureTime": [
+    [
+      "AU1",
+      "NatureTime.au"
+    ]
+  ],
+  "Love Pets": [
+    [
+      "PLEX1",
+      "plex.tv.Love.Pets.plex"
+    ]
+  ],
+  "Stingray Naturescape": [
+    [
+      "PLEX1",
+      "plex.tv.Stingray.Naturescape.plex"
+    ],
+    [
+      "DISTROTV1",
+      "Naturescape.distro"
+    ]
+  ],
+  "Dateline 24/7": [
+    [
+      "PLEX1",
+      "plex.tv.Dateline.plex"
+    ]
+  ],
+  "Law & Crime": [
+    [
+      "PLEX1",
+      "plex.tv.Law.&amp;.Crime.plex"
+    ],
+    [
+      "US2",
+      "Law.and.Crime.us2"
+    ]
+  ],
+  "Crime 360": [
+    [
+      "PLEX1",
+      "plex.tv.A&amp;E.Crime.360.plex"
+    ]
+  ],
+  "Forensic Files": [
+    [
+      "PLEX1",
+      "plex.tv.Forensic.Files.plex"
+    ]
+  ],
+  "FBI Files": [
+    [
+      "PLEX1",
+      "plex.tv.The.FBI.Files.plex"
+    ]
+  ],
+  "NBC Comedy Vault": [
+    [
+      "US2",
+      "NBC.Comedy.Vault.us2"
+    ]
+  ],
+  "Game Show Central": [
+    [
+      "PLEX1",
+      "plex.tv.Game.Show.Central.plex"
+    ]
+  ],
+  "PBS Kids": [
+    [
+      "US2",
+      "PBS.Kids.Stream.us2"
+    ],
+    [
+      "US2",
+      "PBS.KIDS.HD.us2"
+    ]
   ]
 }
