@@ -561,5 +561,33 @@
       "UK1",
       "TalkRadio.(TalkTV).uk"
     ]
+  ],
+  "Curiosity NOW": [
+    [
+      "US2",
+      "Curiosity.NOW.us2"
+    ],
+    [
+      "PLEX1",
+      "plex.tv.Curiosity.NOW.plex"
+    ]
+  ],
+  "BBC Earth": [
+    [
+      "PLEX1",
+      "plex.tv.BBC.Earth.plex"
+    ]
+  ],
+  "Documentary+": [
+    [
+      "PLEX1",
+      "plex.tv.Documentary+.plex"
+    ]
+  ],
+  "Get.factual": [
+    [
+      "PLEX1",
+      "plex.tv.Get.Factual.plex"
+    ]
   ]
 }
