@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "12343",
    "series_id": "12343",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813130.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814272.jpg",
    "plot": "",
-   "updated": "2026-12-02 15:34",
+   "updated": "2026-12-03 19:46",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "ינאי חשף: \"בראיינט? בגישה הזו, הוא לא נשאר בהפועל ת\"א\"",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814272.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/OFER_YANAI_RADIO_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/OFER_YANAI_RADIO_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12343%26Vi=569984&p",
+       "season": ""
+      },
       {
        "name": "כל חדשות היום במקום אחד: צפו במבזק של חמש באוויר",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813130.jpg",
@@ -201,16 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_011026/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12343%26Vi=562287&poster=http",
-       "season": ""
-      },
-      {
-       "name": "כל חדשות היום במקום אחד: צפו במבזק של חמש באוויר",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1781360.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_290926/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_290926/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12343%26Vi=562102&poster=http",
        "season": ""
       }
      ]

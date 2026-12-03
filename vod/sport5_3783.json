@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "3783",
    "series_id": "3783",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813420.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
    "plot": "",
-   "updated": "2026-12-02 15:16",
+   "updated": "2026-12-03 19:28",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569818&post",
+       "season": ""
+      },
       {
        "name": "צמד לסוקלר, 1:3 למכבי ת\"א על עירוני ק\"ש",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813420.jpg",
@@ -202,22 +212,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12391%26Vi=566115&poster=",
        "season": ""
-      },
-      {
-       "name": "הצהרת כוונות: הפועל ת\"א ניצחה 1:2 את מכבי חיפה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1798696.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_021126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_021126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12391%26Vi=566116&poster=",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל - 2026/27",
      "channels": [
+      {
+       "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
       {
        "name": "צמד לסוקלר, 1:3 למכבי ת\"א על עירוני ק\"ש",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813420.jpg",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "הצהרת כוונות: הפועל ת\"א ניצחה 1:2 את מכבי חיפה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1798696.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_021126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_021126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27"
       }
      ]
@@ -2474,6 +2474,16 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "צמד לסוקלר, 1:3 למכבי ת\"א על עירוני ק\"ש",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813420.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_011226/HLS/playlist.m3u8",
@@ -2661,16 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "הצהרת כוונות: הפועל ת\"א ניצחה 1:2 את מכבי חיפה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1798696.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_021126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_021126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -8248,6 +8248,16 @@
     {
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 12",
      "channels": [
+      {
+       "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 12"
+      },
       {
        "name": "צמד לסוקלר, 1:3 למכבי ת\"א על עירוני ק\"ש",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813420.jpg",

@@ -8,11 +8,31 @@
    "series_id": "action_3Dseasons_univtec_26series_id_3D69dd53da08729d93535c6",
    "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/uploaded/e2dd17c8-a070-4ad0-900e-d7f930c67a14.jpeg",
    "plot": "סיון סיסאי ונדב אלימלך עם החדשות והכותרות המרכזיות של היום, הסיפורים המעניינים ועם פאנל הפרשנים והכתבים של i24NEWS",
-   "updated": "2026-12-02 14:51",
+   "updated": "2026-12-03 19:02",
    "sub_categories": [
     {
      "name": "דצמבר 2026",
      "channels": [
+      {
+       "name": "מהדורת 15 03-12-26",
+       "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71652848148.jpg",
+       "url": "https://i24israel.vod.immergo.tv/i24israel/transcoded/7322a2f8-58ad-4863-82a4-39897367a025/hls/master.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://i24israel.vod.immergo.tv/i24israel/transcoded/7322a2f8-58ad-4863-82a4-39897367a025/hls/master.m3u8",
+       "season": "דצמבר 2026"
+      },
+      {
+       "name": "מהדורת 15 02-12-26",
+       "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71618152728.jpg",
+       "url": "https://i24israel.vod.immergo.tv/i24israel/transcoded/7f73dfd1-662f-44e3-9185-3a426a943f5d/hls/master.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://i24israel.vod.immergo.tv/i24israel/transcoded/7f73dfd1-662f-44e3-9185-3a426a943f5d/hls/master.m3u8",
+       "season": "דצמבר 2026"
+      },
       {
        "name": "מהדורת 15 01-12-26",
        "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71592198525.jpg",

@@ -8,11 +8,21 @@
    "series_id": "2770",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1813665.jpg",
    "plot": "",
-   "updated": "2026-12-02 15:34",
+   "updated": "2026-12-03 19:46",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "יציע העיתונות, 02.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1813665.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINLAC_0335_RAW/HLS/playlist.m3u8",
+       "date": "2026-12-02",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINLAC_0335_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12344%26Vi=569958&p",
+       "season": ""
+      },
       {
        "name": "יציע העיתונות, 01.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1813665.jpg",
@@ -202,22 +212,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740637/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12344%26Vi=565603&poster=https://",
        "season": ""
-      },
-      {
-       "name": "יציע העיתונות, 26.10.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1795408.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740636/HLS/playlist.m3u8",
-       "date": "2026-10-26",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740636/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12344%26Vi=565365&poster=https://",
-       "season": ""
       }
      ]
     },
     {
      "name": "יציע העיתונות - 2026/27",
      "channels": [
+      {
+       "name": "יציע העיתונות, 02.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1813665.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINLAC_0335_RAW/HLS/playlist.m3u8",
+       "date": "2026-12-02",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINLAC_0335_RAW/HLS/playlist.m3u8",
+       "season": "יציע העיתונות - 2026/27"
+      },
       {
        "name": "יציע העיתונות, 01.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1813665.jpg",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740637/HLS/playlist.m3u8",
-       "season": "יציע העיתונות - 2026/27"
-      },
-      {
-       "name": "יציע העיתונות, 26.10.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1795408.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740636/HLS/playlist.m3u8",
-       "date": "2026-10-26",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740636/HLS/playlist.m3u8",
        "season": "יציע העיתונות - 2026/27"
       }
      ]
