@@ -6,13 +6,73 @@
    "source": "sport5",
    "program_url": "9776",
    "series_id": "9776",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810505.png",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1814624.jpg",
    "plot": "",
-   "updated": "2026-12-03 19:31",
+   "updated": "2026-12-04 16:25",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "ממשיכה ביכולת הרעה: מכבי ת\"א הושפלה 89:64 לבסקוניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1814624.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=569954&pos",
+       "season": ""
+      },
+      {
+       "name": "נקודת שפל: הפועל ת\"א הפסידה 83:74 למילאנו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814570.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=569953&pos",
+       "season": ""
+      },
+      {
+       "name": "20 נק` לשורטס: 78:79 דרמטי של לנסיה על אנדולו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1814638.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8&live=False&referrer=h",
+       "season": ""
+      },
+      {
+       "name": "קליברן הוביל את פנר לניצחון על הכוכב האדום",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814640.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8&live=Fa",
+       "season": ""
+      },
+      {
+       "name": "דאבל דאבל מרשים להיפי: פריז ניצחה את באיירן 77:87",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1814643.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8&live=False&referr",
+       "season": ""
+      },
+      {
+       "name": "קלאסיקו לבן: ריאל מדריד ניצחה 77:89 את ברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1814645.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8&",
+       "season": ""
+      },
       {
        "name": "תבוסה קשה: 79:104 לאולימפיאקוס על הפועל ת\"א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810505.png",
@@ -152,72 +212,72 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_SAL1_171126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=567920&poste",
        "season": ""
-      },
-      {
-       "name": "התעוררה בזמן: הפועל ת\"א ניצחה 82:85 את באסקוניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1806868.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=567919&poster=",
-       "season": ""
-      },
-      {
-       "name": "25 נק' ללארקין: פנרבחצ'ה פירקה את וילרבאן 81:115",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1806969.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Fenerbahce_ASVEL/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/Fenerbahce_ASVEL/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=567918&poster=h",
-       "season": ""
-      },
-      {
-       "name": "בתום דרמה: פאריס גברה על ברצלונה 86:89",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1806971.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_barca/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_barca/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=567917&poster=https://",
-       "season": ""
-      },
-      {
-       "name": "אחרי הארכה: 114:117 לז'לגיריס על באיירן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1806980.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TopPlaysfromZalgirisKaunasvsFCBayernMunich_179495494774/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TopPlaysfromZalgirisKaunasvsFCBayernMunich_179495494774/HLS/playlist.m3u8&live=False&referrer=https://vod.spor",
-       "season": ""
-      },
-      {
-       "name": "בשיניים: דובאי ניצחה 75:80 את אנאדולו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1806972.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Dubai_Anadolu/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/Dubai_Anadolu/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=567912&poster=http",
-       "season": ""
-      },
-      {
-       "name": "שבוע צהוב: מכבי ת\"א גברה על הפועל ת\"א 73:80",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1803708.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_SAL_121126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_SAL_121126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=567346&p",
-       "season": ""
       }
      ]
     },
     {
      "name": "יורוליג - 2026/27",
      "channels": [
+      {
+       "name": "ממשיכה ביכולת הרעה: מכבי ת\"א הושפלה 89:64 לבסקוניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1814624.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "נקודת שפל: הפועל ת\"א הפסידה 83:74 למילאנו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814570.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "20 נק` לשורטס: 78:79 דרמטי של לנסיה על אנדולו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1814638.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "קליברן הוביל את פנר לניצחון על הכוכב האדום",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814640.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "דאבל דאבל מרשים להיפי: פריז ניצחה את באיירן 77:87",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1814643.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "קלאסיקו לבן: ריאל מדריד ניצחה 77:89 את ברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1814645.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
       {
        "name": "תבוסה קשה: 79:104 לאולימפיאקוס על הפועל ת\"א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810505.png",
@@ -356,66 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_SAL1_171126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "התעוררה בזמן: הפועל ת\"א ניצחה 82:85 את באסקוניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1806868.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "25 נק' ללארקין: פנרבחצ'ה פירקה את וילרבאן 81:115",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1806969.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Fenerbahce_ASVEL/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Fenerbahce_ASVEL/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "בתום דרמה: פאריס גברה על ברצלונה 86:89",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1806971.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_barca/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_barca/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "אחרי הארכה: 114:117 לז'לגיריס על באיירן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1806980.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TopPlaysfromZalgirisKaunasvsFCBayernMunich_179495494774/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TopPlaysfromZalgirisKaunasvsFCBayernMunich_179495494774/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "בשיניים: דובאי ניצחה 75:80 את אנאדולו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1806972.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Dubai_Anadolu/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Dubai_Anadolu/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "שבוע צהוב: מכבי ת\"א גברה על הפועל ת\"א 73:80",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1803708.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_SAL_121126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_SAL_121126/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27"
       }
      ]
@@ -2474,6 +2474,66 @@
      "name": "יורוליג - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "ממשיכה ביכולת הרעה: מכבי ת\"א הושפלה 89:64 לבסקוניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1814624.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "נקודת שפל: הפועל ת\"א הפסידה 83:74 למילאנו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814570.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "20 נק` לשורטס: 78:79 דרמטי של לנסיה על אנדולו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1814638.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "קליברן הוביל את פנר לניצחון על הכוכב האדום",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814640.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "דאבל דאבל מרשים להיפי: פריז ניצחה את באיירן 77:87",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1814643.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "קלאסיקו לבן: ריאל מדריד ניצחה 77:89 את ברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1814645.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "תבוסה קשה: 79:104 לאולימפיאקוס על הפועל ת\"א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810505.png",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_SAL_251126/HLS/playlist.m3u8",
@@ -2611,66 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_SAL1_171126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "התעוררה בזמן: הפועל ת\"א ניצחה 82:85 את באסקוניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1806868.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "25 נק' ללארקין: פנרבחצ'ה פירקה את וילרבאן 81:115",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1806969.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Fenerbahce_ASVEL/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Fenerbahce_ASVEL/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "בתום דרמה: פאריס גברה על ברצלונה 86:89",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1806971.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_barca/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_barca/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "אחרי הארכה: 114:117 לז'לגיריס על באיירן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1806980.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TopPlaysfromZalgirisKaunasvsFCBayernMunich_179495494774/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TopPlaysfromZalgirisKaunasvsFCBayernMunich_179495494774/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "בשיניים: דובאי ניצחה 75:80 את אנאדולו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1806972.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Dubai_Anadolu/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Dubai_Anadolu/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "שבוע צהוב: מכבי ת\"א גברה על הפועל ת\"א 73:80",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1803708.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_SAL_121126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_SAL_121126/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]

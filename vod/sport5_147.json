@@ -6,13 +6,113 @@
    "source": "sport5",
    "program_url": "147",
    "series_id": "147",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814272.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1814771.jpg",
    "plot": "",
-   "updated": "2026-12-03 19:03",
+   "updated": "2026-12-04 15:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "דני אבדיה נגד יוטה - דומיננטיות מוחלטת #מעקבדיה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1814771.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/_179638096766/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/_179638096766/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=570114&poster=https:",
+       "season": ""
+      },
+      {
+       "name": "2 ריבאונדים מטריפל דאבל: דני להט נגד יוטה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1814693.png",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MAALACHIM_DENI_VS_UTAH/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MAALACHIM_DENI_VS_UTAH/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=570072&post",
+       "season": ""
+      },
+      {
+       "name": "ממשיכה ביכולת הרעה: מכבי ת\"א הושפלה 89:64 לבסקוניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1814624.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569954&poste",
+       "season": ""
+      },
+      {
+       "name": "נקודת שפל: הפועל ת\"א הפסידה 83:74 למילאנו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814570.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569953&poste",
+       "season": ""
+      },
+      {
+       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569952&poster=https",
+       "season": ""
+      },
+      {
+       "name": "מתרחקת מהפסגה: הפועל ב\"ש ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1814499.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569951&poster=http",
+       "season": ""
+      },
+      {
+       "name": "20 נק` לשורטס: 78:79 דרמטי של לנסיה על אנדולו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1814638.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8&live=False&referrer=h",
+       "season": ""
+      },
+      {
+       "name": "קליברן הוביל את פנר לניצחון על הכוכב האדום",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814640.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8&live=Fa",
+       "season": ""
+      },
+      {
+       "name": "דאבל דאבל מרשים להיפי: פריז ניצחה את באיירן 77:87",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1814643.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/FCBayernMunich-ParisBasketball_R15BasketballHighlights2026-27_179633641677/HLS/playlist.m3u8&live=False&referr",
+       "season": ""
+      },
+      {
+       "name": "קלאסיקו לבן: ריאל מדריד ניצחה 77:89 את ברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1814645.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8&",
+       "season": ""
+      },
       {
        "name": "ינאי חשף: \"בראיינט? בגישה הזו, הוא לא נשאר בהפועל ת\"א\"",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814272.jpg",
@@ -111,106 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_CHABOS_0329_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569890&pos",
-       "season": ""
-      },
-      {
-       "name": "ג'נקינס כיכב עם 22, דטרויט גברה על ממפיס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1814194.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MEMDET_0327_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MEMDET_0327_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569889&pos",
-       "season": ""
-      },
-      {
-       "name": "26 למקסי ולאדג'קום, פילדלפיה הביסה את דנבר",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814192.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_DENPHI_0328_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_DENPHI_0328_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569887&pos",
-       "season": ""
-      },
-      {
-       "name": "20 נק` ושיא ריבאונדים עונתי לאבדיה בהפסד למינסוטה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813610.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsMinnesotaTimberwolves_179619406014/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsMinnesotaTimberwolves_179619406014/HLS/playlist.m3u8&live=False&referrer=https://vod.sport",
-       "season": ""
-      },
-      {
-       "name": "צמד לסוקלר, 1:3 למכבי ת\"א על עירוני ק\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813420.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_011226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_011226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569699&poster=ht",
-       "season": ""
-      },
-      {
-       "name": "דאבל דאבל של אבדיה לא הספיק, פורטלנד נכנעה למינסוטה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1813612.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINPOR_0325_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINPOR_0325_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569767&pos",
-       "season": ""
-      },
-      {
-       "name": "קאמבק מרשים: 117:123 לשיקגו מול הניקס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1813603.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKCHI_0322_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKCHI_0322_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569766&pos",
-       "season": ""
-      },
-      {
-       "name": "בלתי נגמר: לברון כיכב בניצחון פילי על ממפיס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1813597.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MEMPHI_0320_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MEMPHI_0320_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569765&pos",
-       "season": ""
-      },
-      {
-       "name": "יאניס וקליי הובילו את מיאמי לניצחון דחוק על אטלנטה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1813601.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ATLMIA_0321_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ATLMIA_0321_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569764&pos",
-       "season": ""
-      },
-      {
-       "name": "הליברטון חזר וסיאקם כיכב בניצחון הפייסרס על קליבלנד",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1813605.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_INDCLE_0319_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_INDCLE_0319_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569762&pos",
-       "season": ""
-      },
-      {
-       "name": "החמישי ברציפות: יוסטון ניצחה את טורונטו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1813622.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_TORHOU_0323_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_TORHOU_0323_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569761&pos",
        "season": ""
       }
      ]

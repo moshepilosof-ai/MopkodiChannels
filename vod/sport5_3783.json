@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "3783",
    "series_id": "3783",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
    "plot": "",
-   "updated": "2026-12-03 19:28",
+   "updated": "2026-12-04 16:22",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569952&poster=htt",
+       "season": ""
+      },
+      {
+       "name": "מתרחקת מהפסגה: הפועל ב\"ש ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1814499.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569951&poster=ht",
+       "season": ""
+      },
       {
        "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
@@ -192,32 +212,32 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_071126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12392%26Vi=566670&poster=htt",
        "season": ""
-      },
-      {
-       "name": "ניצחה אחרי חודשיים: 1:2 להפועל פ\"ת על הפועל ר\"ג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1801293.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAKH_PAT_071126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAKH_PAT_071126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12392%26Vi=566669&poster=ht",
-       "season": ""
-      },
-      {
-       "name": "התאוששה: מכבי ת\"א פירקה את הפועל ר\"ג, צמד לסוקלר",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1798634.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12391%26Vi=566115&poster=",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל - 2026/27",
      "channels": [
+      {
+       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
+      {
+       "name": "מתרחקת מהפסגה: הפועל ב\"ש ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1814499.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
       {
        "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
@@ -396,26 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_071126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "ניצחה אחרי חודשיים: 1:2 להפועל פ\"ת על הפועל ר\"ג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1801293.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAKH_PAT_071126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAKH_PAT_071126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "התאוששה: מכבי ת\"א פירקה את הפועל ר\"ג, צמד לסוקלר",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1798634.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27"
       }
      ]
@@ -2474,6 +2474,26 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "מתרחקת מהפסגה: הפועל ב\"ש ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1814499.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
@@ -2651,26 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_071126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "ניצחה אחרי חודשיים: 1:2 להפועל פ\"ת על הפועל ר\"ג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1801293.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAKH_PAT_071126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAKH_PAT_071126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "התאוששה: מכבי ת\"א פירקה את הפועל ר\"ג, צמד לסוקלר",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1798634.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG_021126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -8249,6 +8249,26 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 12",
      "channels": [
       {
+       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 12"
+      },
+      {
+       "name": "מתרחקת מהפסגה: הפועל ב\"ש ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1814499.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_031226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 12"
+      },
+      {
        "name": "בדקה ה-88: 2:2 בין מכבי חיפה לבית\"ר ירושלים",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1813979.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MHAIFA_021226/HLS/playlist.m3u8",
@@ -8526,81 +8546,6 @@
      ]
     },
     {
-     "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8",
-     "channels": [
-      {
-       "name": "שער ליגה ראשון לשועה, 0:1 לבית''ר על הפועל פ''ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1794600.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HPT_BJER1111111_251026/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HPT_BJER1111111_251026/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
-      },
-      {
-       "name": "הצגה גדולה של האלופה: 2:5 לב\"ש על מכבי חיפה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1795204.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BEER_SHEVA_HAIFA_261026/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BEER_SHEVA_HAIFA_261026/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
-      },
-      {
-       "name": "פרקה עצבים: מכבי ת\"א הביסה 2:6 את הפועל חיפה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1793889.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_HHAIFA_241026/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_HHAIFA_241026/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
-      },
-      {
-       "name": "שער נהדר לדאפה, הפועל ת\"א ניצחה 0:3 את הפועל י-ם",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1793865.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_HTA_241026/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_HTA_241026/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
-      },
-      {
-       "name": "מכבי נתניה ועירוני טבריה נפרדו ב-1:1 דרמטי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1793884.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TIBERIAS_NATANIA_241026/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TIBERIAS_NATANIA_241026/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
-      },
-      {
-       "name": "חזרה לנצח: 1:2 למכבי פ\"ת על הפועל ר\"ג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1793874.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RAG_MPT_241026/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RAG_MPT_241026/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
-      },
-      {
-       "name": "גומס העניק לבני סכנין 0:1 על קריית שמונה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1793869.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASH_SAKHNIN_2410266/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASH_SAKHNIN_2410266/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
-      }
-     ]
-    },
-    {
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 7",
      "channels": [
       {
@@ -8672,6 +8617,81 @@
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_SAKHNIN_HPT_171026/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 7"
+      }
+     ]
+    },
+    {
+     "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8",
+     "channels": [
+      {
+       "name": "שער ליגה ראשון לשועה, 0:1 לבית''ר על הפועל פ''ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1794600.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HPT_BJER1111111_251026/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HPT_BJER1111111_251026/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
+      },
+      {
+       "name": "הצגה גדולה של האלופה: 2:5 לב\"ש על מכבי חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1795204.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BEER_SHEVA_HAIFA_261026/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BEER_SHEVA_HAIFA_261026/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
+      },
+      {
+       "name": "פרקה עצבים: מכבי ת\"א הביסה 2:6 את הפועל חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1793889.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_HHAIFA_241026/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_HHAIFA_241026/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
+      },
+      {
+       "name": "שער נהדר לדאפה, הפועל ת\"א ניצחה 0:3 את הפועל י-ם",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1793865.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_HTA_241026/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_HTA_241026/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
+      },
+      {
+       "name": "מכבי נתניה ועירוני טבריה נפרדו ב-1:1 דרמטי",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1793884.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TIBERIAS_NATANIA_241026/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TIBERIAS_NATANIA_241026/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
+      },
+      {
+       "name": "חזרה לנצח: 1:2 למכבי פ\"ת על הפועל ר\"ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1793874.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RAG_MPT_241026/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RAG_MPT_241026/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
+      },
+      {
+       "name": "גומס העניק לבני סכנין 0:1 על קריית שמונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1793869.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASH_SAKHNIN_2410266/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASH_SAKHNIN_2410266/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 8"
       }
      ]
     },
@@ -8826,81 +8846,6 @@
      ]
     },
     {
-     "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4",
-     "channels": [
-      {
-       "name": "מראה ניצוצות: 1:3 לבית''ר י-ם מול מכבי פ''ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1776280.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAH_JER_MPATH_150926/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAH_JER_MPATH_150926/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
-      },
-      {
-       "name": "בדקה ה-90: 2:2 קצבי בין טבריה להפועל י-ם",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1776236.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_15092/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_15092/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
-      },
-      {
-       "name": "העיר שלה! 1:4 ענק למכבי על הפועל בדרבי התל אביבי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1775819.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DERBI_TLV1_140926/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DERBI_TLV1_140926/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
-      },
-      {
-       "name": "בכורה אדירה לברזאו, 0:4 ענק למכבי חיפה על הפועל ק\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1775744.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_KASH_150926/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_KASH_150926/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
-      },
-      {
-       "name": "ברוכה השבה: 0:2 להפועל ר''ג על מכבי נתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1775718.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_RAG_NETANIA_140926/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_RAG_NETANIA_140926/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
-      },
-      {
-       "name": "ניצחון בכורה העונה: הפועל חיפה גברה 1:3 על בני סכנין",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1775716.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HHAIFA_SAKHNIN_140926/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HHAIFA_SAKHNIN_140926/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
-      },
-      {
-       "name": "כנעאן כיכב: ב\"ש גברה 0:2 על הפועל פ\"ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1775213.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_130926/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_130926/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
-      }
-     ]
-    },
-    {
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 3",
      "channels": [
       {
@@ -8972,6 +8917,81 @@
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MPT_TIBERIAS_050926/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 3"
+      }
+     ]
+    },
+    {
+     "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4",
+     "channels": [
+      {
+       "name": "מראה ניצוצות: 1:3 לבית''ר י-ם מול מכבי פ''ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1776280.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAH_JER_MPATH_150926/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAH_JER_MPATH_150926/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
+      },
+      {
+       "name": "בדקה ה-90: 2:2 קצבי בין טבריה להפועל י-ם",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1776236.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_15092/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_15092/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
+      },
+      {
+       "name": "העיר שלה! 1:4 ענק למכבי על הפועל בדרבי התל אביבי",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1775819.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DERBI_TLV1_140926/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DERBI_TLV1_140926/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
+      },
+      {
+       "name": "בכורה אדירה לברזאו, 0:4 ענק למכבי חיפה על הפועל ק\"ש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1775744.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_KASH_150926/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_KASH_150926/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
+      },
+      {
+       "name": "ברוכה השבה: 0:2 להפועל ר''ג על מכבי נתניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1775718.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_RAG_NETANIA_140926/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_RAG_NETANIA_140926/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
+      },
+      {
+       "name": "ניצחון בכורה העונה: הפועל חיפה גברה 1:3 על בני סכנין",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1775716.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HHAIFA_SAKHNIN_140926/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HHAIFA_SAKHNIN_140926/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
+      },
+      {
+       "name": "כנעאן כיכב: ב\"ש גברה 0:2 על הפועל פ\"ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1775213.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_130926/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_130926/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 4"
       }
      ]
     },
