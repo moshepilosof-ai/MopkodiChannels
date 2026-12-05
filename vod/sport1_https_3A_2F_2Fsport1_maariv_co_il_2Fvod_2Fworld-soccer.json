@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295580",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295658",
    "plot": "",
-   "updated": "2026-12-05 01:15",
+   "updated": "2026-12-05 14:15",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "צפו בשערים: טוטנהאם – פולהאם 1:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295580",
+       "name": "תקציר: באיירן מינכן – פדרבורן 0:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295658",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124077/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2014344/",
+       "season": ""
+      },
+      {
+       "name": "צפו: טוטנהאם נעצרה אחרי שני נצחונות רצופים וסיימה בתיקו 1:1 מול פולהאם",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295580",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123999/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2012713/",
-       "season": ""
-      },
-      {
-       "name": "צפו: הולאנד ופרננדס כבשו, מנצ'סטר סיטי חזרה לנצח עם 0:2 מול לידס",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295408",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123635/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2012710/",
        "season": ""
       }
      ]

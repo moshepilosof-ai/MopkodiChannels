@@ -6,21 +6,31 @@
    "source": "sport5",
    "program_url": "147",
    "series_id": "147",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801045.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1814919.jpg",
    "plot": "",
-   "updated": "2026-12-05 00:23",
+   "updated": "2026-12-05 13:21",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "יש מצב בשישי, 04.12.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801045.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750426/HLS/playlist.m3u8",
-       "date": "2026-12-04",
+       "name": "40 נק' לוומבי: סן אנטוניו ניצחה את דאלאס 122:129",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1814919.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASDAL_1203_RAW/HLS/playlist.m3u8",
+       "date": "",
        "plot": "",
        "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750426/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=570140&poster=https://ww",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASDAL_1203_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=570098&pos",
+       "season": ""
+      },
+      {
+       "name": "ג'ונסון בלט: אטלנטה גברה על פילדלפיה 98:107",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1814921.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PHIATL_1202_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PHIATL_1202_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=570097&pos",
        "season": ""
       },
       {
@@ -41,6 +51,16 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MODEIN_041226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=570083&poster=ht",
+       "season": ""
+      },
+      {
+       "name": "יש מצב בשישי, 04.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801045.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750426/HLS/playlist.m3u8",
+       "date": "2026-12-04",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750426/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=570140&poster=https://ww",
        "season": ""
       },
       {
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_TORSAS_0339_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569899&pos",
-       "season": ""
-      },
-      {
-       "name": "סיאקם הוביל עם 24, אינדיאנה גברה על אטלנטה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814212.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_INDATL_0336_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_INDATL_0336_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569898&pos",
-       "season": ""
-      },
-      {
-       "name": "17 לשארפ לא הספיקו, סקרמנטו נכנעה לפיניקס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1814206.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SACPHX_0334_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SACPHX_0334_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=569896&pos",
        "season": ""
       }
      ]
