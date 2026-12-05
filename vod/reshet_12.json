@@ -8,14 +8,24 @@
    "series_id": "12",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/47b2caf8e5664172b080f73a31df7d53/version/3/width/800/height/1200/quality/90",
    "plot": "19 שורדים מפורסמים ואנונימיים בעונה הגדולה מכולן! מי יהיה השורד האחרון?",
-   "updated": "2026-12-05 13:07",
+   "updated": "2026-12-05 23:59",
    "sub_categories": [
     {
      "name": "עונה 8",
      "channels": [
       {
+       "name": "הישרדות, עונה 8, פרק 17: כולם בסכנה",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ca4f7a5ed9a04dfa971307ccd42dfdfe/version/1/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_u1g0l3u8/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-12-05",
+       "plot": "כששני השבטים מתכוננים למועצת שבט משותפת, אף אחד לא יודע למה לצפות | \"הישרדות\", לצפייה ישירה",
+       "page": "",
+       "id": "--kaltura--1_u1g0l3u8===",
+       "season": "עונה 8"
+      },
+      {
        "name": "הישרדות, עונה 8, פרק 16: אירוע שעוד לא היה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a61a391f02d946f69cbe31e954668aca/version/3/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a61a391f02d946f69cbe31e954668aca/version/4/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_fkvrk4d6/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-12-02",
        "plot": "כזה דבר עוד לא היה בהישרדות ישראל. גם אתם לא תאמינו | \"הישרדות\", לצפייה ישירה",
@@ -25,7 +35,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 15: פרק הדחה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9468f03e18214712a6a19cf8c6584b22/version/8/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9468f03e18214712a6a19cf8c6584b22/version/9/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_b1awlap0/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-30",
        "plot": "שחר מזהה את הניסיון להפריד בינו לבין לרה, ויוצא למלחמה לשמור את שניהם במשחק. מי יהיה המודח הבא? | \"הישרדות\", לצפייה ישירה",
@@ -35,7 +45,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 14: הנקמה של לינור",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/240e6abf24d240b7bff679faa71b0b2a/version/11/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/240e6abf24d240b7bff679faa71b0b2a/version/12/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_m84ms8ta/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-28",
        "plot": "לינור לא תסלח על ההדחה של שי חי, חכו ותראו על מי היא מתפוצצת. וגם: מה שבר את ליאור דיין? | \"הישרדות\", לצפייה ישירה",
@@ -45,7 +55,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 13: הלם בהדחה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/2d0e9b5e240142348f26a6a5ea34ac93/version/11/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/2d0e9b5e240142348f26a6a5ea34ac93/version/12/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_5z38kx3v/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-25",
        "plot": "כולם רוצים לדעת אם שי חי מצא את הפסלון. האם הוא מצא או לא - ומי יהיה המודח הבא? | \"הישרדות\", לצפייה ישירה",
@@ -55,7 +65,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 12: הפרידה משי חי?",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3dc74091cdcd46daa8a656dde77ed157/version/14/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3dc74091cdcd46daa8a656dde77ed157/version/15/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_m9zslkla/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-23",
        "plot": "האדמה עומדת לרעוד בפיליפינים - האם שילה תביא לסוף המשחק של שי חי? | \"הישרדות\", לצפייה ישירה",
@@ -65,7 +75,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 11: פרק הדחה שוק!",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5e1a70d239bf41a9b3ca6b9f65ab3583/version/14/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5e1a70d239bf41a9b3ca6b9f65ab3583/version/15/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_yurw3q6o/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-21",
        "plot": "מועצת השבט הזאת תקבע את המשך המשחק של השחקנים הכי חזקים - מי יהיה המודח הבא? | \"הישרדות\", לצפייה ישירה",
@@ -75,7 +85,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 10: השקר נחשף",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4b82905c97054b3db7e317f6b33efbf0/version/15/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4b82905c97054b3db7e317f6b33efbf0/version/16/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_x2bq50jt/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-18",
        "plot": "שחר סאול מחליט לבטוח בעדן - האם הטעות הזאת תעלה לו ביוקר? | \"הישרדות\", לצפייה ישירה",
@@ -85,7 +95,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 9: מה קרה לסטפן?",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/bc89211a5d534bb3b59fbecab0caf9b3/version/18/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/bc89211a5d534bb3b59fbecab0caf9b3/version/19/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_3q7w9nca/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-16",
        "plot": "שי חי רוצה למכור משימה - מה יקרה כשעדן יגלה? וגם: לא תאמינו למה סטפן התפרק בבכי | \"הישרדות\", לצפייה ישירה",
@@ -95,7 +105,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 8: פרק הדחה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/feeb6e9327d84d558fedab91d0f8914f/version/19/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/feeb6e9327d84d558fedab91d0f8914f/version/20/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_76tyaxu8/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-14",
        "plot": "המאבק בין שי חי ושילה מתלהט לגבהים חדשים, ולקראת ההדחה עמנואל יוצאת לקרב חייה מול גל תמם. מי יהיה המודח הבא? | \"הישרדות\", לצפייה ישירה",
@@ -105,7 +115,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 7: מי מפחד משי חי?",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b9fcbae06c5f445c932a4054ba33b880/version/22/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b9fcbae06c5f445c932a4054ba33b880/version/23/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_0j5rb5a7/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-11",
        "plot": "עוד לא נרגענו מההדחה של אבי שושן, ומישהו חדש כבר על הכוונת! חכו שתראו מה מתכננים לשי חי | \"הישרדות\", לצפייה ישירה",
@@ -115,7 +125,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 6: פרק הדחה משוגע",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5658c72a3eda44669a1acd9e6463c4bd/version/26/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5658c72a3eda44669a1acd9e6463c4bd/version/27/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_dmmr6pgw/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-07",
        "plot": "הדרמה סביב אבי שושן לא נרגעת, ובהדחה הזאת יקרה הדבר שכל המדינה תדבר עליו. מי יהיה המודח הבא? | \"הישרדות\", לצפייה ישירה",
@@ -125,7 +135,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 5: אבי שושן בצרות",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3f8f401ac0d3401d8a218ac229bcfb12/version/27/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3f8f401ac0d3401d8a218ac229bcfb12/version/28/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qo3u7fjg/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-04",
        "plot": "אחרי הדרמה שכל המדינה דיברה עליה, אבי שושן מבין שהוא בבעיה. האם הוא יצליח לשלוף מהלך מבריק ולהציל את עצמו - והאם דווקא גל תמם תהיה זאת שתציל אותו? | \"הישרדות\", לצפייה ישירה",
@@ -135,7 +145,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 4: הקרב על השבת",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e67b85f6d5064d31b729e637b765552c/version/35/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e67b85f6d5064d31b729e637b765552c/version/36/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rjd12wym/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-10-31",
        "plot": "אף אחד לא ציפה לפיצוץ הזה על שמירת השבת. וגם: מה קורה בין לינור ושי חי? | \"הישרדות\", לצפייה ישירה",
@@ -145,7 +155,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 3: פרק הדחה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f57ad7ab61724c7baea6e0c97bde8fb5/version/34/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f57ad7ab61724c7baea6e0c97bde8fb5/version/35/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_5smo0zoi/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-10-28",
        "plot": "לקראת מועצת השבט הראשונה, שי חי בטוח שהוא מנהל את העניינים. האם הוא צודק או שמחכה לו הפתעה? וגם: מי יהיה המודח? | \"הישרדות\", לצפייה ישירה",
@@ -155,7 +165,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 2: המשחק מתחיל!",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0dca3f5f573a4ad39d2079220bd201c3/version/36/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0dca3f5f573a4ad39d2079220bd201c3/version/37/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_9im5qm2h/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-10-26",
        "plot": "אחרי הדרמה הגדולה בפרק הבכורה, השורדים מגיעים לאיים שלהם ומגלים שהטירוף לא מחכה אפילו דקה אחת | \"הישרדות\", לצפייה ישירה",
@@ -165,7 +175,7 @@
       },
       {
        "name": "הישרדות, עונה 8, פרק 1: פרק הבכורה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9b6d2ccedf7f499babff9ae70ef122d8/version/41/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9b6d2ccedf7f499babff9ae70ef122d8/version/42/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_n5ooe77e/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-10-24",
        "plot": "יש דברים שחייבים לראות! אף עונה של הישרדות בארץ ובעולם לא נפתחה ככה! העונה החדשה של הישרדות - מתחילה בדרמה!",

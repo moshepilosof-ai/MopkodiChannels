@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "9775",
    "series_id": "9775",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1809093.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1815357.jpg",
    "plot": "",
-   "updated": "2026-12-05 14:02",
+   "updated": "2026-12-06 00:56",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "סאנוגו כיכב, חולון ניצחה את רמת גן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1815357.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8&live=False&referrer=https://vod.spo",
+       "season": ""
+      },
+      {
+       "name": "בתום מותחן: הפועל ת''א גברה 67:73 על נס ציונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1815301.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12416%26Vi=570100&po",
+       "season": ""
+      },
       {
        "name": "טילמן כיכב, ראשל\"צ גברה 82:94 על גליל עליון",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1809093.jpg",
@@ -192,32 +212,32 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBY_SAL_011126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12388%26Vi=565986&p",
        "season": ""
-      },
-      {
-       "name": "סמית' הוביל את הפועל י-ם לניצחון על אילת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1798077.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_011126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_011126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12388%26Vi=565982&poster=",
-       "season": ""
-      },
-      {
-       "name": "קרית אתא ניצחה את הרצליה 87:97",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1798053.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZLIYA/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZLIYA/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12388%26Vi=565983&poster=https",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל בכדורסל - 2026/27",
      "channels": [
+      {
+       "name": "סאנוגו כיכב, חולון ניצחה את רמת גן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1815357.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
+      {
+       "name": "בתום מותחן: הפועל ת''א גברה 67:73 על נס ציונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1815301.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
       {
        "name": "טילמן כיכב, ראשל\"צ גברה 82:94 על גליל עליון",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1809093.jpg",
@@ -396,26 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBY_SAL_011126/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "סמית' הוביל את הפועל י-ם לניצחון על אילת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1798077.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_011126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_011126/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "קרית אתא ניצחה את הרצליה 87:97",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1798053.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZLIYA/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZLIYA/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27"
       }
      ]
@@ -2269,6 +2269,26 @@
      "name": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "סאנוגו כיכב, חולון ניצחה את רמת גן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1815357.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "בתום מותחן: הפועל ת''א גברה 67:73 על נס ציונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1815301.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "טילמן כיכב, ראשל\"צ גברה 82:94 על גליל עליון",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1809093.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
@@ -2446,26 +2466,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBY_SAL_011126/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "סמית' הוביל את הפועל י-ם לניצחון על אילת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1798077.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_011126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_011126/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "קרית אתא ניצחה את הרצליה 87:97",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1798053.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZLIYA/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZLIYA/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]

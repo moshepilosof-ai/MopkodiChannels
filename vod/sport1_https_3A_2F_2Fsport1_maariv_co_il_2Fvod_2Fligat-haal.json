@@ -6,16 +6,56 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295541",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295723",
    "plot": "",
-   "updated": "2026-12-05 14:15",
+   "updated": "2026-12-06 01:08",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: הפועל תל אביב – מכבי נתניה 1:5",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295541",
+       "name": "תקציר: הפועל פתח תקוה – עירוני קרית שמונה 0:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295723",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124422/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2015079/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מכבי ת\"א ניצחה 0:2 את טבריה וסיימה כאלופת הסיבוב. שער אדיר לקמארה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295695",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124174/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2015058/",
+       "season": ""
+      },
+      {
+       "name": "צפו: הפועל ירושלים נותרה מסובכת בתחתית לאחר תיקו מאכזב אצל הפועל ר\"ג",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295730",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124329/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2015049/",
+       "season": ""
+      },
+      {
+       "name": "צפו: רן בן שמעון השיג ניצחון ראשון במכבי חיפה עם 0:2 מול הפועל חיפה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295778",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124410/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2015040/",
+       "season": ""
+      },
+      {
+       "name": "צפו: דניאל דאפה כיכב עם שער ושני בישולים, הפועל ת\"א דרסה 1:5 את נתניה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295541",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123979/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -61,46 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2013482/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: הפועל תל אביב נגד מכבי נתניה 0:2",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295534",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123847/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2013409/",
-       "season": ""
-      },
-      {
-       "name": "עמית למקין מעלה את הפועל תל אביב ליתרון נגד מכבי נתניה 0:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295534",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123845/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2013403/",
-       "season": ""
-      },
-      {
-       "name": "תקציר: מכבי נתניה – הפועל באר שבע 0:4",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295486",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123066/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2013104/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: צמד של צונאמי סידר למכבי חיפה 2:2 דרמטי מול בית\"ר ירושלים",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295416",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4123641/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2012674/",
        "season": ""
       }
      ]
