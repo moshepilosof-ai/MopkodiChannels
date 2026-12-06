@@ -8,14 +8,24 @@
    "series_id": "278",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/2ec6b3e4b5a94502986f4dfba58eba5c/version/17/width/800/height/1200/quality/90",
    "plot": "המהדורה המרכזית של חדשות 13",
-   "updated": "2026-12-06 12:56",
+   "updated": "2026-12-07 00:09",
    "sub_categories": [
     {
      "name": "התוכניות המלאות",
      "channels": [
       {
+       "name": "המהדורה המרכזית 06.12.26 - המהדורה המלאה",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/2e7613d6f6104e26b5060c2a2ad34114/version/0/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_28n71ayg/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-12-06",
+       "plot": "",
+       "page": "",
+       "id": "--kaltura--1_28n71ayg===",
+       "season": "התוכניות המלאות"
+      },
+      {
        "name": "המהדורה המרכזית 03.12.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/28ea683a72724401b87c9116f184851b/version/2/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/28ea683a72724401b87c9116f184851b/version/3/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_8kxxskix/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-12-03",
        "plot": "",
@@ -25,7 +35,7 @@
       },
       {
        "name": "המהדורה המרכזית 02.12.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6fcc27fc35f54862bb286dd665455fb7/version/4/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6fcc27fc35f54862bb286dd665455fb7/version/5/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ed69tojj/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-12-02",
        "plot": "",
@@ -35,7 +45,7 @@
       },
       {
        "name": "המהדורה המרכזית 01.12.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/018afa21a42d484c9dc6a9eac1181ce7/version/7/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/018afa21a42d484c9dc6a9eac1181ce7/version/8/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_k1wssweh/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-12-01",
        "plot": "",
@@ -45,7 +55,7 @@
       },
       {
        "name": "המהדורה המרכזית 30.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/162aa2552d3c454eb31f322a05a84845/version/9/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/162aa2552d3c454eb31f322a05a84845/version/10/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_48k3angp/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-30",
        "plot": "",
@@ -65,7 +75,7 @@
       },
       {
        "name": "המהדורה המרכזית 26.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8e15c0a40a374ae689622a9e4ef9d8dd/version/13/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8e15c0a40a374ae689622a9e4ef9d8dd/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_u33zawbo/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-26",
        "plot": "",
@@ -75,7 +85,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e5e01f2aa9b848e19edea4f35556c6df/version/14/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e5e01f2aa9b848e19edea4f35556c6df/version/15/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_vjshkdvc/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-25",
        "plot": "",
@@ -85,7 +95,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7894db1aaa624b4a9a2ddf855b89920f/version/14/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7894db1aaa624b4a9a2ddf855b89920f/version/15/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_w045emzw/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-25",
        "plot": "",
@@ -95,7 +105,7 @@
       },
       {
        "name": "המהדורה המרכזית 23.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e6ea7311f9754171be1557af020c4a10/version/17/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e6ea7311f9754171be1557af020c4a10/version/18/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_9k3coyxj/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-23",
        "plot": "",
@@ -105,7 +115,7 @@
       },
       {
        "name": "המהדורה המרכזית 22.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/345f02fbcb2f4e47a11b13ab8335e781/version/21/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/345f02fbcb2f4e47a11b13ab8335e781/version/22/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_4o94v1gn/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-22",
        "plot": "",
@@ -115,7 +125,7 @@
       },
       {
        "name": "המהדורה המרכזית 19.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b2708fd9c4c84064a77d15c8ff03ed3b/version/27/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b2708fd9c4c84064a77d15c8ff03ed3b/version/28/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_wctu4x12/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-19",
        "plot": "",
@@ -135,7 +145,7 @@
       },
       {
        "name": "המהדורה המרכזית 17.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ee899ff4fb6b488e909e9a42ce9494fd/version/30/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ee899ff4fb6b488e909e9a42ce9494fd/version/31/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_mzuda5y5/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-17",
        "plot": "",
@@ -145,7 +155,7 @@
       },
       {
        "name": "המהדורה המרכזית 16.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/567939017d344b00a72927f956a26844/version/31/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/567939017d344b00a72927f956a26844/version/32/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qx17pf0b/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-16",
        "plot": "",
@@ -165,7 +175,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3f2429703fe240f5bb5ad99c25ca7f5c/version/33/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3f2429703fe240f5bb5ad99c25ca7f5c/version/34/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_554l062g/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-12",
        "plot": "",
@@ -175,7 +185,7 @@
       },
       {
        "name": "המהדורה המרכזית 11.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/165d45c2927a4fdc9c1653ecedfb5911/version/34/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/165d45c2927a4fdc9c1653ecedfb5911/version/35/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_bvclx1wt/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-11",
        "plot": "",
@@ -195,7 +205,7 @@
       },
       {
        "name": "היום שהיה 09.11.26 - התכנית המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/eb873c1ca5174f1384837b51391a55bb/version/39/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/eb873c1ca5174f1384837b51391a55bb/version/40/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_q0dz58lu/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-09",
        "plot": "",
@@ -205,7 +215,7 @@
       },
       {
        "name": "המהדורה המרכזית 09.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/acf06c26f6ac4580863e57b2fe0bb946/version/41/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/acf06c26f6ac4580863e57b2fe0bb946/version/42/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_8059wkp0/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-09",
        "plot": "",
@@ -215,7 +225,7 @@
       },
       {
        "name": "המהדורה המרכזית 08.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/421be187ef70464e8fecbef923d1039e/version/41/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/421be187ef70464e8fecbef923d1039e/version/42/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ixa6lhln/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-08",
        "plot": "",
@@ -225,7 +235,7 @@
       },
       {
        "name": "המהדורה המרכזית 05.11.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d39e739f062a467282b53dd20ee0752a/version/47/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d39e739f062a467282b53dd20ee0752a/version/48/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_9p6cgj0q/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-11-05",
        "plot": "",
@@ -735,7 +745,7 @@
       },
       {
        "name": "המהדורה המרכזית 02.09.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d0ca90a9844b4ad1b93ea1112a36b010/version/138/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d0ca90a9844b4ad1b93ea1112a36b010/version/139/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_b2et59ol/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-09-02",
        "plot": "",
@@ -1105,7 +1115,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.07.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/74eec89650d64aa2accb1c118a9cecc6/version/237/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/74eec89650d64aa2accb1c118a9cecc6/version/238/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_n8mkuto4/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-07-12",
        "plot": "",
@@ -1115,7 +1125,7 @@
       },
       {
        "name": "המהדורה המרכזית 09.07.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/253e4f980f2a4e0e93446ad01aa1e0d3/version/238/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/253e4f980f2a4e0e93446ad01aa1e0d3/version/239/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_nac5pftv/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-07-09",
        "plot": "",
@@ -1125,7 +1135,7 @@
       },
       {
        "name": "המהדורה המרכזית 08.07.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/02bf53a356c24478a747afbde64d3cbd/version/239/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/02bf53a356c24478a747afbde64d3cbd/version/240/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ps5zb159/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-07-08",
        "plot": "",
@@ -1145,7 +1155,7 @@
       },
       {
        "name": "המהדורה המרכזית 06.07.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/94f1501dacd84da8a79f5cadf7b920a0/version/244/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/94f1501dacd84da8a79f5cadf7b920a0/version/245/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_fe68s6ye/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-07-06",
        "plot": "",
@@ -1185,7 +1195,7 @@
       },
       {
        "name": "המהדורה המרכזית 30.06.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/959cd946fe394eabbb8f6574d286e8b2/version/252/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/959cd946fe394eabbb8f6574d286e8b2/version/253/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_g9ipd88q/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-07-01",
        "plot": "",
@@ -1205,7 +1215,7 @@
       },
       {
        "name": "המהדורה המרכזית 28.06.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/409a310bf4df4b2b84d24c9907cae840/version/260/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/409a310bf4df4b2b84d24c9907cae840/version/261/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_wm9taok1/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-06-28",
        "plot": "",
@@ -1225,7 +1235,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.06.26 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e2f9137a991b425d829105a339b8557d/version/264/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e2f9137a991b425d829105a339b8557d/version/265/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_j437d356/format/applehttp/protocol/https/a.m3u8",
        "date": "2026-06-24",
        "plot": "",
@@ -4465,7 +4475,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/213606de38bd440ca692988c0374dfbb/version/1126/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/213606de38bd440ca692988c0374dfbb/version/1127/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_nlniy385/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-25",
        "plot": "",
@@ -4475,7 +4485,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f2b2995296b24fa58d7e73ccd657b5c3/version/1126/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f2b2995296b24fa58d7e73ccd657b5c3/version/1127/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_64fjufa5/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-24",
        "plot": "",
@@ -4485,7 +4495,7 @@
       },
       {
        "name": "המהדורה המרכזית 23.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/05f5c86df14f4ccf92d1439131ea12a2/version/1141/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/05f5c86df14f4ccf92d1439131ea12a2/version/1142/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_0lzlbet3/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-23",
        "plot": "",
@@ -4495,7 +4505,7 @@
       },
       {
        "name": "המהדורה המרכזית 20.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b4884ea547e545429a8a8cd06cf7918e/version/1141/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b4884ea547e545429a8a8cd06cf7918e/version/1142/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_anii8gqx/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-20",
        "plot": "",
@@ -4515,7 +4525,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/63bd7417b5f5493eab936dbaf094d953/version/1153/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/63bd7417b5f5493eab936dbaf094d953/version/1154/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_cijalp2y/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-18",
        "plot": "",
@@ -4555,7 +4565,7 @@
       },
       {
        "name": "המהדורה המרכזית 11.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/1c4bfd20aea84f39a5d39bf60b5d0da6/version/1168/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/1c4bfd20aea84f39a5d39bf60b5d0da6/version/1169/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rorcs5ga/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-11",
        "plot": "",
@@ -4565,7 +4575,7 @@
       },
       {
        "name": "המהדורה המרכזית 10.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/24ba215c47034bd697a85e6c64859dbc/version/1176/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/24ba215c47034bd697a85e6c64859dbc/version/1177/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_5484eu59/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-11",
        "plot": "",
@@ -4605,7 +4615,7 @@
       },
       {
        "name": "המהדורה המרכזית 04.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e555684542a74d3e9c35483c666d9f7d/version/1186/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e555684542a74d3e9c35483c666d9f7d/version/1187/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_bjvroz4h/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-04",
        "plot": "",
@@ -4625,7 +4635,7 @@
       },
       {
        "name": "המהדורה המרכזית 02.03.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8a8be088e2e14f8593461ec5329cb4ff/version/1191/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8a8be088e2e14f8593461ec5329cb4ff/version/1192/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_w89jjj4b/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-03-02",
        "plot": "",
@@ -4655,7 +4665,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3a10cf43b2af4e1485fa9328fd24b138/version/1212/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3a10cf43b2af4e1485fa9328fd24b138/version/1213/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_e6m99ugv/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-25",
        "plot": "",
@@ -4665,7 +4675,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8d9ed35f34084a7c97111a1bded58434/version/1214/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8d9ed35f34084a7c97111a1bded58434/version/1215/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_7vndqtok/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-24",
        "plot": "",
@@ -4675,7 +4685,7 @@
       },
       {
        "name": "המהדורה המרכזית 23.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b1664f94293f4e9fb9aba5e3b463695a/version/1218/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b1664f94293f4e9fb9aba5e3b463695a/version/1219/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_co6wryjq/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-23",
        "plot": "",
@@ -4685,7 +4695,7 @@
       },
       {
        "name": "המהדורה המרכזית 20.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c2b0af6434584fd58ca7b67a8753817b/version/1227/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c2b0af6434584fd58ca7b67a8753817b/version/1228/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_vdwcx1co/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-21",
        "plot": "",
@@ -4695,7 +4705,7 @@
       },
       {
        "name": "המהדורה המרכזית 19.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/de39a060bad143419940e9c9293c3166/version/1230/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/de39a060bad143419940e9c9293c3166/version/1231/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_dmah1a1t/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-19",
        "plot": "",
@@ -4705,7 +4715,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/18e2115598db4d938dce1154f036eef3/version/1226/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/18e2115598db4d938dce1154f036eef3/version/1227/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rd1q7koz/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-18",
        "plot": "",
@@ -4715,7 +4725,7 @@
       },
       {
        "name": "המהדורה המרכזית 17.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d4951273ac9d45ac923db331c2e73773/version/1232/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d4951273ac9d45ac923db331c2e73773/version/1233/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_g4vjyweh/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-17",
        "plot": "",
@@ -4725,7 +4735,7 @@
       },
       {
        "name": "המהדורה המרכזית 16.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/73bdbd8cdc8b41a4a40a4e911fc9116a/version/1226/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/73bdbd8cdc8b41a4a40a4e911fc9116a/version/1227/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_c8k0rgl0/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-16",
        "plot": "",
@@ -4735,7 +4745,7 @@
       },
       {
        "name": "המהדורה המרכזית 13.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0ab192f89f2c4981964308d7153ea005/version/1238/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0ab192f89f2c4981964308d7153ea005/version/1239/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_th7kwv41/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-13",
        "plot": "",
@@ -4745,7 +4755,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4514bfac9aa242919d87af034fca51da/version/1240/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4514bfac9aa242919d87af034fca51da/version/1241/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_27ctr4tp/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-12",
        "plot": "",
@@ -4755,7 +4765,7 @@
       },
       {
        "name": "המהדורה המרכזית 11.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3b6926a0ac6e4b2db85c6dacd7d3ea57/version/1250/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3b6926a0ac6e4b2db85c6dacd7d3ea57/version/1251/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_453qgsie/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-11",
        "plot": "",
@@ -4775,7 +4785,7 @@
       },
       {
        "name": "המהדורה המרכזית 06.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8b43e9c671a94ca88560bd46a4e7eb8e/version/1267/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8b43e9c671a94ca88560bd46a4e7eb8e/version/1268/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_1mipojcm/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-06",
        "plot": "",
@@ -4785,7 +4795,7 @@
       },
       {
        "name": "המהדורה המרכזית 05.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/dbd0f358e2864f8bb4e016cd01224cbf/version/1269/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/dbd0f358e2864f8bb4e016cd01224cbf/version/1270/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_xi0dj6xk/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-05",
        "plot": "",
@@ -4805,7 +4815,7 @@
       },
       {
        "name": "המהדורה המרכזית 03.02.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/16b98b6273da495287f238dbdd3a69bd/version/1278/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/16b98b6273da495287f238dbdd3a69bd/version/1279/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_vj8vlsi1/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-02-03",
        "plot": "",
@@ -4835,7 +4845,7 @@
       },
       {
        "name": "המהדורה המרכזית 29.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f8d5ced5c7884f39ac9cc519e3d0b224/version/1288/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f8d5ced5c7884f39ac9cc519e3d0b224/version/1289/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_katfth50/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-29",
        "plot": "",
@@ -4845,7 +4855,7 @@
       },
       {
        "name": "המהדורה המרכזית 28.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c02bddb5c861479087a37b796647d67c/version/1291/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c02bddb5c861479087a37b796647d67c/version/1292/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_zhtvr12h/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-28",
        "plot": "",
@@ -4865,7 +4875,7 @@
       },
       {
        "name": "המהדורה המרכזית 26.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/97fe4f1440c3407c9d0f4b05708c2d36/version/1296/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/97fe4f1440c3407c9d0f4b05708c2d36/version/1297/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_2es2yn9r/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-26",
        "plot": "",
@@ -4875,7 +4885,7 @@
       },
       {
        "name": "המהדורה המרכזית 22.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f8c03d6ea96145289c11e734cee6b2e0/version/1302/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f8c03d6ea96145289c11e734cee6b2e0/version/1303/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_g1b2m9vh/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-22",
        "plot": "",
@@ -4885,7 +4895,7 @@
       },
       {
        "name": "המהדורה המרכזית 21.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/872610f98df140108f3e863ec427bf2c/version/1318/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/872610f98df140108f3e863ec427bf2c/version/1319/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ysjjoi5m/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-21",
        "plot": "",
@@ -4895,7 +4905,7 @@
       },
       {
        "name": "המהדורה המרכזית 20.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/904c81510de4416aa52dc31f6a7133a2/version/1325/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/904c81510de4416aa52dc31f6a7133a2/version/1326/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_k7f27up7/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-20",
        "plot": "",
@@ -4905,7 +4915,7 @@
       },
       {
        "name": "המהדורה המרכזית 19.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/dac1f7e6d6e04ca98320959d8473086c/version/1321/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/dac1f7e6d6e04ca98320959d8473086c/version/1322/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_9vu8rq1w/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-20",
        "plot": "",
@@ -4915,7 +4925,7 @@
       },
       {
        "name": "המהדורה המרכזית 16.01.25 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/58d01508b14e42b794327fbf9c1e35cc/version/1335/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/58d01508b14e42b794327fbf9c1e35cc/version/1336/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_edbdewjf/format/applehttp/protocol/https/a.m3u8",
        "date": "2025-01-17",
        "plot": "",
@@ -6955,7 +6965,7 @@
       },
       {
        "name": "המהדורה המרכזית 02.04.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5aafc192b88d4aae83c266ddbf42ab00/version/1905/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5aafc192b88d4aae83c266ddbf42ab00/version/1906/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_j1nkugrl/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-04-03",
        "plot": "",
@@ -6985,7 +6995,7 @@
       },
       {
        "name": "המהדורה המרכזית 28.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7affbffe1b20423fa00b6be982f3d419/version/1911/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7affbffe1b20423fa00b6be982f3d419/version/1912/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_1ic0fthp/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-28",
        "plot": "",
@@ -6995,7 +7005,7 @@
       },
       {
        "name": "המהדורה המרכזית 27.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5ec2cb96df9b4c628551863dd5e12ad3/version/1917/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5ec2cb96df9b4c628551863dd5e12ad3/version/1918/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_5plz8p33/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-27",
        "plot": "",
@@ -7015,7 +7025,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7ebb1fb44ed04a8486bb8d70d4c708eb/version/1911/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7ebb1fb44ed04a8486bb8d70d4c708eb/version/1912/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_vcrvgtn5/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-26",
        "plot": "",
@@ -7035,7 +7045,7 @@
       },
       {
        "name": "המהדורה המרכזית 21.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/240586f1bdb24c61a82d16a2b5ee2ffd/version/1919/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/240586f1bdb24c61a82d16a2b5ee2ffd/version/1920/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_l45jw24o/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-21",
        "plot": "",
@@ -7055,7 +7065,7 @@
       },
       {
        "name": "המהדורה המרכזית 19.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a89ef96c5301404ba3836364916a0c7f/version/1923/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a89ef96c5301404ba3836364916a0c7f/version/1924/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_vvv4ldyf/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-19",
        "plot": "",
@@ -7065,7 +7075,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ad1314d7eacc42ddae9a541d01e33d44/version/1928/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ad1314d7eacc42ddae9a541d01e33d44/version/1929/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_zvvek395/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-18",
        "plot": "",
@@ -7085,7 +7095,7 @@
       },
       {
        "name": "המהדורה המרכזית 14.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5777fa577ea94c5cabc1895777ef8c0f/version/1930/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5777fa577ea94c5cabc1895777ef8c0f/version/1931/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_6dp92mjn/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-14",
        "plot": "",
@@ -7105,7 +7115,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/475f5dff77d74f589ecdf54b10b0ee87/version/1932/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/475f5dff77d74f589ecdf54b10b0ee87/version/1933/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_jzion96b/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-12",
        "plot": "",
@@ -7135,7 +7145,7 @@
       },
       {
        "name": "המהדורה המרכזית 07.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e2bce1a79b734903a04d44a97284b680/version/1942/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e2bce1a79b734903a04d44a97284b680/version/1943/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_kv7x4rvo/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-07",
        "plot": "",
@@ -7155,7 +7165,7 @@
       },
       {
        "name": "המהדורה המרכזית 05.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c7ba0984df96442eadac4768004f7ef3/version/1946/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c7ba0984df96442eadac4768004f7ef3/version/1947/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_r45m3sb9/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-05",
        "plot": "",
@@ -7165,7 +7175,7 @@
       },
       {
        "name": "המהדורה המרכזית 04.03.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/80afc88348124016a7eabbcbf608cdfb/version/1944/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/80afc88348124016a7eabbcbf608cdfb/version/1945/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_q4sp3h5w/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-03-04",
        "plot": "",
@@ -7195,7 +7205,7 @@
       },
       {
        "name": "המהדורה המרכזית 28.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0e589d045693470caf36c652596ffba8/version/1955/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0e589d045693470caf36c652596ffba8/version/1956/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_8kn3dm6k/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-28",
        "plot": "",
@@ -7205,7 +7215,7 @@
       },
       {
        "name": "שיחת היום 28.02.24 - התכנית המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c31ac4b98ec34b04b06af34d83d2ebf0/version/1958/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c31ac4b98ec34b04b06af34d83d2ebf0/version/1959/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_nrpzebtl/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-28",
        "plot": "",
@@ -7215,7 +7225,7 @@
       },
       {
        "name": "המהדורה המרכזית 27.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/437c7ba679d94563b5a07272008ca402/version/1966/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/437c7ba679d94563b5a07272008ca402/version/1967/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_q0dxkpw5/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-27",
        "plot": "",
@@ -7235,7 +7245,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b52d3ae3bd224ac39af689f0e4513fe1/version/1964/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b52d3ae3bd224ac39af689f0e4513fe1/version/1965/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ajdf0pxm/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-25",
        "plot": "",
@@ -7245,7 +7255,7 @@
       },
       {
        "name": "המהדורה המרכזית 22.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c6d23c0200e54c409ae2ee625ba50d27/version/1970/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c6d23c0200e54c409ae2ee625ba50d27/version/1971/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_08uqzv17/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-22",
        "plot": "",
@@ -7255,7 +7265,7 @@
       },
       {
        "name": "המהדורה המרכזית 21.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/623ef52d870a4e26be18c596370929fe/version/1991/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/623ef52d870a4e26be18c596370929fe/version/1992/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_s4vsakwg/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-21",
        "plot": "",
@@ -7265,7 +7275,7 @@
       },
       {
        "name": "המהדורה המרכזית 20.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/73d7ba2fa9864847946418bc6b5e9cbb/version/1971/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/73d7ba2fa9864847946418bc6b5e9cbb/version/1972/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ehxqt026/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-20",
        "plot": "",
@@ -7275,7 +7285,7 @@
       },
       {
        "name": "המהדורה המרכזית 19.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7f258ebffe864759a76af51cc5dd0a55/version/1970/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7f258ebffe864759a76af51cc5dd0a55/version/1971/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_b0l612ho/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-19",
        "plot": "",
@@ -7285,7 +7295,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/523f2458725c45448f6957c34e994b50/version/1971/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/523f2458725c45448f6957c34e994b50/version/1972/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qv7ow3ht/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-18",
        "plot": "",
@@ -7315,7 +7325,7 @@
       },
       {
        "name": "המהדורה המרכזית 13.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4d8ad8f97a5b4d709492a0fe10581e64/version/1986/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4d8ad8f97a5b4d709492a0fe10581e64/version/1987/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_4zghy8bs/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-13",
        "plot": "",
@@ -7325,7 +7335,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b9d8df030a174a818754bfda8211f2a9/version/1996/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b9d8df030a174a818754bfda8211f2a9/version/1997/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qgltenx6/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-12",
        "plot": "",
@@ -7365,7 +7375,7 @@
       },
       {
        "name": "שיחת היום 08.02.24 - התכנית המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e32394bfde694da881698754fee50eca/version/1998/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e32394bfde694da881698754fee50eca/version/1999/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_8g1c593k/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-08",
        "plot": "",
@@ -7385,7 +7395,7 @@
       },
       {
        "name": "המהדורה המרכזית 06.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ea3638ab7abb4daeaf0ba2aa3e91638e/version/1992/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ea3638ab7abb4daeaf0ba2aa3e91638e/version/1993/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_leh5592e/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-06",
        "plot": "",
@@ -7405,7 +7415,7 @@
       },
       {
        "name": "המהדורה המרכזית 04.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/aa834b3853714676aeb4a9d09b4ffcfa/version/1997/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/aa834b3853714676aeb4a9d09b4ffcfa/version/1998/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_m8en0hz9/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-04",
        "plot": "",
@@ -7415,7 +7425,7 @@
       },
       {
        "name": "המהדורה המרכזית 01.02.24 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7c15720999ec4ea0abb1333a9e8680dd/version/2006/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7c15720999ec4ea0abb1333a9e8680dd/version/2007/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_hgk5a0rj/format/applehttp/protocol/https/a.m3u8",
        "date": "2024-02-01",
        "plot": "",
@@ -8275,7 +8285,7 @@
       },
       {
        "name": "המהדורה המרכזית 31.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d4b0f8a9690344399dc60e8e2099f86e/version/2169/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d4b0f8a9690344399dc60e8e2099f86e/version/2170/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_3l8t1ql9/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-11-02",
        "plot": "",
@@ -8285,7 +8295,7 @@
       },
       {
        "name": "המהדורה המרכזית 01.11.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5c36b06996314bd89bf5b55693b6c499/version/2184/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5c36b06996314bd89bf5b55693b6c499/version/2185/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_tqtisukn/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-11-01",
        "plot": "",
@@ -8335,7 +8345,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/18d4db4100744d2fb83ccbde09fd8af9/version/2185/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/18d4db4100744d2fb83ccbde09fd8af9/version/2186/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_nl8engzi/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-26",
        "plot": "",
@@ -8345,7 +8355,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/cd3206496af0466081dd5e1b1ede409c/version/2188/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/cd3206496af0466081dd5e1b1ede409c/version/2189/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_3hdp9jhe/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-24",
        "plot": "",
@@ -8355,7 +8365,7 @@
       },
       {
        "name": "המהדורה המרכזית 23.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/53a2e39854db4d83b1f84762cf827859/version/2192/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/53a2e39854db4d83b1f84762cf827859/version/2193/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_5w3qtfm9/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-24",
        "plot": "",
@@ -8425,7 +8435,7 @@
       },
       {
        "name": "המהדורה המרכזית 16.10.23 - המהדורה המלאה חלק א",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d1947bbfe7d748db9398760dd9186de4/version/2199/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d1947bbfe7d748db9398760dd9186de4/version/2200/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_exy8krqv/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-17",
        "plot": "",
@@ -8445,7 +8455,7 @@
       },
       {
        "name": "המהדורה המרכזית 14.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/744359d20c4c49b8b3323946f09a1d14/version/2204/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/744359d20c4c49b8b3323946f09a1d14/version/2205/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_oyx0fkjc/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-15",
        "plot": "",
@@ -8515,7 +8525,7 @@
       },
       {
        "name": "המהדורה המרכזית 10.10.23 - המהדורה המלאה - חלק א",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/76f792cba44d4598b1e43438a2d321f9/version/2217/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/76f792cba44d4598b1e43438a2d321f9/version/2218/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_u6qg7a12/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-10",
        "plot": "",
@@ -8525,7 +8535,7 @@
       },
       {
        "name": "המהדורה המרכזית 09.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/50e5d01de4964eb99b56e9f59896651b/version/2216/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/50e5d01de4964eb99b56e9f59896651b/version/2217/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_mz2tk1jv/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-09",
        "plot": "",
@@ -8535,7 +8545,7 @@
       },
       {
        "name": "המהדורה המרכזית 08.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/35509269fe9c416288927b6425563875/version/2223/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/35509269fe9c416288927b6425563875/version/2224/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_xqdxegfr/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-08",
        "plot": "",
@@ -8545,7 +8555,7 @@
       },
       {
        "name": "המהדורה המרכזית 07.10.23 - ישראל במלחמה - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/431bf0e4be4c4b45a977da31c073a8be/version/2216/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/431bf0e4be4c4b45a977da31c073a8be/version/2217/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_kvop467t/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-08",
        "plot": "",
@@ -8585,7 +8595,7 @@
       },
       {
        "name": "המהדורה המרכזית 02.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fdd34e6c52b3486e80b1dbadb2720e0c/version/2229/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fdd34e6c52b3486e80b1dbadb2720e0c/version/2230/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_8ffn4mcx/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-02",
        "plot": "",
@@ -8605,7 +8615,7 @@
       },
       {
        "name": "המהדורה המרכזית 01.10.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/bc88eeff709d47aa970a0aede6c56bf5/version/2227/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/bc88eeff709d47aa970a0aede6c56bf5/version/2228/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_k987jkz9/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-10-01",
        "plot": "",
@@ -8645,7 +8655,7 @@
       },
       {
        "name": "המהדורה המרכזית 21.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/82978dfe1ab9428aaeeca4f409f89442/version/2239/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/82978dfe1ab9428aaeeca4f409f89442/version/2240/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ivlwpxtf/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-21",
        "plot": "",
@@ -8665,7 +8675,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6bf5868f489f44a2b6113367ff6e3cc1/version/2239/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6bf5868f489f44a2b6113367ff6e3cc1/version/2240/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_p0w4846l/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-18",
        "plot": "",
@@ -8675,7 +8685,7 @@
       },
       {
        "name": "המהדורה המרכזית 17.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f6a30718fd204675943ac8bfa9cc3276/version/2243/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f6a30718fd204675943ac8bfa9cc3276/version/2244/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rt872eas/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-17",
        "plot": "",
@@ -8695,7 +8705,7 @@
       },
       {
        "name": "המהדורה המרכזית 11.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9d6324f42c894e96b22447d3124d170f/version/2245/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9d6324f42c894e96b22447d3124d170f/version/2246/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_d1w1ly7o/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-12",
        "plot": "",
@@ -8705,7 +8715,7 @@
       },
       {
        "name": "המהדורה המרכזית 03.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/1cc3b5eb9b434aa19cf735a73375bd77/version/2246/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/1cc3b5eb9b434aa19cf735a73375bd77/version/2247/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qrg702kk/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-08",
        "plot": "",
@@ -8715,7 +8725,7 @@
       },
       {
        "name": "המהדורה המרכזית 30.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/662af19aabc74483975526d39737ee87/version/2255/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/662af19aabc74483975526d39737ee87/version/2256/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_mlfqs920/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-07",
        "plot": "",
@@ -8725,7 +8735,7 @@
       },
       {
        "name": "המהדורה המרכזית 23.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a25d7e19178d46ea82cf810bf4a8d5ea/version/2256/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a25d7e19178d46ea82cf810bf4a8d5ea/version/2257/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_zgpi92cc/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-07",
        "plot": "",
@@ -8735,7 +8745,7 @@
       },
       {
        "name": "המהדורה המרכזית 07.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/eb495f15b9e34ebab108cb4ad8f4af8b/version/2259/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/eb495f15b9e34ebab108cb4ad8f4af8b/version/2260/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_oqixu1ff/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-07",
        "plot": "",
@@ -8745,7 +8755,7 @@
       },
       {
        "name": "המהדורה המרכזית 06.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/89a15b536361486e9574bacd8e37d1ad/version/2262/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/89a15b536361486e9574bacd8e37d1ad/version/2263/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_nyf9z7sl/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-06",
        "plot": "",
@@ -8755,7 +8765,7 @@
       },
       {
        "name": "המהדורה המרכזית 05.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/85d5e0b9703944a689548e1a64d70413/version/2268/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/85d5e0b9703944a689548e1a64d70413/version/2269/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_kyf2n1dw/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-05",
        "plot": "",
@@ -8765,7 +8775,7 @@
       },
       {
        "name": "המהדורה המרכזית 04.09.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8793a409041a4a8aa25c488fb39c789d/version/2260/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8793a409041a4a8aa25c488fb39c789d/version/2261/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_j8tfpsma/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-04",
        "plot": "",
@@ -8775,7 +8785,7 @@
       },
       {
        "name": "המהדורה המרכזית 31.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fa170f4dc7004320bb674bd7dde92830/version/2268/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fa170f4dc7004320bb674bd7dde92830/version/2269/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_gtmvek0p/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-09-03",
        "plot": "",
@@ -8785,7 +8795,7 @@
       },
       {
        "name": "המהדורה המרכזית 29.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/450507ece87141b2824b121db51f027f/version/2271/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/450507ece87141b2824b121db51f027f/version/2272/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_tw7xvqgk/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-08-29",
        "plot": "",
@@ -8795,7 +8805,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/43a7dc18a37b4e5283e68508276660e8/version/2272/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/43a7dc18a37b4e5283e68508276660e8/version/2273/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_zk9c2hw6/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-08-25",
        "plot": "",
@@ -8805,7 +8815,7 @@
       },
       {
        "name": "המהדורה המרכזית 22.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/60eeb43066a746f2b5f8e4562ee2172d/version/2278/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/60eeb43066a746f2b5f8e4562ee2172d/version/2279/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_8vao5t30/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-08-23",
        "plot": "",
@@ -8815,7 +8825,7 @@
       },
       {
        "name": "המהדורה המרכזית 21.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/44fab873cfaa4a2c96e3253538669cca/version/2279/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/44fab873cfaa4a2c96e3253538669cca/version/2280/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_v2pn4vbw/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-08-21",
        "plot": "",
@@ -8825,7 +8835,7 @@
       },
       {
        "name": "המהדורה המרכזית 20.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/50f18ae808f84111bdd6ec0e7fb91dfb/version/2278/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/50f18ae808f84111bdd6ec0e7fb91dfb/version/2279/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_kj6svfe3/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-08-21",
        "plot": "",
@@ -8835,7 +8845,7 @@
       },
       {
        "name": "המהדורה המרכזית 17.08.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9d2f92736ab14c599656b127505f30fc/version/2272/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9d2f92736ab14c599656b127505f30fc/version/2273/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_i265l9qr/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-08-17",
        "plot": "",
@@ -9105,7 +9115,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.06.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0c97307a8e0f4ed7bba1c02a50e41350/version/2363/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0c97307a8e0f4ed7bba1c02a50e41350/version/2364/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_lxufexad/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-07-06",
        "plot": "",
@@ -9255,7 +9265,7 @@
       },
       {
        "name": "המהדורה המרכזית 20.06.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6ee2d7f205f44a1b86438ccfc0f0dc5a/version/2398/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6ee2d7f205f44a1b86438ccfc0f0dc5a/version/2399/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_7hz2k63o/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-06-21",
        "plot": "",
@@ -9265,7 +9275,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.06.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c2167d66fa764460806c24e392a3dcda/version/2395/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c2167d66fa764460806c24e392a3dcda/version/2396/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ca8e52es/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-06-18",
        "plot": "",
@@ -9315,7 +9325,7 @@
       },
       {
        "name": "המהדורה המרכזית 11.06.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7e47f58c450d4b5db5580e3e1d222d86/version/2407/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7e47f58c450d4b5db5580e3e1d222d86/version/2408/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_djeugfqi/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-06-11",
        "plot": "",
@@ -9375,7 +9385,7 @@
       },
       {
        "name": "המהדורה המרכזית 01.06.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/2389274f5e1b40e59a38e995397067fe/version/2423/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/2389274f5e1b40e59a38e995397067fe/version/2424/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_6kxu2t6z/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-06-01",
        "plot": "",
@@ -10205,7 +10215,7 @@
       },
       {
        "name": "המהדורה המרכזית 30.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e1fc866f2dc141fea854d2e8e9e5b841/version/1578/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e1fc866f2dc141fea854d2e8e9e5b841/version/1579/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_d95deton/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10225,7 +10235,7 @@
       },
       {
        "name": "המהדורה המרכזית 29.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7fddd1c25f5745bdb693a49868efaaf2/version/1581/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7fddd1c25f5745bdb693a49868efaaf2/version/1582/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_0075b44c/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10235,7 +10245,7 @@
       },
       {
        "name": "המהדורה המרכזית 31.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a45b10900ef745029cab8f89e0304e00/version/1579/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a45b10900ef745029cab8f89e0304e00/version/1580/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_a1mouyzl/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10245,7 +10255,7 @@
       },
       {
        "name": "המהדורה המרכזית 25.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ef44327549ed4588a0362a36e305413b/version/1580/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ef44327549ed4588a0362a36e305413b/version/1581/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_3hio5f46/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10265,7 +10275,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/83e28382101642f780067c28febc07f0/version/1581/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/83e28382101642f780067c28febc07f0/version/1582/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_329h9ogf/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10285,7 +10295,7 @@
       },
       {
        "name": "המהדורה המרכזית 17.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8069f71a07034b76ac35876d625e21da/version/1580/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8069f71a07034b76ac35876d625e21da/version/1581/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qgizv842/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10295,7 +10305,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5137a01f12e543f5967acba1a0d73523/version/1582/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5137a01f12e543f5967acba1a0d73523/version/1583/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_3ld1nnjv/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10315,7 +10325,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/719d147c8c044144938699c58813bade/version/1583/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/719d147c8c044144938699c58813bade/version/1584/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_izxo8sld/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10335,7 +10345,7 @@
       },
       {
        "name": "המהדורה המרכזית 11.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/eb6639966c7446f8962bb174335613d1/version/1577/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/eb6639966c7446f8962bb174335613d1/version/1578/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_4uv923rv/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10345,7 +10355,7 @@
       },
       {
        "name": "המהדורה המרכזית 09.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/93d001a89a114ddf9412b2178ec6562a/version/1577/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/93d001a89a114ddf9412b2178ec6562a/version/1578/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_l87s4p9w/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10385,7 +10395,7 @@
       },
       {
        "name": "המהדורה המרכזית 29.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e389cf8a92614ec4bce50ebe8de65ddf/version/1583/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e389cf8a92614ec4bce50ebe8de65ddf/version/1584/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ghe0k4b2/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10395,7 +10405,7 @@
       },
       {
        "name": "המהדורה המרכזית 28.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d9bad43d086149efa6286650dab70b5f/version/1582/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d9bad43d086149efa6286650dab70b5f/version/1583/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_gczxc40y/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10405,7 +10415,7 @@
       },
       {
        "name": "המהדורה המרכזית 22.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a4b5bcc19401404c95fc28ea8d48806f/version/1577/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a4b5bcc19401404c95fc28ea8d48806f/version/1578/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rbg367pj/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10425,7 +10435,7 @@
       },
       {
        "name": "המהדורה המרכזית 19.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3f62a806cd36497e916f541e52cccf1e/version/1584/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3f62a806cd36497e916f541e52cccf1e/version/1585/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_x2jaioiu/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10435,7 +10445,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0095dc7f05de4ea0a3abe3c7c0af91eb/version/1581/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0095dc7f05de4ea0a3abe3c7c0af91eb/version/1582/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_izstwdj0/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10445,7 +10455,7 @@
       },
       {
        "name": "המהדורה המרכזית 21.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a9c7553a65ce45aaa8fde9b36d06959d/version/1582/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a9c7553a65ce45aaa8fde9b36d06959d/version/1583/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_unoqd9ad/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10455,7 +10465,7 @@
       },
       {
        "name": "המהדורה המרכזית 15.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/84c85da27c074f5abb2fb5928aef6765/version/1581/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/84c85da27c074f5abb2fb5928aef6765/version/1582/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_9lsukv9i/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10465,7 +10475,7 @@
       },
       {
        "name": "המהדורה המרכזית 14.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/19a2471d28f94e74a46d0657deca19ca/version/1576/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/19a2471d28f94e74a46d0657deca19ca/version/1577/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_4kbj460j/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10475,7 +10485,7 @@
       },
       {
        "name": "המהדורה המרכזית 13.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a374b4b55e5a45e4b6418e18b2eefa63/version/1582/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a374b4b55e5a45e4b6418e18b2eefa63/version/1583/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_lucpis9o/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10485,7 +10495,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/dc2cb8620253410abc157921f6b4b7c5/version/1580/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/dc2cb8620253410abc157921f6b4b7c5/version/1581/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_61vyy4hw/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10495,7 +10505,7 @@
       },
       {
        "name": "המהדורה המרכזית 11.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/907d4924c2664ed1b7fd2dfe26e48b8d/version/1583/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/907d4924c2664ed1b7fd2dfe26e48b8d/version/1584/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rssusbk1/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10505,7 +10515,7 @@
       },
       {
        "name": "המהדורה המרכזית 04.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a8d624733a98441cbfc2b232a6b271f8/version/1583/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/a8d624733a98441cbfc2b232a6b271f8/version/1584/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_j3kynisv/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10515,7 +10525,7 @@
       },
       {
        "name": "המהדורה המרכזית 30.06.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8ff351ec795d49a29c110b1b38a3da38/version/1586/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8ff351ec795d49a29c110b1b38a3da38/version/1587/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_4j33uusq/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10525,7 +10535,7 @@
       },
       {
        "name": "המהדורה המרכזית 29.06.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6d618bb9624c4594aa7644a9c9470278/version/1582/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6d618bb9624c4594aa7644a9c9470278/version/1583/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_x8juxdrg/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10535,7 +10545,7 @@
       },
       {
        "name": "המהדורה המרכזית 24.06.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8b805f6c48284502bb727394621e5918/version/1583/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/8b805f6c48284502bb727394621e5918/version/1584/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_mo3a1m1m/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10545,7 +10555,7 @@
       },
       {
        "name": "המהדורה המרכזית 23.06.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7f707d9450684a4e991ef6e4fb8207bd/version/1586/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7f707d9450684a4e991ef6e4fb8207bd/version/1587/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_z40fj2a2/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10575,7 +10585,7 @@
       },
       {
        "name": "המהדורה המרכזית 02.04.23 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9915f5764f3643a59515ba59c23fd945/version/2437/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9915f5764f3643a59515ba59c23fd945/version/2438/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_nqhtzwe5/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "",
@@ -10585,7 +10595,7 @@
       },
       {
        "name": "המהדורה המרכזית 15.08.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/02fbd6c872d2455bb499422ba589341b/version/1577/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/02fbd6c872d2455bb499422ba589341b/version/1578/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_0037unmq/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "",
@@ -10595,7 +10605,7 @@
       },
       {
        "name": "המהדורה המרכזית 01.07.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/29b8e04333614b3ca773f4eb67b80201/version/1584/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/29b8e04333614b3ca773f4eb67b80201/version/1585/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_fwm0zbnd/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "",
@@ -10605,7 +10615,7 @@
       },
       {
        "name": "המהדורה המרכזית 05.10.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7b2b8a2046064153b880f14c4f34edca/version/1584/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7b2b8a2046064153b880f14c4f34edca/version/1585/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rqwmeyl9/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "",
@@ -10615,7 +10625,7 @@
       },
       {
        "name": "המהדורה המרכזית 18.11.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/811bf40c585d43d2a7e555ce51ff3426/version/1586/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/811bf40c585d43d2a7e555ce51ff3426/version/1587/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_g6g1iumf/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "",
@@ -10625,7 +10635,7 @@
       },
       {
        "name": "המהדורה המרכזית 14.11.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/21d78205b6004afcba55c0ef059a0f7b/version/1581/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/21d78205b6004afcba55c0ef059a0f7b/version/1582/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_9xbysh30/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "",
@@ -10645,7 +10655,7 @@
       },
       {
        "name": "המהדורה המרכזית 17.11.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f412ebb479ee40348212b5cfa9d66da6/version/1577/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f412ebb479ee40348212b5cfa9d66da6/version/1578/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ti33nomz/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "",
@@ -10675,7 +10685,7 @@
       },
       {
        "name": "המהדורה המרכזית 12.10.21 - המהדורה המלאה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/92a401442ae44bc19ffe52e666b1e723/version/1581/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/92a401442ae44bc19ffe52e666b1e723/version/1582/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_56c28j61/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "",

@@ -6,16 +6,46 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295800",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295914",
    "plot": "",
-   "updated": "2026-12-06 14:02",
+   "updated": "2026-12-07 01:08",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "צפו בשערים: ברנטפורד – מנצ'סטר סיטי 1:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295800",
+       "name": "תקציר: טוטנהאם – ארסנל 1:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295914",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124684/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2016251/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: קודוס עם חצי מספרת אדירה, גבריאל השווה בנגיחה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295914",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124585/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2016073/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשער: קודוס כבש בחצי מספרת אדירה והעלה את טוטנהאם ל-0:1 מול ארסנל",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295914",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124576/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2016001/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מנצ'סטר סיטי ספגה שער ביזארי וסיימה רק ב-1:1 עם ברנטפורד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295800",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124441/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -71,36 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2014794/",
-       "season": ""
-      },
-      {
-       "name": "צפו: מנצ'סטר יונייטד הוציאה עצבים עם 0:3 במחצית מול קובנטרי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295721",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124255/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2014779/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: אחרי הכאוס, צמד מהיר של קונייה העלה את יונייטד ל-0:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295716",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124232/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2014758/",
-       "season": ""
-      },
-      {
-       "name": "צפו: צ'לסי המתקאמבקת הביסה 0:3 את ליברפול, ברקולה הורחק",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295693",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124173/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2014632/",
        "season": ""
       }
      ]

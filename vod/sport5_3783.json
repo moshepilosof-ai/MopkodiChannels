@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "3783",
    "series_id": "3783",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1815313.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
    "plot": "",
-   "updated": "2026-12-06 13:26",
+   "updated": "2026-12-07 00:39",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "הרצף נמשך: 0:2 להפועל ב\"ש מול בית\"ר ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_061226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_061226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12417%26Vi=571286&post",
+       "season": ""
+      },
       {
        "name": "סיימה סיבוב בטעם טוב: 0:2 למכבי חיפה בדרבי",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1815313.jpg",
@@ -202,22 +212,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12392%26Vi=566604",
        "season": ""
-      },
-      {
-       "name": "ובמקום ה-1: הפועל ת\"א עם 1:0 דרמטי על ב\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801895.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_HTA_081126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_HTA_081126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12392%26Vi=566867&po",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל - 2026/27",
      "channels": [
+      {
+       "name": "הרצף נמשך: 0:2 להפועל ב\"ש מול בית\"ר ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_061226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_061226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
       {
        "name": "סיימה סיבוב בטעם טוב: 0:2 למכבי חיפה בדרבי",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1815313.jpg",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "ובמקום ה-1: הפועל ת\"א עם 1:0 דרמטי על ב\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801895.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_HTA_081126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_HTA_081126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27"
       }
      ]
@@ -2474,6 +2474,16 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "הרצף נמשך: 0:2 להפועל ב\"ש מול בית\"ר ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_061226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_061226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "סיימה סיבוב בטעם טוב: 0:2 למכבי חיפה בדרבי",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1815313.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HAIFA_051226/HLS/playlist.m3u8",
@@ -2661,16 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "ובמקום ה-1: הפועל ת\"א עם 1:0 דרמטי על ב\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801895.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_HTA_081126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_HTA_081126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]

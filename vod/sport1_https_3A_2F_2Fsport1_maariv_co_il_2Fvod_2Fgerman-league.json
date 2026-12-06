@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fgerman-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fgerman-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295748",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295895",
    "plot": "",
-   "updated": "2026-12-06 14:02",
+   "updated": "2026-12-07 01:09",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: ר.ב. לייפציג – מיינץ 3:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295748",
+       "name": "תקציר: שאלקה 04 – דורטמונד 1:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295895",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124686/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2016276/",
+       "season": ""
+      },
+      {
+       "name": "צפו: לייפציג ספגה 3:1 ביתי ממיינץ ונעצרה אחרי ארבעה משחקים ללא הפסד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295748",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124268/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/german-league/video/2008804/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: שער של פולקרוג בתוספת הזמן העניק לורדר ברמן נקודה יקרה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294736",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122322/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/2007958/",
        "season": ""
       }
      ]
