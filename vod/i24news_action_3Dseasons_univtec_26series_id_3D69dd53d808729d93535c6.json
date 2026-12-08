@@ -8,11 +8,21 @@
    "series_id": "action_3Dseasons_univtec_26series_id_3D69dd53d808729d93535c6",
    "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/uploaded/0f1b0313-de1b-4c86-99ae-d442bb0bf447.jpeg",
    "plot": "המהדורה השנייה ביום שמביאה את כל הסיפורים החשובים של היום, עדכונים שוטפים ושידורים חיים מכל הזירות הרלוונטיות בהשתתפות נבחרת הכתבים והפרשנים של הערוץ.",
-   "updated": "2026-12-07 14:17",
+   "updated": "2026-12-08 06:01",
    "sub_categories": [
     {
      "name": "דצמבר 2026",
      "channels": [
+      {
+       "name": "מהדורת חמש 07-12-26",
+       "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71801521343.jpg",
+       "url": "https://i24israel.vod.immergo.tv/i24israel/transcoded/b3b36a10-2060-47fe-9c2e-45d1b32efcb1/hls/master.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://i24israel.vod.immergo.tv/i24israel/transcoded/b3b36a10-2060-47fe-9c2e-45d1b32efcb1/hls/master.m3u8",
+       "season": "דצמבר 2026"
+      },
       {
        "name": "מהדורת חמש 06-12-26",
        "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71759197253.jpg",

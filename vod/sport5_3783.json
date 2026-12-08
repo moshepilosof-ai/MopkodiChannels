@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "3783",
    "series_id": "3783",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1816511.jpg",
    "plot": "",
-   "updated": "2026-12-07 14:44",
+   "updated": "2026-12-08 06:25",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "שקעו בבוץ: הפועל ת\"א ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1816511.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_071226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_071226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12417%26Vi=571442&poster=",
+       "season": ""
+      },
+      {
+       "name": "שער ובישול לדאבו: מכבי נתניה ניצחה 1:3 את מכבי פ\"ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1816496.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_NETANYA_MPT071226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_NETANYA_MPT071226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12417%26Vi=571439&post",
+       "season": ""
+      },
       {
        "name": "הרצף נמשך: 0:2 להפועל ב\"ש מול בית\"ר ירושלים",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
@@ -192,32 +212,32 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HHIAFA_NEW_281126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12414%26Vi=569282&pos",
        "season": ""
-      },
-      {
-       "name": "לא חזרה מהפגרה: הפועל ת\"א הפסידה 2:0 למכבי פ\"ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1811237.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MPT_271126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MPT_271126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12414%26Vi=569206&poster",
-       "season": ""
-      },
-      {
-       "name": "שישי לוהט: מכבי ת\"א ומכבי פ\"ת נפרדו ב-2:2 דרמטי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1800586.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12392%26Vi=566604",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל - 2026/27",
      "channels": [
+      {
+       "name": "שקעו בבוץ: הפועל ת\"א ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1816511.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_071226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_071226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
+      {
+       "name": "שער ובישול לדאבו: מכבי נתניה ניצחה 1:3 את מכבי פ\"ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1816496.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_NETANYA_MPT071226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_NETANYA_MPT071226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
       {
        "name": "הרצף נמשך: 0:2 להפועל ב\"ש מול בית\"ר ירושלים",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
@@ -396,26 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HHIAFA_NEW_281126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "לא חזרה מהפגרה: הפועל ת\"א הפסידה 2:0 למכבי פ\"ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1811237.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MPT_271126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MPT_271126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "שישי לוהט: מכבי ת\"א ומכבי פ\"ת נפרדו ב-2:2 דרמטי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1800586.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27"
       }
      ]
@@ -2474,6 +2474,26 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "שקעו בבוץ: הפועל ת\"א ובני סכנין נפרדו ב-0:0",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1816511.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_071226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_071226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "שער ובישול לדאבו: מכבי נתניה ניצחה 1:3 את מכבי פ\"ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1816496.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_NETANYA_MPT071226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_NETANYA_MPT071226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "הרצף נמשך: 0:2 להפועל ב\"ש מול בית\"ר ירושלים",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1815945.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_061226/HLS/playlist.m3u8",
@@ -2651,26 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HHIAFA_NEW_281126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "לא חזרה מהפגרה: הפועל ת\"א הפסידה 2:0 למכבי פ\"ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1811237.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MPT_271126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MPT_271126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "שישי לוהט: מכבי ת\"א ומכבי פ\"ת נפרדו ב-2:2 דרמטי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1800586.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_NPT_NEW_061126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -26087,6 +26087,41 @@
        "page": "",
        "id": "https://playern.sport5.co.il/vidclean/sportsvid/player.html?clipId=/delivery/b7/f1/b7f17d54-b0cd-4e11-9c36-015ad9f15ffe/190820172109_nm_vtr_tak_ashdod_mpt_190817._,350k,750k,550k,1000k,1400k,.mp4&Type",
        "season": "ליגת העל - 2017/18 - 2017/18 - העונה הסדירה - העונה הסדירה - מחזור 1"
+      }
+     ]
+    },
+    {
+     "name": "ליגת העל - 2016/17 - 2016/17 - פלייאוף עליון - פלייאוף עליון - מחזור 36",
+     "channels": [
+      {
+       "name": "יש אירופה: בית\"ר ניצחה 0:2 את מכבי",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/709124.jpg",
+       "url": "https://rgevod.akamaized-staging.net/vodedge/_definst_/mp4:rge/video/delivery/ed/38/ed380ee4-fdd1-4632-aebb-bcf15ca99b0e/200520172210_nm_tak_mta_beitar_200517/chunklist_b1600000.m3u8",
+       "date": "",
+       "plot": "בית\"ר י-ם הבטיחה את הכרטיס לאירופה אחרי ניצחון מכובד בחוץ על מכבי ת\"א",
+       "page": "",
+       "id": "https://playern.sport5.co.il/vidclean/sportsvid/player.html?clipId=/delivery/ed/38/ed380ee4-fdd1-4632-aebb-bcf15ca99b0e/200520172210_nm_tak_mta_beitar_200517_,550k,350k,1600k,1100k,800k,.mp4&Type=vod&",
+       "season": "ליגת העל - 2016/17 - 2016/17 - פלייאוף עליון - פלייאוף עליון - מחזור 36"
+      },
+      {
+       "name": "טוב שנגמר: 0:0 ושני מורחקים לחיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/709138.jpg",
+       "url": "https://rgevod.akamaized-staging.net/vodedge/_definst_/mp4:rge/video/delivery/eb/bc/ebbccd19-a6d1-486b-8261-8ca790db63af/200520172210_nm_tak_m_haifa_mpt_205017/chunklist_b1600000.m3u8",
+       "date": "",
+       "plot": "העונה העגומה של הירוקים הסתיימה בעוד משחק חלש מול מכבי פ\"ת",
+       "page": "",
+       "id": "https://playern.sport5.co.il/vidclean/sportsvid/player.html?clipId=/delivery/eb/bc/ebbccd19-a6d1-486b-8261-8ca790db63af/200520172210_nm_tak_m_haifa_mpt_205017_,1600k,350k,800k,1100k,550k,.mp4&Type=vod",
+       "season": "ליגת העל - 2016/17 - 2016/17 - פלייאוף עליון - פלייאוף עליון - מחזור 36"
+      },
+      {
+       "name": "הפועל ב\"ש סיימה את העונה בסטייל",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/709101.jpg",
+       "url": "https://sport5-vh.akamaihd.net/i/video/delivery/2c/c5/2cc5fb27-fb96-4982-a308-c38f4f545ad1/200520172109_nm_tak_bash_200517_,110,160,80,35,55,0k.mp4.csmil/master.m3u8",
+       "date": "",
+       "plot": "הפועל ב\"ש שמרה על המאזן הביתי המדהים גם מול סכנין במחזור הנעילה",
+       "page": "",
+       "id": "https://sport5-vh.akamaihd.net/i/video/delivery/2c/c5/2cc5fb27-fb96-4982-a308-c38f4f545ad1/200520172109_nm_tak_bash_200517_,110,160,80,35,55,0k.mp4.csmil/master.m3u8",
+       "season": "ליגת העל - 2016/17 - 2016/17 - פלייאוף עליון - פלייאוף עליון - מחזור 36"
       }
      ]
     },

@@ -6,16 +6,36 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295990",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296104",
    "plot": "",
-   "updated": "2026-12-07 15:15",
+   "updated": "2026-12-08 06:56",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: יובנטוס – אודינזה 0:4",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295990",
+       "name": "תקציר ליגה איטלקית: פיורנטינה – קליארי 1:3",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296104",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124943/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/serie-a/video/2017226/",
+       "season": ""
+      },
+      {
+       "name": "צפו: ונציה חזרה מפיגור וניצחה את ססואולו, קאמבק מרגש לאדורנטה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296103",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124881/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/serie-a/video/2017206/",
+       "season": ""
+      },
+      {
+       "name": "צפו: לפני המשחק מול הפועל באר שבע, יובנטוס הביסה 0:4 את אודינזה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295990",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124685/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -81,26 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/eredivisie/video/2015911/",
-       "season": ""
-      },
-      {
-       "name": "צפו: מנצ'סטר סיטי ספגה שער ביזארי וסיימה רק ב-1:1 עם ברנטפורד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295800",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124441/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2015128/",
-       "season": ""
-      },
-      {
-       "name": "צפו: אחרי הכאוס במתחם האימונים, יונייטד התפוצצה עם 1:3 מול קובנטרי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295750",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124409/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2014994/",
        "season": ""
       }
      ]
