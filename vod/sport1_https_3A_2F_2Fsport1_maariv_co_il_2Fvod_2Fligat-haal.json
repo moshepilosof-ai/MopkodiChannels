@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296078",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296254",
    "plot": "",
-   "updated": "2026-12-09 05:00",
+   "updated": "2026-12-09 18:32",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר ליגת העל: מכבי נתניה – מכבי פתח תקוה 1:3",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296078",
+       "name": "שערי השבוע",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296254",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125119/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2018295/",
+       "season": ""
+      },
+      {
+       "name": "צפו: שער ובישול לדאבו, נתניה ניצחה 1:3 את מכבי פ\"ת ועלתה למקום הרביעי",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296078",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124927/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2016170/",
-       "season": ""
-      },
-      {
-       "name": "משטרת ישראל: נעצרו חשודים בהשלכת אבנים על אוטובוס אוהדי הפועל ירושלים",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294852",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124497/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2015635/",
        "season": ""
       }
      ]
