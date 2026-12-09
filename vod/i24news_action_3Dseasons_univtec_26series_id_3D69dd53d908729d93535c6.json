@@ -8,11 +8,21 @@
    "series_id": "action_3Dseasons_univtec_26series_id_3D69dd53d908729d93535c6",
    "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/uploaded/8d5aee23-4ee9-4374-86d0-2be034bae018.png",
    "plot": "אורי קואל עם תוכנית אקטואליה-פוליטית שמסכמת את כל הכותרות והסיפורים הבוערים מעיניהם של קבוצת פרשנים שחושבים אחרת ואוהבים להתווכח ללא פילטרים, ללא צנזורה ועם לא מעט הומור. בין הפאנליסטים הקבועים: אלי אוחנה,  פיני גרשון, שאול מזרחי, עו\\\"ד פנינת ינאי, יריב אופנהיימר ועוד.",
-   "updated": "2026-12-08 06:00",
+   "updated": "2026-12-09 04:05",
    "sub_categories": [
     {
      "name": "דצמבר 2026",
      "channels": [
+      {
+       "name": "הישראלים 08-12-26",
+       "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71834399130.jpg",
+       "url": "https://i24israel.vod.immergo.tv/i24israel/transcoded/38d5e5d3-a82b-4848-936c-f9213b6e48a7/hls/master.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://i24israel.vod.immergo.tv/i24israel/transcoded/38d5e5d3-a82b-4848-936c-f9213b6e48a7/hls/master.m3u8",
+       "season": "דצמבר 2026"
+      },
       {
        "name": "הישראלים 07-12-26",
        "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71801435357.jpg",
