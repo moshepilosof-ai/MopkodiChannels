@@ -8,7 +8,7 @@
    "series_id": "3779",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1773316.jpg",
    "plot": "",
-   "updated": "2026-12-09 17:44",
+   "updated": "2026-12-10 19:32",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -61,6 +61,96 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MAN_CITY_201026/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12360%26Vi=564449&po",
+       "season": ""
+      },
+      {
+       "name": "מאסטרקלאס: ריאל גברה על ארסנל באמירויות",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1817678.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571640&pos",
+       "season": ""
+      },
+      {
+       "name": "פורטו הדהימה את ליברפול בתוספת הזמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1817676.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIVERPOOL_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIVERPOOL_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571639&p",
+       "season": ""
+      },
+      {
+       "name": "גיראסי העניק לדורטמונד ניצחון על אינטר בתוספת הזמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1817679.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DORTMUND_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DORTMUND_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571638&poste",
+       "season": ""
+      },
+      {
+       "name": "סיימה את התחמושת: 0:0 לבטיס נגד קומו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1817611.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BETIS_COMO_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BETIS_COMO_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571637&pos",
+       "season": ""
+      },
+      {
+       "name": "ממשיכה במומנטום השלילי: רק 1:1 לאתלטיקו נגד פ.ס.וו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1817682.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PSV_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PSV_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571636&poster=",
+       "season": ""
+      },
+      {
+       "name": "בתום מותחן: 2:2 בין לאסק לפנרבחצ'ה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1817684.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LINTZ_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LINTZ_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571635&poste",
+       "season": ""
+      },
+      {
+       "name": "ארבע ללא מענה: לאנס שברה את בודו גלימט",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1817723.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-11N_VO_TAK_LANS_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/07-11N_VO_TAK_LANS_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571634",
+       "season": ""
+      },
+      {
+       "name": "שחטאר דונייצק הביסה 0:3 את סלובן בראטיסלאבה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1817613.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BRATISLAVA_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BRATISLAVA_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571633&",
+       "season": ""
+      },
+      {
+       "name": "ליל גברה על שטוטגרט בחוץ",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1817704.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-10N_VO_TAK_STUTTGART_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/07-10N_VO_TAK_STUTTGART_091226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=5",
        "season": ""
       },
       {
@@ -122,96 +212,6 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/08-07N_VO_TAK_NAPOLI_081226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=5715",
        "season": ""
-      },
-      {
-       "name": "בתום משחק נהדר: 2:4 לויאריאל על סבאח",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1817018.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_VIKINGS_081226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_VIKINGS_081226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=571562&poster",
-       "season": ""
-      },
-      {
-       "name": "הסתיים בתגרת ענק! 3:3 מטורף בין א.א.ק לגלא",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1817165.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/08-10N_VO_TAK_ATHENS_081226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/08-10N_VO_TAK_ATHENS_081226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=5715",
-       "season": ""
-      },
-      {
-       "name": "אחרי דרמה גדולה: פיינורד נכנעה לויקינג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1817031.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/08-09N_VO_TAK_VIKING_081226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/08-09N_VO_TAK_VIKING_081226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=5715",
-       "season": ""
-      },
-      {
-       "name": "צמד לגורדון: 1:4 גדול לבארסה על סבאח",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1810418.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BARCA75_2511261_179563556379/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BARCA75_2511261_179563556379/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi",
-       "season": ""
-      },
-      {
-       "name": "רומא עצרה את אלופת אירופה בביתה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810535.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_PSG_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_PSG_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=568936&poster=http",
-       "season": ""
-      },
-      {
-       "name": "נקודה ראשונה לפוצ`: 2:2 בין יונייטד לספורטינג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1810539.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-11N_VO_UNITED_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/13-11N_VO_UNITED_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=568935&p",
-       "season": ""
-      },
-      {
-       "name": "וולקאם טו דה קלאב: 0:3 לליברפול על ברוז`",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1810541.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-04N_VO_LIVERPOOL_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/13-04N_VO_LIVERPOOL_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=56893",
-       "season": ""
-      },
-      {
-       "name": "ניצחון ענק: 1:2 לליל על באיירן מינכן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810545.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-06N_VO_BAYREN_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/13-06N_VO_BAYREN_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=568933&p",
-       "season": ""
-      },
-      {
-       "name": "0:2 לאינטר על שטוטגארט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1810549.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-09N_VO_INTER_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/13-09N_VO_INTER_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12363%26Vi=568932&po",
-       "season": ""
       }
      ]
     },
@@ -236,6 +236,96 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MAN_CITY_201026/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "מאסטרקלאס: ריאל גברה על ארסנל באמירויות",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1817678.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "פורטו הדהימה את ליברפול בתוספת הזמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1817676.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIVERPOOL_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIVERPOOL_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "גיראסי העניק לדורטמונד ניצחון על אינטר בתוספת הזמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1817679.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DORTMUND_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DORTMUND_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "סיימה את התחמושת: 0:0 לבטיס נגד קומו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1817611.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BETIS_COMO_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BETIS_COMO_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "ממשיכה במומנטום השלילי: רק 1:1 לאתלטיקו נגד פ.ס.וו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1817682.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PSV_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PSV_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "בתום מותחן: 2:2 בין לאסק לפנרבחצ'ה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1817684.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LINTZ_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LINTZ_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "ארבע ללא מענה: לאנס שברה את בודו גלימט",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1817723.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-11N_VO_TAK_LANS_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-11N_VO_TAK_LANS_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "שחטאר דונייצק הביסה 0:3 את סלובן בראטיסלאבה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1817613.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BRATISLAVA_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BRATISLAVA_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27"
+      },
+      {
+       "name": "ליל גברה על שטוטגרט בחוץ",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1817704.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-10N_VO_TAK_STUTTGART_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-10N_VO_TAK_STUTTGART_091226/HLS/playlist.m3u8",
        "season": "ליגת האלופות - 2026/27"
       },
       {
@@ -326,96 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/08-09N_VO_TAK_VIKING_081226/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "צמד לגורדון: 1:4 גדול לבארסה על סבאח",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1810418.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BARCA75_2511261_179563556379/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BARCA75_2511261_179563556379/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "רומא עצרה את אלופת אירופה בביתה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810535.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_PSG_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_PSG_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "נקודה ראשונה לפוצ`: 2:2 בין יונייטד לספורטינג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1810539.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-11N_VO_UNITED_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-11N_VO_UNITED_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "וולקאם טו דה קלאב: 0:3 לליברפול על ברוז`",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1810541.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-04N_VO_LIVERPOOL_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-04N_VO_LIVERPOOL_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "ניצחון ענק: 1:2 לליל על באיירן מינכן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810545.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-06N_VO_BAYREN_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-06N_VO_BAYREN_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "0:2 לאינטר על שטוטגארט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1810549.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-09N_VO_INTER_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-09N_VO_INTER_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "אלבארז וסורלות` העניקו לאתלטיקו ניצחון על ויקינג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1810551.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-10N_VO_ATLETICO_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-10N_VO_ATLETICO_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "ביוקנן ניצח לויאריאל את המשחק נגד סלאביה פראג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1810422.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/N_VO_SLAVIA_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/N_VO_SLAVIA_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27"
-      },
-      {
-       "name": "בלינגהאם כבש שער אדיר, ריאל רמסה את פ.ס.וו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1810002.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MADRID_241126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MADRID_241126/HLS/playlist.m3u8",
        "season": "ליגת האלופות - 2026/27"
       }
      ]
@@ -2679,6 +2679,96 @@
      "name": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה",
      "channels": [
       {
+       "name": "מאסטרקלאס: ריאל גברה על ארסנל באמירויות",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1817678.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "פורטו הדהימה את ליברפול בתוספת הזמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1817676.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIVERPOOL_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIVERPOOL_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "גיראסי העניק לדורטמונד ניצחון על אינטר בתוספת הזמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1817679.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DORTMUND_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DORTMUND_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "סיימה את התחמושת: 0:0 לבטיס נגד קומו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1817611.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BETIS_COMO_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BETIS_COMO_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "ממשיכה במומנטום השלילי: רק 1:1 לאתלטיקו נגד פ.ס.וו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1817682.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PSV_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PSV_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "בתום מותחן: 2:2 בין לאסק לפנרבחצ'ה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1817684.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LINTZ_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LINTZ_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "ארבע ללא מענה: לאנס שברה את בודו גלימט",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1817723.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-11N_VO_TAK_LANS_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-11N_VO_TAK_LANS_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "שחטאר דונייצק הביסה 0:3 את סלובן בראטיסלאבה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1817613.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BRATISLAVA_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BRATISLAVA_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
+       "name": "ליל גברה על שטוטגרט בחוץ",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1817704.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-10N_VO_TAK_STUTTGART_091226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/07-10N_VO_TAK_STUTTGART_091226/HLS/playlist.m3u8",
+       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
+      },
+      {
        "name": "ראפיניה הכריע, 1:2 גדול לברצלונה על מנצ`סטר סיטי",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1817119.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_BARCA_SOF_081226/HLS/playlist.m3u8",
@@ -2786,96 +2876,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_PSG_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "נקודה ראשונה לפוצ`: 2:2 בין יונייטד לספורטינג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1810539.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-11N_VO_UNITED_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-11N_VO_UNITED_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "וולקאם טו דה קלאב: 0:3 לליברפול על ברוז`",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1810541.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-04N_VO_LIVERPOOL_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-04N_VO_LIVERPOOL_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "ניצחון ענק: 1:2 לליל על באיירן מינכן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810545.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-06N_VO_BAYREN_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-06N_VO_BAYREN_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "0:2 לאינטר על שטוטגארט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1810549.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-09N_VO_INTER_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-09N_VO_INTER_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "אלבארז וסורלות` העניקו לאתלטיקו ניצחון על ויקינג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1810551.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-10N_VO_ATLETICO_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-10N_VO_ATLETICO_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "ביוקנן ניצח לויאריאל את המשחק נגד סלאביה פראג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1810422.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/N_VO_SLAVIA_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/N_VO_SLAVIA_251126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "בלינגהאם כבש שער אדיר, ריאל רמסה את פ.ס.וו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1810002.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MADRID_241126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MADRID_241126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "ממשיכה במומנטום השלילי: 2:2 בין סיטי לנאפולי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1810016.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/14-06N_VO_TAK_CITY_241126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/14-06N_VO_TAK_CITY_241126/HLS/playlist.m3u8",
-       "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
-      },
-      {
-       "name": "שער גדול ליוקרס, ארסנל שמטה יתרון נגד דורטמונד",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1810020.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_241126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_ARSENAL_241126/HLS/playlist.m3u8",
        "season": "ליגת האלופות - 2026/27 - 2026/27 - שלב הליגה"
       }
      ]

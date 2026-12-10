@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Feuropa-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Feuropa-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1294638",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296399",
    "plot": "",
-   "updated": "2026-12-09 18:32",
+   "updated": "2026-12-10 20:20",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: סלטה ויגו – בורנמות' 2:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1294638",
+       "name": "צפו בשערים: יגלוניה – קריסטל פאלאס 1:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296399",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125376/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/europa-league/video/2019368/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מהפך מדהים בעשרה שחקנים ו-1:2 לבורנמות' בחוץ על סלטה ויגו",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1294638",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122221/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/europa-league/video/1972833/",
-       "season": ""
-      },
-      {
-       "name": "צפו: חלאילי ופאלאס פתחו את הליגה האירופית עם 0:4 מוחץ מול לך פוזנן",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1285792",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4102721/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/1951594/",
        "season": ""
       }
      ]

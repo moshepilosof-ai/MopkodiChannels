@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1295914",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296358",
    "plot": "",
-   "updated": "2026-12-09 18:32",
+   "updated": "2026-12-10 20:20",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: טוטנהאם – ארסנל 1:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1295914",
+       "name": "תקציר: סאות'המפטון – ברנלי 1:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296358",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125233/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2018939/",
+       "season": ""
+      },
+      {
+       "name": "צפו: קודוס כבש שער ענק וגבריאל השווה, ארסנל וטוטנהאם נפרדו בתיקו בדרבי",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295914",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124684/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2014842/",
-       "season": ""
-      },
-      {
-       "name": "צפו: חלאילי נכנס כשפאלאס הייתה ביתרון 0:3, אסטון וילה חילצה 3:3 דרמטי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295718",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124234/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2014794/",
        "season": ""
       }
      ]
