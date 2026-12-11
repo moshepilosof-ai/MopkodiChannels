@@ -6,16 +6,76 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296399",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296434",
    "plot": "",
-   "updated": "2026-12-10 20:20",
+   "updated": "2026-12-11 21:50",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "צפו בשערים: יגלוניה – קריסטל פאלאס 1:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296399",
+       "name": "תקציר: מילאן – סנדרלנד 0:3",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296434",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125485/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/video/2019622/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: סט. טרוידן היממה את אייאקס וניצחה 0:2, 26 דקות לגלוך",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296432",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125479/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/video/2019612/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מארסיי וסלטה ויגו נפרדו בתיקו 1:1, בורחה איגלסיאס החמיץ פנדל",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296431",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125460/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/video/2019610/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: חלאילי גרם לפנדל, יגלוניה ביצעה מהפך אך פאלאס השוותה ל-2:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296424",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125471/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/europa-league/video/2019575/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: חלאילי גרם לפנדל, יגלוניה ביצעה מהפך אך פאלאס השוותה ל-2:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296405",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125429/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/europa-league/video/2019499/",
+       "season": ""
+      },
+      {
+       "name": "צפו: חלאילי גרם לפנדל, יגלוניה ביצעה מהפך ועלתה ל-1:2 מול פאלאס",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296405",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125408/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/europa-league/video/2019421/",
+       "season": ""
+      },
+      {
+       "name": "צפו: חלאילי ופאלאס כבר עלו ליתרון, אך ספגו שוויון מפתיע מול יגלוניה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296399",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125376/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -41,66 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2018939/",
-       "season": ""
-      },
-      {
-       "name": "צפו: פיורנטינה השיגה ניצחון בית ראשון העונה, 1:3 מול קליארי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296104",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124943/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/serie-a/video/2017226/",
-       "season": ""
-      },
-      {
-       "name": "צפו: ונציה חזרה מפיגור וניצחה את ססואולו, קאמבק מרגש לאדורנטה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296103",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124881/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/serie-a/video/2017206/",
-       "season": ""
-      },
-      {
-       "name": "צפו: לפני המשחק מול הפועל באר שבע, יובנטוס הביסה 0:4 את אודינזה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295990",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124685/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/serie-a/video/2016300/",
-       "season": ""
-      },
-      {
-       "name": "צפו: גיראסי העניק לדורטמונד ניצחון יוקרתי בדרבי הלוהט מול שאלקה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295895",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124686/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/2016276/",
-       "season": ""
-      },
-      {
-       "name": "צפו: קודוס כבש שער ענק וגבריאל השווה, ארסנל וטוטנהאם נפרדו בתיקו בדרבי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295914",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124684/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2016251/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: קודוס עם חצי מספרת אדירה, גבריאל השווה בנגיחה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295914",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124585/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2016073/",
        "season": ""
       }
      ]

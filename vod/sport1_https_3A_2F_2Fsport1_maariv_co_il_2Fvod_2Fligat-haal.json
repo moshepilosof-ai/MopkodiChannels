@@ -6,16 +6,66 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296394",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296484",
    "plot": "",
-   "updated": "2026-12-10 20:20",
+   "updated": "2026-12-11 21:49",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "צפו בשערים: הפועל באר שבע – יובנטוס 2:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296394",
+       "name": "תקציר: הפועל פתח תקוה – עירוני טבריה 3:3",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296484",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125587/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2019975/",
+       "season": ""
+      },
+      {
+       "name": "צפו: הפועל ב\"ש ספגה 5:1 כואב מול יובנטוס, צמדים לאקהטור וקולו מואני",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296421",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125430/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2019511/",
+       "season": ""
+      },
+      {
+       "name": "צפו: הפועל ב\"ש ספגה 5:1 כואב מול יובנטוס, צמדים לאקהטור וקולו מואני",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296401",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125426/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2019481/",
+       "season": ""
+      },
+      {
+       "name": "צפו: הפועל באר שבע ספגה 4:0 משפיל מיובנטוס, צמד קליל לאקהטור",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296401",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125412/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2019431/",
+       "season": ""
+      },
+      {
+       "name": "צפו: יובנטוס חוגגת מול הפועל באר שבע עם 0:3 מהדהד במחצית",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296398",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125382/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2019384/",
+       "season": ""
+      },
+      {
+       "name": "צפו: הפועל באר שבע המובכת ספגה שני שערים בשבע דקות מול יובנטוס",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296394",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125371/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -51,56 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2017119/",
-       "season": ""
-      },
-      {
-       "name": "צפו: שער ובישול לדאבו, נתניה ניצחה 1:3 את מכבי פ\"ת ועלתה למקום הרביעי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296078",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124858/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2017071/",
-       "season": ""
-      },
-      {
-       "name": "צפו: דאבו כבש ובישל, מכבי נתניה ב-1:2 מול מכבי פתח תקוה במחצית",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296068",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124788/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2016998/",
-       "season": ""
-      },
-      {
-       "name": "תיקתקנו, 7.12",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296037",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124744/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2016748/",
-       "season": ""
-      },
-      {
-       "name": "צפו: אחמד כבש ובישל, הפועל באר שבע ניצחה 0:2 את בית\"ר ירושלים בטדי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295962",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124683/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2016249/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: בית\"ר ירושלים – הפועל באר שבע 2:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295962",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124651/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2016190/",
        "season": ""
       }
      ]

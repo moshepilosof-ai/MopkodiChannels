@@ -8,7 +8,7 @@
    "series_id": "11543",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801045.jpg",
    "plot": "",
-   "updated": "2026-12-10 20:10",
+   "updated": "2026-12-11 21:40",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -219,6 +219,16 @@
      "name": "יש מצב בשישי - יש מצב בשישי",
      "channels": [
       {
+       "name": "יש מצב בשישי, 11.12",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1818521.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750427/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750427/HLS/playlist.m3u8",
+       "season": "יש מצב בשישי - יש מצב בשישי"
+      },
+      {
        "name": "יש מצב בשישי, 04.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1801045.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750426/HLS/playlist.m3u8",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_YESH_MAZAV_160525/HLS/playlist.m3u8",
-       "season": "יש מצב בשישי - יש מצב בשישי"
-      },
-      {
-       "name": "יש מצב בשישי, 02.05.25",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1548150.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP654056/HLS/playlist.m3u8",
-       "date": "2025-05-02",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP654056/HLS/playlist.m3u8",
        "season": "יש מצב בשישי - יש מצב בשישי"
       }
      ]

@@ -6,16 +6,46 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Feuropa-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Feuropa-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296399",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296424",
    "plot": "",
-   "updated": "2026-12-10 20:20",
+   "updated": "2026-12-11 21:50",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "צפו בשערים: יגלוניה – קריסטל פאלאס 1:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296399",
+       "name": "תקציר: יגלוניה  – קריסטל פאלאס 2:2 (ענאן חלאילי גרם לפנדל)",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296424",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125471/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/europa-league/video/2019575/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: חלאילי גרם לפנדל, יגלוניה ביצעה מהפך אך פאלאס השוותה ל-2:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296405",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125429/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/europa-league/video/2019499/",
+       "season": ""
+      },
+      {
+       "name": "צפו: חלאילי גרם לפנדל, יגלוניה ביצעה מהפך ועלתה ל-1:2 מול פאלאס",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296405",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125408/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/europa-league/video/2019421/",
+       "season": ""
+      },
+      {
+       "name": "צפו: חלאילי ופאלאס כבר עלו ליתרון, אך ספגו שוויון מפתיע מול יגלוניה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296399",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125376/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -71,36 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/europa-league/video/2004110/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: ענאן חלאילי וקריסטל פאלאס סיימו ב-1:1 מול הופנהיים",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1291934",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4116753/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/1990303/",
-       "season": ""
-      },
-      {
-       "name": "יובנטוס שוב אכזבה עם 2:2 מול ראן, והלחץ על ספאלטי נמשך",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1290052",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4112434/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/1978813/",
-       "season": ""
-      },
-      {
-       "name": "צפו: סיסה בן ה-19 הבקיע שלושער, מילאן הביסה 0:4 את רד בול זלצבורג",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1289049",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4110023/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/1972833/",
        "season": ""
       }
      ]
