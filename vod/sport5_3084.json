@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "3084",
    "series_id": "3084",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1819068.png",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1819426.jpg",
    "plot": "",
-   "updated": "2026-12-13 19:44",
+   "updated": "2026-12-14 21:01",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "חיכו לסוף: לוריין גברה 0:2 על ליל",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1819426.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIL_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIL_131226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12356%26Vi=572228&poster=",
+       "season": ""
+      },
+      {
+       "name": "נצמדה אליה בצמרת: 2:4 לראן על מונאקו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1819582.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MONACO_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MONACO_131226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12356%26Vi=572229&post",
+       "season": ""
+      },
       {
        "name": "ניצחון שני ברצף: לה האבר גברה על לה מאן",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1819068.png",
@@ -192,26 +212,6 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PSG_281126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12356%26Vi=569372&poster=htt",
        "season": ""
-      },
-      {
-       "name": "בדקה ה-88': לה מאן ניצחה את ליל 1:2",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1811998.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_LE_MANS_281126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_LE_MANS_281126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12356%26Vi=569371&poster",
-       "season": ""
-      },
-      {
-       "name": "חמישייה מטורפת לסימה ב-2:5 של לאנס על אנז`ה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1811736.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_LENS_281126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_LENS_281126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12356%26Vi=569367&poster=ht",
-       "season": ""
       }
      ]
     },
@@ -226,6 +226,16 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_LIL_131226/HLS/playlist.m3u8",
+       "season": "הליגה הצרפתית - 2026/27"
+      },
+      {
+       "name": "נצמדה אליה בצמרת: 2:4 לראן על מונאקו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1819582.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MONACO_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MONACO_131226/HLS/playlist.m3u8",
        "season": "הליגה הצרפתית - 2026/27"
       },
       {
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PSG_281126/HLS/playlist.m3u8",
-       "season": "הליגה הצרפתית - 2026/27"
-      },
-      {
-       "name": "בדקה ה-88': לה מאן ניצחה את ליל 1:2",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1811998.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_LE_MANS_281126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_LE_MANS_281126/HLS/playlist.m3u8",
        "season": "הליגה הצרפתית - 2026/27"
       }
      ]

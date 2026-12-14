@@ -8,7 +8,7 @@
    "series_id": "3783",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1818967.png",
    "plot": "",
-   "updated": "2026-12-13 19:21",
+   "updated": "2026-12-14 20:39",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -14691,6 +14691,41 @@
      ]
     },
     {
+     "name": "ליגת העל - 2022/23 - 2022/23 - פלייאוף עליון - פלייאוף עליון - מחזור 31",
+     "channels": [
+      {
+       "name": "לא יודעת לקחת: ב\"ש מעדה עם 1:1 מול נתניה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1282931.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/nm_tak_bash_160423_new/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/nm_tak_bash_160423_new/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - פלייאוף עליון - פלייאוף עליון - מחזור 31"
+      },
+      {
+       "name": "דרמה ומהפך ענק: הפועל י-ם גברה על מכבי חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1282533.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_MHAIFA_REGEL_150423_168158410332/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_JER_MHAIFA_REGEL_150423_168158410332/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - פלייאוף עליון - פלייאוף עליון - מחזור 31"
+      },
+      {
+       "name": "שוויון נפש: 1:1 בין מכבי ת\"א ומ.ס. אשדוד",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1282603.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MACCABI_150423/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MACCABI_150423/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - פלייאוף עליון - פלייאוף עליון - מחזור 31"
+      }
+     ]
+    },
+    {
      "name": "ליגת העל - 2022/23 - 2022/23 - פלייאוף עליון - פלייאוף עליון - מחזור 30",
      "channels": [
       {
@@ -15462,6 +15497,81 @@
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_SHAAR_BEITAR_040223/HLS/playlist.m3u8",
        "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 21"
+      }
+     ]
+    },
+    {
+     "name": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20",
+     "channels": [
+      {
+       "name": "נזכרה איך לנצח: 1:2 לסכנין על הפועל ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1261838.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_SAHNIN_300123_1/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_SAHNIN_300123_1/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20"
+      },
+      {
+       "name": "ב\"ש כבשה שער ניצחון בחיפה אחרי 33 שניות",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1261547.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_290123/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH_290123/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20"
+      },
+      {
+       "name": "הכל חוץ משערים: 0:0 סוער בדרבי התל אביבי",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1261160.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DERBI_FULL_280123/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DERBI_FULL_280123/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20"
+      },
+      {
+       "name": "חדרה ניצחה 0:2 את בית\"ר, צמד נהדר לבורארד",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1261165.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BEITAR_280123/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BEITAR_280123/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20"
+      },
+      {
+       "name": "נתניה הביסה את נס ציונה, צמד לגנדלמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1261100.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NATANYA_280123/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NATANYA_280123/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20"
+      },
+      {
+       "name": "בתוספת הזמן: אשדוד חילצה 1:1 מול ק\"ש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1261099.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ASHDOD_280123/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ASHDOD_280123/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20"
+      },
+      {
+       "name": "אלופה במשבר: חיפה איבדה נקודות מול ריינה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1261097.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HAIFA_280123/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HAIFA_280123/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2022/23 - 2022/23 - העונה הסדירה - העונה הסדירה - מחזור 20"
       }
      ]
     },

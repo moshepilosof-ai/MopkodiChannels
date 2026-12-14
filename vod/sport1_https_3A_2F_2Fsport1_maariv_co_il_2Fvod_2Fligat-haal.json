@@ -6,16 +6,56 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296730",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296983",
    "plot": "",
-   "updated": "2026-12-13 19:54",
+   "updated": "2026-12-14 21:12",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
+       "name": "צפו בשערים: הפועל חיפה – הפועל באר שבע 2:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296983",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126462/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022711/",
+       "season": ""
+      },
+      {
+       "name": "איגור זלטנוביץ' כובש ומעלה את הפועל באר שבע ליתרון נגד הפועל חיפה 1:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296983",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126427/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022686/",
+       "season": ""
+      },
+      {
+       "name": "תיקתקנו, 14.12",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296955",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126352/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022491/",
+       "season": ""
+      },
+      {
+       "name": "מכבי תל אביב חוגגת 120 שנה להיווסדות המועדון: צפו בטקס המיוחד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296919",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126028/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022216/",
+       "season": ""
+      },
+      {
        "name": "סרטון תלונה של מכבי נתניה נגד בני סכנין",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296730",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296730",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126132/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -61,46 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2020905/",
-       "season": ""
-      },
-      {
-       "name": "מיטש גולדהאר מחבק את אבי נמני בטקס החגיגי: מכבי תל אביב בכדורגל בחגיגות ה-120 למועדון",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296688",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125816/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2020851/",
-       "season": ""
-      },
-      {
-       "name": "צפו: טבריה ביצעה קאמבק ענק וחזרה מ-3:0 ל-3:3 מול הפועל פ\"ת, צמד לגאנם",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296484",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125587/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2019975/",
-       "season": ""
-      },
-      {
-       "name": "צפו: הפועל ב\"ש ספגה 5:1 כואב מול יובנטוס, צמדים לאקהטור וקולו מואני",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296421",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125430/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2019511/",
-       "season": ""
-      },
-      {
-       "name": "צפו: הפועל ב\"ש ספגה 5:1 כואב מול יובנטוס, צמדים לאקהטור וקולו מואני",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296401",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125426/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2019481/",
        "season": ""
       }
      ]

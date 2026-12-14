@@ -6,13 +6,53 @@
    "source": "sport5",
    "program_url": "9887",
    "series_id": "9887",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1812693.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1820837.png",
    "plot": "",
-   "updated": "2026-12-13 19:41",
+   "updated": "2026-12-14 20:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "נגיעה מאליפות: תורג'מן ופיינגולד גברו על עבדה וטוקלומטי ונמצאים במרחק נגיעה מאליפות",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1820837.png",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_MLS_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_MLS_131226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=573333&poster=htt",
+       "season": ""
+      },
+      {
+       "name": "להיות או לחדול: בית\"ר פוגשת את הפועל",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1820722.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_BEITAR_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_BEITAR_131226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=573299&poster=",
+       "season": ""
+      },
+      {
+       "name": "לילה עגום במינכן: באיירן ספגה חמישייה מסלאביה פראג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1820718.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_BYRAN_0912261_179687454966/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_BYRAN_0912261_179687454966/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=5",
+       "season": ""
+      },
+      {
+       "name": "שער זהב: המופע של קיליאן אמבפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1819718.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_MBAPPE_101226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_MBAPPE_101226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=572298&post",
+       "season": ""
+      },
       {
        "name": "רוצים להמשיך במומנטום: מכבי נתניה מחכה לבאר שבע",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1812693.jpg",
@@ -171,46 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_BACHAR_081126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567175&post",
-       "season": ""
-      },
-      {
-       "name": "נפרד מהסלסאו: בגיל 41 כריסטיאנו רונאלדו פרש מהנברחת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1802688.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_RONALDO_051126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_RONALDO_051126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567174&pos",
-       "season": ""
-      },
-      {
-       "name": "ריאיון מיוחד עם דניאל פרץ",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1802683.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_PERETZ_081126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_PERETZ_081126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567171&post",
-       "season": ""
-      },
-      {
-       "name": "פנים חדשות: רן בן שמעון פרסם את הסגל לקראת קוסובו ואוסטריה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1802681.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_NIVHERET_051126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_NIVHERET_051126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567170&po",
-       "season": ""
-      },
-      {
-       "name": "רגע לפני פגרה: מכבי ת\"א תקווה לשמור על הפסגה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1802685.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_LIGAT_AL_051126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_LIGAT_AL_051126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567173&po",
        "season": ""
       }
      ]

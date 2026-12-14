@@ -6,16 +6,56 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296824",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296884",
    "plot": "",
-   "updated": "2026-12-13 19:55",
+   "updated": "2026-12-14 21:12",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר ליגה אנגלית: ארסנל – בורנמות' 1:4",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296824",
+       "name": "תקציר: קריסטל פלאס – מנצ'סטר יונייטד 1:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296884",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126252/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2022012/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מאטטה העלה את קריסטל פאלאס ל-0:1 מול מנצ'סטר יונייטד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296868",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126238/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2021901/",
+       "season": ""
+      },
+      {
+       "name": "צפו: ברייטון עלתה למקום השלישי אחרי 1:2 על אברטון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296864",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126173/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2021862/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: אסטון וילה רמסה 0:6 את קובנטרי, שלושער לג'קסון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296847",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126223/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2021859/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: צמד לאודגור, ארסנל חגגה עם 1:4 מול בורנמות'",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296824",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126170/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -61,46 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2020902/",
-       "season": ""
-      },
-      {
-       "name": "צפו: 3:3 מטורף בין מנצ'סטר סיטי לצ'לסי, קולוויל הבקיע וגם כבש עצמי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296694",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125909/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2020871/",
-       "season": ""
-      },
-      {
-       "name": "צפו: הולאנד ואנדיאיי הבקיעו, מנצ'סטר סיטי הפכה ל-1:2 מול צ'לסי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296682",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/2979578/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2020826/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: מנצ'סטר סיטי – צ'לסי 1:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296661",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/2979578/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2020814/",
-       "season": ""
-      },
-      {
-       "name": "קולוויל מעלה את צ'לסי ליתרון נגד מנצ'סטר סיטי 1:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296661",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/2979578/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2020788/",
        "season": ""
       }
      ]

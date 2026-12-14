@@ -8,11 +8,31 @@
    "series_id": "3968",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1818305.jpg",
    "plot": "",
-   "updated": "2026-12-13 19:41",
+   "updated": "2026-12-14 20:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "חדשות הספורט, 13.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1818305.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP759711/HLS/playlist.m3u8",
+       "date": "2026-12-13",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP759711/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=3968%26Vi=572280&poster=https://w",
+       "season": ""
+      },
+      {
+       "name": "חדשות הספורט, 12.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1818305.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP759710/HLS/playlist.m3u8",
+       "date": "2026-12-12",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP759710/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=3968%26Vi=572279&poster=https://w",
+       "season": ""
+      },
       {
        "name": "חדשות הספורט, 10.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1818305.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP755854/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=3968%26Vi=568219&poster=https://w",
-       "season": ""
-      },
-      {
-       "name": "חדשות הספורט, 16.11.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1806480.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP755854/HLS/playlist.m3u8",
-       "date": "2026-11-16",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP755854/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=3968%26Vi=567951&poster=https://w",
-       "season": ""
-      },
-      {
-       "name": "חדשות הספורט, 15.11.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1806060.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP755853/HLS/playlist.m3u8",
-       "date": "2026-11-15",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP755853/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=3968%26Vi=567800&poster=https://w",
        "season": ""
       }
      ]

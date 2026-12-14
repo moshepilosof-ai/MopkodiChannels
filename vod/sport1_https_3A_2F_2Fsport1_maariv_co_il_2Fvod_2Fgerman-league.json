@@ -6,16 +6,46 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fgerman-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fgerman-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296591",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296903",
    "plot": "",
-   "updated": "2026-12-13 19:55",
+   "updated": "2026-12-14 21:12",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "צפו בשערים: דורטמונד – אאוגסבורג 2:4",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296591",
+       "name": "תקציר: ורדר ברמן – באייר לברקוזן 3:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296903",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126259/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2022058/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: באיירן מינכן הפסידה לראשונה העונה בליגה, 3:1 להופנהיים",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296855",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126256/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2022019/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: באיירן מינכן הפסידה לראשונה העונה בליגה, 3:1 להופנהיים",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296843",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126207/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2021786/",
+       "season": ""
+      },
+      {
+       "name": "צפו: דורטמונד ניצחה 2:4 את אוגסבורג והתבססה בפסגת הטבלה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296591",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125762/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -71,36 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/german-league/video/2012665/",
-       "season": ""
-      },
-      {
-       "name": "צפו: דורטמונד ספגה מהפך מול לברקוזן ורשמה הפסד בכורה העונה בליגה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295005",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122870/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/2009860/",
-       "season": ""
-      },
-      {
-       "name": "צפו: אוגסבורג הביסה 0:4 את הופנהיים עם מחצית ראשונה קטלנית",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295008",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122861/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/2009856/",
-       "season": ""
-      },
-      {
-       "name": "צפו: באומגרטנר כבש בדקה ה-93, לייפציג חילצה 2:2 דרמטי מול פרייבורג",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295004",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4122835/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/2009831/",
        "season": ""
       }
      ]

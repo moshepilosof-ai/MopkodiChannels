@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "9775",
    "series_id": "9775",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1818999.png",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1819546.jpg",
    "plot": "",
-   "updated": "2026-12-13 19:41",
+   "updated": "2026-12-14 20:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "שלישי ברציפות בליגה: מכבי ת\"א גברה על מכבי ר\"ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1819546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12418%26Vi=572161&po",
+       "season": ""
+      },
+      {
+       "name": "ח\"י ניצחונות: הפועל י-ם גברה על נס ציונה ושמרה על הרצף",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1819442.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12418%26Vi=572160&poster",
+       "season": ""
+      },
       {
        "name": "הפועל ת\"א ספגה 74:72 דרמטי מול הפועל העמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1818999.png",
@@ -192,32 +212,32 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GALIL_EILAT/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12400%26Vi=567831&poster=ht",
        "season": ""
-      },
-      {
-       "name": "לוהטת: מכבי ראשל\"צ גברה 88:98 על ב\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1806325.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_rishon_bash/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_rishon_bash/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12400%26Vi=567832&poster=ht",
-       "season": ""
-      },
-      {
-       "name": "סנוגו הוביל את הפועל חולון לניצחון גדול על העמק",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1806323.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsHAPOELHAEMEK-GameHighlights_179485990519/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsHAPOELHAEMEK-GameHighlights_179485990519/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל בכדורסל - 2026/27",
      "channels": [
+      {
+       "name": "שלישי ברציפות בליגה: מכבי ת\"א גברה על מכבי ר\"ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1819546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
+      {
+       "name": "ח\"י ניצחונות: הפועל י-ם גברה על נס ציונה ושמרה על הרצף",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1819442.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
       {
        "name": "הפועל ת\"א ספגה 74:72 דרמטי מול הפועל העמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1818999.png",
@@ -396,26 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GALIL_EILAT/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "לוהטת: מכבי ראשל\"צ גברה 88:98 על ב\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1806325.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_rishon_bash/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_rishon_bash/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "סנוגו הוביל את הפועל חולון לניצחון גדול על העמק",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1806323.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsHAPOELHAEMEK-GameHighlights_179485990519/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsHAPOELHAEMEK-GameHighlights_179485990519/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27"
       }
      ]
@@ -2269,6 +2269,26 @@
      "name": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "שלישי ברציפות בליגה: מכבי ת\"א גברה על מכבי ר\"ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1819546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "ח\"י ניצחונות: הפועל י-ם גברה על נס ציונה ושמרה על הרצף",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1819442.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "הפועל ת\"א ספגה 74:72 דרמטי מול הפועל העמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1818999.png",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_SAL_121226/HLS/playlist.m3u8",
@@ -2446,26 +2466,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GALIL_EILAT/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "לוהטת: מכבי ראשל\"צ גברה 88:98 על ב\"ש",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1806325.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_rishon_bash/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_rishon_bash/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "סנוגו הוביל את הפועל חולון לניצחון גדול על העמק",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1806323.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsHAPOELHAEMEK-GameHighlights_179485990519/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsHAPOELHAEMEK-GameHighlights_179485990519/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -6083,6 +6083,26 @@
     {
      "name": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 9",
      "channels": [
+      {
+       "name": "שלישי ברציפות בליגה: מכבי ת\"א גברה על מכבי ר\"ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1819546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_RAG__SAL_131226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 9"
+      },
+      {
+       "name": "ח\"י ניצחונות: הפועל י-ם גברה על נס ציונה ושמרה על הרצף",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1819442.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NESS_131226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 9"
+      },
       {
        "name": "הפועל ת\"א ספגה 74:72 דרמטי מול הפועל העמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1818999.png",
