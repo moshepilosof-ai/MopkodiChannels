@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "12088",
    "series_id": "12088",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814570.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
    "plot": "",
-   "updated": "2026-12-14 20:40",
+   "updated": "2026-12-16 00:45",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "ממשיכה לקרוס: הפועל ת\"א הפסידה 75:65 לפנרבחצ'ה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_151226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_151226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12367%26Vi=573461&pos",
+       "season": ""
+      },
       {
        "name": "נקודת שפל: הפועל ת\"א הפסידה 83:74 למילאנו",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814570.jpg",
@@ -201,16 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MONCO_170426/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12092%26Vi=540533&post",
-       "season": ""
-      },
-      {
-       "name": "הבטיחה פלייאוף: הפועל גברה על מכבי בדרבי יורוליג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1701332.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_120426/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_120426/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12092%26Vi=539956&poste",
        "season": ""
       }
      ]

@@ -6,101 +6,91 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296983",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297119",
    "plot": "",
-   "updated": "2026-12-14 21:12",
+   "updated": "2026-12-16 01:16",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
+       "name": "כל שערי המחזור ה-14 בליגת העל",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297119",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126665/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2023288/",
+       "season": ""
+      },
+      {
+       "name": "צפו: אוהדי בית\"ר ירושלים פרצו לכר הדשא והתעמתו עם אוהדי הפועל תל אביב",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297068",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126598/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2023011/",
+       "season": ""
+      },
+      {
+       "name": "צפו: שער ענק של אנטווי סידר לבית\"ר ירושלים 0:1 גדול מול הפועל תל אביב",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297042",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126574/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022907/",
+       "season": ""
+      },
+      {
+       "name": "צפו: שער ענק של אנטווי סידר לבית\"ר ירושלים 0:1 מול הפועל תל אביב, צ'יק",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297040",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126542/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022881/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: הפועל באר שבע ניצחה 1:3 את הפועל חיפה והפער מהפסגה רק חמש",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297005",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126540/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022831/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: הפועל חיפה – הפועל באר שבע 3:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297005",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126532/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022822/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: הפועל חיפה – הפועל באר שבע 3:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297004",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126490/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2022768/",
+       "season": ""
+      },
+      {
        "name": "צפו בשערים: הפועל חיפה – הפועל באר שבע 2:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296983",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296983",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126462/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2022711/",
-       "season": ""
-      },
-      {
-       "name": "איגור זלטנוביץ' כובש ומעלה את הפועל באר שבע ליתרון נגד הפועל חיפה 1:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296983",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126427/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2022686/",
-       "season": ""
-      },
-      {
-       "name": "תיקתקנו, 14.12",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296955",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126352/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2022491/",
-       "season": ""
-      },
-      {
-       "name": "מכבי תל אביב חוגגת 120 שנה להיווסדות המועדון: צפו בטקס המיוחד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296919",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126028/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2022216/",
-       "season": ""
-      },
-      {
-       "name": "סרטון תלונה של מכבי נתניה נגד בני סכנין",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296730",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126132/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2021610/",
-       "season": ""
-      },
-      {
-       "name": "תקציר: הפועל פתח תקוה – עירוני קרית שמונה 0:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296741",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125947/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2021226/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: בני סכנין שוב חילצה תיקו בדוחא, הפעם מול מכבי נתניה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296563",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125789/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2020917/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: הערב החגיגי של מכבי תל אביב הסתיים בתיקו מול הפועל ירושלים",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296667",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125916/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2020909/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: שער ענק לברוניניו, מכבי חיפה ניצחה 0:2 את הפועל רמת גן",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296597",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125809/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2020905/",
        "season": ""
       }
      ]

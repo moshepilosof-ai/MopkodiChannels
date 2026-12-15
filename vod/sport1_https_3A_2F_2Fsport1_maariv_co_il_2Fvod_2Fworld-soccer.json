@@ -6,16 +6,66 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296903",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297218",
    "plot": "",
-   "updated": "2026-12-14 21:12",
+   "updated": "2026-12-16 01:16",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: ורדר ברמן – באייר לברקוזן 3:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296903",
+       "name": "תקציר גביע המלך: סראגוסה – ברצלונה 3:0, הבכורה של אוריין גורן",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297218",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126809/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/la-liga/video/2023894/",
+       "season": ""
+      },
+      {
+       "name": "צפו: שלושה בישולים ושער נפלא לשרקי, מנצ'סטר סיטי הביסה 0:5 את ברדפורד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297215",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126806/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2023882/",
+       "season": ""
+      },
+      {
+       "name": "צפו ברגע ההיסטורי: אוריין גורן נכנס להופעת הבכורה שלו בברצלונה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297200",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126795/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/la-liga/video/2023819/",
+       "season": ""
+      },
+      {
+       "name": "צפו: שלושה בישולים של קאנסלו סידרו לברצלונה 0:3 במחצית מול סראגוסה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297195",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126789/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/la-liga/video/2023799/",
+       "season": ""
+      },
+      {
+       "name": "צפו בשערים: שני בישולים לקאנסלו, ברצלונה עלתה ל-0:2 מהיר מול סראגוסה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297195",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126781/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/la-liga/video/2023786/",
+       "season": ""
+      },
+      {
+       "name": "צפו: באייר לברקוזן הביסה 0:3 את ורדר ברמן ועברה את באיירן מינכן בטבלה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296903",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126259/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -51,56 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/german-league/video/2022019/",
-       "season": ""
-      },
-      {
-       "name": "צפו: מאטטה העלה את קריסטל פאלאס ל-0:1 מול מנצ'סטר יונייטד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296868",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126238/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2021901/",
-       "season": ""
-      },
-      {
-       "name": "צפו: ברייטון עלתה למקום השלישי אחרי 1:2 על אברטון",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296864",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126173/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2021862/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: אסטון וילה רמסה 0:6 את קובנטרי, שלושער לג'קסון",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296847",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126223/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2021859/",
-       "season": ""
-      },
-      {
-       "name": "צפו: איטליה ניצחה 1:3 את ספרד וזכתה לראשונה באליפות העולם עד גיל 17",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296838",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126225/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/video/2021831/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: באיירן מינכן הפסידה לראשונה העונה בליגה, 3:1 להופנהיים",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296843",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126207/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/2021786/",
        "season": ""
       }
      ]

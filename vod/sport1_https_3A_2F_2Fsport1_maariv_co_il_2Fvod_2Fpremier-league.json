@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1296884",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297215",
    "plot": "",
-   "updated": "2026-12-14 21:12",
+   "updated": "2026-12-16 01:16",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: קריסטל פלאס – מנצ'סטר יונייטד 1:2",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1296884",
+       "name": "צפו בשערים: מנצ'סטר סיטי – ברדפורד 0:5",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297215",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126806/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2023882/",
+       "season": ""
+      },
+      {
+       "name": "צפו: פאלאס ניצחה 1:2 את מנצ'סטר יונייטד, שקרובה מתמיד למקום האחרון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296884",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126252/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2021552/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: מנצ'סטר סיטי וצ'לסי נפרדו ב-3:3 מטורף. החמצת ענק להולאנד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296698",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4125944/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2020902/",
        "season": ""
       }
      ]

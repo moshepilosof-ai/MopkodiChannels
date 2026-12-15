@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "3783",
    "series_id": "3783",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1818967.png",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
    "plot": "",
-   "updated": "2026-12-14 20:39",
+   "updated": "2026-12-16 00:44",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "שער גדול לאנטווי: בית\"ר ניצחה את הפועל ת\"א",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12419%26Vi=572278&p",
+       "season": ""
+      },
+      {
+       "name": "צמד לגנאח: הפועל ב\"ש ניצחה 1:3 את הפועל חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821046.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12419%26Vi=572277&post",
+       "season": ""
+      },
       {
        "name": "מעידה בפתיחת הסיבוב: 0:0 למכבי ת\"א מול הפועל י-ם",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1818967.png",
@@ -182,32 +202,32 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569696&poster=h",
        "season": ""
-      },
-      {
-       "name": "גאנם העניק לטבריה 0:1 מול רמת גן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813390.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_011226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_011226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569687&post",
-       "season": ""
-      },
-      {
-       "name": "הימרה לא נכון: הפועל ב''ש הובסה 4:0 מול נתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1812921.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NETANYA_301126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NETANYA_301126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12414%26Vi=569589&pos",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל - 2026/27",
      "channels": [
+      {
+       "name": "שער גדול לאנטווי: בית\"ר ניצחה את הפועל ת\"א",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
+      {
+       "name": "צמד לגנאח: הפועל ב\"ש ניצחה 1:3 את הפועל חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821046.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
       {
        "name": "מעידה בפתיחת הסיבוב: 0:0 למכבי ת\"א מול הפועל י-ם",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1818967.png",
@@ -386,26 +406,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "גאנם העניק לטבריה 0:1 מול רמת גן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813390.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_011226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_011226/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "הימרה לא נכון: הפועל ב''ש הובסה 4:0 מול נתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1812921.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NETANYA_301126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NETANYA_301126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27"
       }
      ]
@@ -2464,6 +2464,26 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "שער גדול לאנטווי: בית\"ר ניצחה את הפועל ת\"א",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "צמד לגנאח: הפועל ב\"ש ניצחה 1:3 את הפועל חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821046.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "מעידה בפתיחת הסיבוב: 0:0 למכבי ת\"א מול הפועל י-ם",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1818967.png",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/S_VTR_TAK_MTA_121226/HLS/playlist.m3u8",
@@ -2641,26 +2661,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "גאנם העניק לטבריה 0:1 מול רמת גן",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1813390.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_011226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_TVERIA_011226/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "הימרה לא נכון: הפועל ב''ש הובסה 4:0 מול נתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1812921.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NETANYA_301126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_NETANYA_301126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -8238,6 +8238,26 @@
     {
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 14",
      "channels": [
+      {
+       "name": "שער גדול לאנטווי: בית\"ר ניצחה את הפועל ת\"א",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 14"
+      },
+      {
+       "name": "צמד לגנאח: הפועל ב\"ש ניצחה 1:3 את הפועל חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821046.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_141226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 14"
+      },
       {
        "name": "מעידה בפתיחת הסיבוב: 0:0 למכבי ת\"א מול הפועל י-ם",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1818967.png",
