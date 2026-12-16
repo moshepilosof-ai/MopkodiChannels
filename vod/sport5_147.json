@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "147",
    "series_id": "147",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1821809.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821867.jpg",
    "plot": "",
-   "updated": "2026-12-16 15:57",
+   "updated": "2026-12-17 00:33",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "גיא לוזון: \"אני ראוי לאמן את נבחרת ישראל\"",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821867.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP6674931_17974220020/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP6674931_17974220020/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573602&post",
+       "season": ""
+      },
+      {
+       "name": "השישי ברצף: 77:84 למילאנו על בשיקטש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573559&poster=http",
+       "season": ""
+      },
       {
        "name": "דני נגד דנבר - מתחילים חזק ומשם רק...? #מעקבדיה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1821809.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NOPLAL/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573449&poster=https://www.s",
-       "season": ""
-      },
-      {
-       "name": "לאמלו כיכב בחזרה מהפציעה, מינסוטה גברה על יוטה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821330.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MINUTA/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MINUTA/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573447&poster=https://www.s",
-       "season": ""
-      },
-      {
-       "name": "אמביד בלט בניצחון הגדול של פילי על אורלנדו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1821308.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/PHIORL/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/PHIORL/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573437&poster=https://www.s",
        "season": ""
       }
      ]

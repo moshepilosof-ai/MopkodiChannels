@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "9776",
    "series_id": "9776",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
    "plot": "",
-   "updated": "2026-12-16 16:25",
+   "updated": "2026-12-17 01:01",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "השישי ברצף: 77:84 למילאנו על בשיקטש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573559&poster=ht",
+       "season": ""
+      },
       {
        "name": "ממשיכה לקרוס: הפועל ת\"א הפסידה 75:65 לפנרבחצ'ה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
@@ -202,22 +212,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568929&po",
        "season": ""
-      },
-      {
-       "name": "71:84 לפרטיזן בלגרד על דובאי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810513.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568928&poster",
-       "season": ""
       }
      ]
     },
     {
      "name": "יורוליג - 2026/27",
      "channels": [
+      {
+       "name": "השישי ברצף: 77:84 למילאנו על בשיקטש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
       {
        "name": "ממשיכה לקרוס: הפועל ת\"א הפסידה 75:65 לפנרבחצ'ה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "71:84 לפרטיזן בלגרד על דובאי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810513.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27"
       }
      ]
@@ -2474,6 +2474,16 @@
      "name": "יורוליג - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "השישי ברצף: 77:84 למילאנו על בשיקטש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "ממשיכה לקרוס: הפועל ת\"א הפסידה 75:65 לפנרבחצ'ה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_SAL_151226/HLS/playlist.m3u8",
@@ -2661,16 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "71:84 לפרטיזן בלגרד על דובאי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810513.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
