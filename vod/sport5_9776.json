@@ -8,7 +8,7 @@
    "series_id": "9776",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
    "plot": "",
-   "updated": "2026-12-16 00:47",
+   "updated": "2026-12-16 16:25",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -31,6 +31,46 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_151226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573459&poster=",
+       "season": ""
+      },
+      {
+       "name": "באיירן גברה 99:100 על ריאל מדריד בתום דרמה אדירה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1821748.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573458&poster=https:",
+       "season": ""
+      },
+      {
+       "name": "פורנייה הוביל את אולימפיאקוס לניצחון על פריז 64:71",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821640.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573457&poster=http",
+       "season": ""
+      },
+      {
+       "name": "מור ג'וניור להט: בולוניה ניצחה 83:96 את וילרבאן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821750.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_virtus/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_virtus/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573456&poster=https:/",
+       "season": ""
+      },
+      {
+       "name": "16 נק' לשורטס: ולנסיה ניצחה 77:94 את דובאי",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1821638.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_VAL_DUB/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_VAL_DUB/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573455&poster=https:",
        "season": ""
       },
       {
@@ -172,46 +212,6 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568928&poster",
        "season": ""
-      },
-      {
-       "name": "רבע רביעי נהדר לסורקין, מכבי ת\"א חזרה לנצח ביורוליג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1809931.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_241126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_241126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568818&poster=htt",
-       "season": ""
-      },
-      {
-       "name": "דה ז'ה וו: סל מטורף של דיוויס העניק לפאו ניצחון על ולנסיה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810033.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NHD_3PT_WINNERSHOT/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NHD_3PT_WINNERSHOT/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568804&poster",
-       "season": ""
-      },
-      {
-       "name": "15 נק` להיפי: פריז ניצחה את בשיקטאש 76:88",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1809887.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BESIKTAS_PARIS/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BESIKTAS_PARIS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568806&poster",
-       "season": ""
-      },
-      {
-       "name": "וירטוס בולוניה הביסה את הכוכב האדום 84:108",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1809895.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_REDSTAR_VIRTUS/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_REDSTAR_VIRTUS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568805&poster",
-       "season": ""
       }
      ]
     },
@@ -239,6 +239,16 @@
        "season": "יורוליג - 2026/27"
       },
       {
+       "name": "באיירן גברה 99:100 על ריאל מדריד בתום דרמה אדירה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1821748.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
        "name": "פורנייה הוביל את אולימפיאקוס לניצחון על פריז 64:71",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821640.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
@@ -246,6 +256,16 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "מור ג'וניור להט: בולוניה ניצחה 83:96 את וילרבאן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821750.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_virtus/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_virtus/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27"
       },
       {
@@ -396,26 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "רבע רביעי נהדר לסורקין, מכבי ת\"א חזרה לנצח ביורוליג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1809931.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_241126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_241126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "דה ז'ה וו: סל מטורף של דיוויס העניק לפאו ניצחון על ולנסיה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810033.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NHD_3PT_WINNERSHOT/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NHD_3PT_WINNERSHOT/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27"
       }
      ]
@@ -2494,6 +2494,16 @@
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       },
       {
+       "name": "באיירן גברה 99:100 על ריאל מדריד בתום דרמה אדירה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1821748.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "פורנייה הוביל את אולימפיאקוס לניצחון על פריז 64:71",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821640.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
@@ -2501,6 +2511,16 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "מור ג'וניור להט: בולוניה ניצחה 83:96 את וילרבאן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821750.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_virtus/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_virtus/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       },
       {
@@ -2651,26 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_DUBAI_PARTIZAN/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "רבע רביעי נהדר לסורקין, מכבי ת\"א חזרה לנצח ביורוליג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1809931.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_241126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_241126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "דה ז'ה וו: סל מטורף של דיוויס העניק לפאו ניצחון על ולנסיה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810033.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NHD_3PT_WINNERSHOT/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NHD_3PT_WINNERSHOT/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]

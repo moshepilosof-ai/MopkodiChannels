@@ -8,7 +8,7 @@
    "series_id": "240",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/52f934d59f2e4cd5b3c5c985d314324a/version/9/width/800/height/1200/quality/90",
    "plot": "קומדיית מצבים ישראלית, פרי יצירתו של נאור ציון שגם משחק בסדרה. ארבעה חברים טובים, רווקים, הגרים בלב תל אביב ועל המצבים בהם הם נתקלים בחיי היום יום שלהם",
-   "updated": "2026-12-16 00:08",
+   "updated": "2026-12-16 15:46",
    "sub_categories": [
     {
      "name": "עונה 1",
@@ -200,7 +200,7 @@
       },
       {
        "name": "החברים של נאור, עונה 2, פרק 5: יש לה פיפל",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ecd7982efc8a4043a4ccf76778f9f609/version/7/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ecd7982efc8a4043a4ccf76778f9f609/version/8/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_40z9eg2q/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-12-11",
        "plot": "נאור מקבל הזדמנות חד פעמית ל\"ספיישל\" טלוויזיוני שיכול להביא בעקבותיו תוכנית יומית עם הרבה מאוד כסף. הבעיה היחידה שקברניטי הערוץ מציבים בפניו הוא השגת רייטינג גבוה ביותר לתוכנית, לא פחות מ-20%. נאור מבין שאין לו סיכוי ומחליט לוותר, אך אז מסתבר שדדי יוצא עם בחורה שיש לה בבית \"פיפל מיטר\" והיא אחת מה-500 האנשים שנבחרו למדגם הרייטינג. פלוטו מצליח דרכה להגיע לרשימה הסודית של כל ה-500 ומארגן את כל צבא הסנג'רים שלו כדי להשתלט על כל הדירות עם ה\"פיפל מיטר\" ולהטות את הרייטינג לטובת נאור",
@@ -220,7 +220,7 @@
       },
       {
        "name": "החברים של נאור, עונה 2, פרק 4: מלצרית ומארחת",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/20eec65e4a5a4132a771503dc43d5301/version/7/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/20eec65e4a5a4132a771503dc43d5301/version/8/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_1npnfalh/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-12-11",
        "plot": "דדי נדלק על המלצרית ווייסמן על המארחת במסעדה. הם מחליטים להתערב ביניהם איזה קשר עדיף יותר, עם מלצרית או עם מארחת? דדי טוען שעדיף חברה מלצרית כי היא הרבה יותר משקיענית ומפנקת ווייסמן טוען שחברה מארחת היא כמו מלכת המלצריות ומי שכובש את ליבה נהיה מלך. ההתערבות נכנסת להילוך גבוה כשנאור יוצא עם השפית של המסעדה ומיקה עם הבעלים וכולם מנסים לבדוק איזה קשר עדיף מלצרית , שפית,בעלים או עם המארחת של המסעדה?",
@@ -428,6 +428,16 @@
     {
      "name": "עונה 4",
      "channels": [
+      {
+       "name": "החברים של נאור, עונה 4, פרק 9: הבחורה מאחורי זכוכית החדשות",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/17215bec4dc644f29ec52cbd1a2c168d/version/2/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_vrg3meqn/format/applehttp/protocol/https/a.m3u8",
+       "date": "2025-04-14",
+       "plot": "קומדיית מצבים העוסקת בארבעה חברים טובים, רווקים, בשנות ה-30 לחייהם אשר גרים בלב תל אביב",
+       "page": "",
+       "id": "--kaltura--1_vrg3meqn===",
+       "season": "עונה 4"
+      },
       {
        "name": "החברים של נאור, עונה 4, פרק 12: מפולת בבורסה",
        "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6ebf820a0699425d95f0dfa99614bd86/version/3/width/1280/height/720/quality/90",
