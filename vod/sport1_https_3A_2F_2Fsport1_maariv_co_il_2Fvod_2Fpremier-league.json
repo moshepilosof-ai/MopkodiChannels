@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297299",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297304",
    "plot": "",
-   "updated": "2026-12-17 01:28",
+   "updated": "2026-12-17 11:58",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: קריסטל פאלאס – סנדרלנד 0:1 (גביע הליגה)",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297299",
+       "name": "תקציר: ליברפול – בורנמות' 2:4",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297304",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126962/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2024744/",
+       "season": ""
+      },
+      {
+       "name": "צפו: החמצה גדולה לענאן חלאילי, קריסטל פאלאס עלתה לחצי גמר גביע הליגה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297299",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126958/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2021704/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: צמד לאודגור, ארסנל חגגה עם 1:4 מול בורנמות'",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296802",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126131/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2021614/",
        "season": ""
       }
      ]
