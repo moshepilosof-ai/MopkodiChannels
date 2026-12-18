@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "12088",
    "series_id": "12088",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822432.jpg",
    "plot": "",
-   "updated": "2026-12-17 11:28",
+   "updated": "2026-12-18 11:22",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "סוף הסיפור: הפועל ת\"א הפסידה לז'לגיריס בפרידה מאיטודיס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822432.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12367%26Vi=573697&poster=",
+       "season": ""
+      },
       {
        "name": "ממשיכה לקרוס: הפועל ת\"א הפסידה 75:65 לפנרבחצ'ה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1821602.jpg",
@@ -201,16 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_290426/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12261%26Vi=542705&poster=",
-       "season": ""
-      },
-      {
-       "name": "רחוק מהבית: הפועל ת\"א הובסה נגד מונאקו וסיימה שישית",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1703206.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MONCO_170426/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_MONCO_170426/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12092%26Vi=540533&post",
        "season": ""
       }
      ]

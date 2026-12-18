@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "9887",
    "series_id": "9887",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1820837.png",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1822229.jpg",
    "plot": "",
-   "updated": "2026-12-17 11:46",
+   "updated": "2026-12-18 11:39",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "ילד פלא: אוריין גורן בן ה-17 ערך בכורה בברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1822229.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_VTR_ITEM_GOREN_161226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_VTR_ITEM_GOREN_161226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=573709&p",
+       "season": ""
+      },
+      {
+       "name": "גיבור על אמיתי: סיפורו המופלא של עומר שפר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1822227.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_VTR_ITEM_OMER_SHEFER_161226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_VTR_ITEM_OMER_SHEFER_161226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=57",
+       "season": ""
+      },
       {
        "name": "נגיעה מאליפות: תורג'מן ופיינגולד גברו על עבדה וטוקלומטי ונמצאים במרחק נגיעה מאליפות",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1820837.png",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_DERBY_TLV_EUROLEAGUE/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567388&",
-       "season": ""
-      },
-      {
-       "name": "סימן לבאות? אלקוקין העניק להפועל ת\"א ניצחון יקר",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1802696.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_FOLO_HTA_091126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_FOLO_HTA_091126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567176&po",
-       "season": ""
-      },
-      {
-       "name": "היום שאחרי הטלטלה: צומת הדרכים הגורלי בו נמצאת מכבי חיפה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1802692.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_BACHAR_081126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_BACHAR_081126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567175&post",
        "season": ""
       }
      ]

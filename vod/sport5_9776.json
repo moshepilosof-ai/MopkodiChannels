@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "9776",
    "series_id": "9776",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
    "plot": "",
-   "updated": "2026-12-17 11:30",
+   "updated": "2026-12-18 11:24",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "שוב הפסידה: מכבי ת\"א נכנעה 98:85 לפנרבחצ'ה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FULL_MTA_FENER_171226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FULL_MTA_FENER_171226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573698",
+       "season": ""
+      },
+      {
+       "name": "סוף הסיפור: הפועל ת\"א הפסידה לז'לגיריס בפרידה מאיטודיס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822432.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=573697&poster=",
+       "season": ""
+      },
       {
        "name": "השישי ברצף: 77:84 למילאנו על בשיקטש",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
@@ -192,32 +212,32 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8&",
        "season": ""
-      },
-      {
-       "name": "תבוסה קשה: 79:104 לאולימפיאקוס על הפועל ת\"א",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810505.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_SAL_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_SAL_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568938&poster=",
-       "season": ""
-      },
-      {
-       "name": "פנר גברה על שאחטר בסטמפורד ברידג`",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810553.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12369%26Vi=568929&po",
-       "season": ""
       }
      ]
     },
     {
      "name": "יורוליג - 2026/27",
      "channels": [
+      {
+       "name": "שוב הפסידה: מכבי ת\"א נכנעה 98:85 לפנרבחצ'ה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FULL_MTA_FENER_171226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FULL_MTA_FENER_171226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "סוף הסיפור: הפועל ת\"א הפסידה לז'לגיריס בפרידה מאיטודיס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822432.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
       {
        "name": "השישי ברצף: 77:84 למילאנו על בשיקטש",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
@@ -396,26 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "תבוסה קשה: 79:104 לאולימפיאקוס על הפועל ת\"א",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810505.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_SAL_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_SAL_251126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "פנר גברה על שאחטר בסטמפורד ברידג`",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810553.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27"
       }
      ]
@@ -2474,6 +2474,26 @@
      "name": "יורוליג - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "שוב הפסידה: מכבי ת\"א נכנעה 98:85 לפנרבחצ'ה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FULL_MTA_FENER_171226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FULL_MTA_FENER_171226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "סוף הסיפור: הפועל ת\"א הפסידה לז'לגיריס בפרידה מאיטודיס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822432.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_171226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "השישי ברצף: 77:84 למילאנו על בשיקטש",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1821947.png",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILANO-BESIKTAS/HLS/playlist.m3u8",
@@ -2651,26 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASTATEMENTWININELCLASICO_RealMadrid-FCBarcelona_R15BasketballHighlights2026-27_179633684157/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "תבוסה קשה: 79:104 לאולימפיאקוס על הפועל ת\"א",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1810505.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_SAL_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_SAL_251126/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "פנר גברה על שאחטר בסטמפורד ברידג`",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1810553.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/13-13N_VO_FENER_251126/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]

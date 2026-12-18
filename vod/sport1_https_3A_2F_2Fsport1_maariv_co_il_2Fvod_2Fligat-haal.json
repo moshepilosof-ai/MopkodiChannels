@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297119",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297359",
    "plot": "",
-   "updated": "2026-12-17 11:58",
+   "updated": "2026-12-18 11:50",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
+       "name": "תיקתקנו, 17.12",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297359",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127042/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2025006/",
+       "season": ""
+      },
+      {
        "name": "כל שערי המחזור ה-14 בליגת העל",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297119",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297119",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126665/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -81,16 +91,6 @@
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2022768/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: הפועל חיפה – הפועל באר שבע 2:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1296983",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126462/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2022711/",
        "season": ""
       }
      ]

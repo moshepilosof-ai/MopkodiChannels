@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "10202",
    "series_id": "10202",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1821809.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822555.jpg",
    "plot": "",
-   "updated": "2026-12-17 11:27",
+   "updated": "2026-12-18 11:21",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "צפו: 22 נקודות לדני בניצחון של פורטלנד על אינדיאנה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822555.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Avdija22/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/Avdija22/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=573791&poster=https://w",
+       "season": ""
+      },
+      {
+       "name": "דאבל-דאבל לדני: פורטלנד גברה על אינדי 108:100",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1822557.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORIND_0381_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORIND_0381_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=573790&p",
+       "season": ""
+      },
       {
        "name": "דני נגד דנבר - מתחילים חזק ומשם רק...? #מעקבדיה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1821809.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/avdija_vs_wolves/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=567937&poster=h",
-       "season": ""
-      },
-      {
-       "name": "דני אבדיה נגד מינסוטה - מי מגיע לעזרה #מעקבדיה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1806526.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MAAKAVDIA/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MAAKAVDIA/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=567911&poster=https://",
-       "season": ""
-      },
-      {
-       "name": "עשה את שלו: דני אבדיה הצטיין בהפסד פורטלנד למינסוטה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1806445.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORMIN_0250_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORMIN_0250_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=567909&p",
        "season": ""
       }
      ]
