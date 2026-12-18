@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "3783",
    "series_id": "3783",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822751.jpg",
    "plot": "",
-   "updated": "2026-12-18 11:21",
+   "updated": "2026-12-18 21:54",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "אחרי דרמה: הפועל פ\"ת גברה 0:1 על הפועל ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822751.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HJER_HPT_181226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HJER_HPT_181226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12420%26Vi=573840&poste",
+       "season": ""
+      },
       {
        "name": "שער גדול לאנטווי: בית\"ר ניצחה את הפועל ת\"א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
@@ -192,22 +202,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PAT_011226_NEW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569698&pos",
        "season": ""
-      },
-      {
-       "name": "שער ניצחון לתורג`מן, הפועל חיפה גברה 1:2 על הפועל י-ם",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1813406.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569696&poster=h",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל - 2026/27",
      "channels": [
+      {
+       "name": "אחרי דרמה: הפועל פ\"ת גברה 0:1 על הפועל ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822751.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HJER_HPT_181226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HJER_HPT_181226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
       {
        "name": "שער גדול לאנטווי: בית\"ר ניצחה את הפועל ת\"א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
@@ -396,16 +406,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PAT_011226_NEW/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "שער ניצחון לתורג`מן, הפועל חיפה גברה 1:2 על הפועל י-ם",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1813406.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27"
       }
      ]
@@ -2464,6 +2464,16 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "אחרי דרמה: הפועל פ\"ת גברה 0:1 על הפועל ירושלים",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822751.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HJER_HPT_181226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HJER_HPT_181226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "שער גדול לאנטווי: בית\"ר ניצחה את הפועל ת\"א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1821096.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MERKAZI75_142626/HLS/playlist.m3u8",
@@ -2651,16 +2661,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_PAT_011226_NEW/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "שער ניצחון לתורג`מן, הפועל חיפה גברה 1:2 על הפועל י-ם",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1813406.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_JER_01126/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
