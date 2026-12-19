@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fgerman-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fgerman-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297501",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297616",
    "plot": "",
-   "updated": "2026-12-19 11:40",
+   "updated": "2026-12-19 21:56",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: באיירן מינכן – ורדר ברמן 0:2",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297501",
+       "name": "תקציר: לברקוזן – פרנקפורט 1:4",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297616",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127436/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2026704/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: באיירן מינכן עצרה את הסחף עם 0:2 מול ורדר ברמן",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297501",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127251/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/german-league/video/2014861/",
-       "season": ""
-      },
-      {
-       "name": "צפו: אוליסה חזר מפציעה וסידר לבאיירן מינכן ניצחון חשוב, אולרייך הצטיין",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1295658",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4124077/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/german-league/video/2014344/",
        "season": ""
       }
      ]

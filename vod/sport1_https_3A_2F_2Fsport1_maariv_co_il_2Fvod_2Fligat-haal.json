@@ -6,16 +6,36 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297476",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297568",
    "plot": "",
-   "updated": "2026-12-19 11:40",
+   "updated": "2026-12-19 21:56",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: הפועל ירושלים – הפועל פתח תקוה 1:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297476",
+       "name": "תקציר: הפועל תל אביב – הפועל חיפה 1:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297568",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127381/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2026747/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מכבי פ\"ת סיימה ב-2:2 מרתק מול בני סכנין, מספרת מרהיבה של לירן חזן",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297584",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127520/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2026746/",
+       "season": ""
+      },
+      {
+       "name": "צפו: הפועל פ\"ת גברה 0:1 על הפועל ירושלים ועקפה אותה בטבלה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297476",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127202/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -71,26 +91,6 @@
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2022907/",
-       "season": ""
-      },
-      {
-       "name": "צפו: שער ענק של אנטווי סידר לבית\"ר ירושלים 0:1 מול הפועל תל אביב, צ'יק",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297040",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126542/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2022881/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: הפועל באר שבע ניצחה 1:3 את הפועל חיפה והפער מהפסגה רק חמש",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297005",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126540/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2022831/",
        "season": ""
       }
      ]

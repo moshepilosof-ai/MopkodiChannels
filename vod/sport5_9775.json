@@ -8,7 +8,7 @@
    "series_id": "9775",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1822708.jpg",
    "plot": "",
-   "updated": "2026-12-19 11:28",
+   "updated": "2026-12-19 21:43",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -219,6 +219,16 @@
      "name": "ליגת העל בכדורסל - 2026/27",
      "channels": [
       {
+       "name": "לעיני סקריולו: 78:86 להפועל ת\"א בראשל\"צ",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823330.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_SAL_191226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_SAL_191226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
+      {
        "name": "שפל היסטורי לחולון בהפסד 58:56 למכבי אשדוד",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1822708.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsMACCABIASHDOD-GameHighlights_179759936177/HLS/playlist.m3u8",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_211126/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "הפועל ת\"א ברחה ברבע ה-4 והביסה את קרית אתא",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1808401.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_211126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_211126/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27"
       }
      ]
@@ -2269,6 +2269,16 @@
      "name": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "לעיני סקריולו: 78:86 להפועל ת\"א בראשל\"צ",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823330.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_SAL_191226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_SAL_191226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "שפל היסטורי לחולון בהפסד 58:56 למכבי אשדוד",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1822708.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsMACCABIASHDOD-GameHighlights_179759936177/HLS/playlist.m3u8",
@@ -2456,16 +2466,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_211126/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "הפועל ת\"א ברחה ברבע ה-4 והביסה את קרית אתא",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1808401.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_211126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HTA_211126/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -6077,6 +6077,31 @@
        "page": "",
        "id": "https://sport5-vh.akamaihd.net/i/video/delivery/1b/96/1b964632-8808-4238-91fb-7acdb679ec7a/070520172109_mn_tak_nahariya_070517_,160,35,110,55,80,0k.mp4.csmil/master.m3u8",
        "season": "ליגת העל בכדורסל - 2016/17 - 2016/17 - העונה הסדירה"
+      }
+     ]
+    },
+    {
+     "name": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 10",
+     "channels": [
+      {
+       "name": "לעיני סקריולו: 78:86 להפועל ת\"א בראשל\"צ",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823330.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_SAL_191226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_SAL_191226/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 10"
+      },
+      {
+       "name": "שפל היסטורי לחולון בהפסד 58:56 למכבי אשדוד",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1822708.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsMACCABIASHDOD-GameHighlights_179759936177/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HAPOELHOLONvsMACCABIASHDOD-GameHighlights_179759936177/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 10"
       }
      ]
     },
