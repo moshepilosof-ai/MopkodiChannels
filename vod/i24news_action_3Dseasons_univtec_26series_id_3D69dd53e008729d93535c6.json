@@ -8,11 +8,21 @@
    "series_id": "action_3Dseasons_univtec_26series_id_3D69dd53e008729d93535c6",
    "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/uploaded/4090689c-635c-41e7-8c42-159e8c1be034.jpeg",
    "plot": "סופשבוע עם דניאל רוט אבנרי",
-   "updated": "2026-12-19 20:58",
+   "updated": "2026-12-20 10:55",
    "sub_categories": [
     {
      "name": "דצמבר 2026",
      "channels": [
+      {
+       "name": "סופשבוע 19-12-26",
+       "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_72206173821.jpg",
+       "url": "https://i24israel.vod.immergo.tv/i24israel/transcoded/c51c34f9-0dcf-425d-9bb5-32554c1857d8/hls/master.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://i24israel.vod.immergo.tv/i24israel/transcoded/c51c34f9-0dcf-425d-9bb5-32554c1857d8/hls/master.m3u8",
+       "season": "דצמבר 2026"
+      },
       {
        "name": "סופשבוע 11-12-26",
        "logo": "https://insight-images-do.immergo.tv/resize?url=https://i24israel.vod.immergo.tv/i24israel/api-uploaded/WILDMOKA_71934383213.jpg",

@@ -6,16 +6,66 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297616",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297640",
    "plot": "",
-   "updated": "2026-12-19 21:56",
+   "updated": "2026-12-20 11:51",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: לברקוזן – פרנקפורט 1:4",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297616",
+       "name": "תקציר: מיליזאק – פריז סן ז'רמן 6:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297640",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127666/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/ligue1/video/2027047/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: מילאן וקומו נפרדו בתיקו 1:1 ופספסו הזדמנות להתקרב לפסגה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297633",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127590/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/serie-a/video/2026837/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: דורטמונד נכנעה 2:0 ללייפציג ופספסה הזדמנות לעלות לפסגה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297630",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127625/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/german-league/video/2026831/",
+       "season": ""
+      },
+      {
+       "name": "צפו: כל שערי השבת בליגה האנגלית, המחזור ה-16",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297619",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127634/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2026822/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: צמד נהדר של גאקפו סידר לליברפול 1:2 חשוב על טוטנהאם",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297619",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127600/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2026759/",
+       "season": ""
+      },
+      {
+       "name": "לברקוזן הלוהטת הביסה 1:4 את פרנקפורט ועלתה לפסגת הבונדסליגה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297616",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127436/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -51,56 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/serie-a/video/2026012/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: ריאל מדריד ניצחה 1:3 את אבילה בגביע המלך",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297426",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127141/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/la-liga/video/2025402/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: אייאקס ואוסקר גלוך נכנעו 2:1 לחטאפה בקונפרנס ליג",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297429",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127139/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/europa-league/video/2025400/",
-       "season": ""
-      },
-      {
-       "name": "תקציר: ארוסה SC – אתלטיקו מדריד 5:0",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297336",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127006/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/video/2024849/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: אורטיס הבקיע רביעייה, אתלטיקו מדריד הביסה 0:5 את ארוסה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297329",
-       "url": "https://armageddon-media-proxy-sport1.walla.cloud/sandbox/35344/original-video.mp4",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/la-liga/video/2024831/",
-       "season": ""
-      },
-      {
-       "name": "צפו: פיורנטינה הדיחה את נאפולי מהגביע בפנדלים, קטטת ענק בתוספת הזמן",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297312",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4126963/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/serie-a/video/2024751/",
        "season": ""
       }
      ]

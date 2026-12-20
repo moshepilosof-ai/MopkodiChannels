@@ -6,13 +6,43 @@
    "source": "sport5",
    "program_url": "4985",
    "series_id": "4985",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822950.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823532.jpg",
    "plot": "",
-   "updated": "2026-12-19 21:32",
+   "updated": "2026-12-20 11:28",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "בהארכה: דני ופורטלנד ניצחו את שארלוט 108:119",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823532.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376%26Vi=573965&p",
+       "season": ""
+      },
+      {
+       "name": "אלקסנדר-ווקר בלט: 91:99 לאטלנטה על אורלנדו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1823536.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376",
+       "season": ""
+      },
+      {
+       "name": "ריבס כיכב בניצון 106:114 של הלייקרס על דנבר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1823538.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376%26Vi=573962&p",
+       "season": ""
+      },
       {
        "name": "אנטטקומפו הוביל את מיאמי ל-106:117 על הקליפרס",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822950.jpg",
@@ -172,52 +202,52 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SACOKC_0378_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376%26Vi=573619&p",
        "season": ""
-      },
-      {
-       "name": "חזרה לנצח: 111:122 ליוסטון על מילווקי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822135.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376%26Vi=573618&p",
-       "season": ""
-      },
-      {
-       "name": "כוכב עולה: קווארד הוביל את ממפיס לניצחון על ההיט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822131.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376%26Vi=573617&p",
-       "season": ""
-      },
-      {
-       "name": "מלך הקלאץ': ברונסון סידר לניקס 113:114 דרמטי בניו אורלינס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1822127.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376%26Vi=573616&p",
-       "season": ""
-      },
-      {
-       "name": "עוד הצגה לוומבי, הספרס גברו על טורונטו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822125.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12376%26Vi=573615&p",
-       "season": ""
       }
      ]
     },
     {
      "name": "NBA - עונות",
      "channels": [
+      {
+       "name": "בהארכה: דני ופורטלנד ניצחו את שארלוט 108:119",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823532.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
+       "season": "NBA - עונות"
+      },
+      {
+       "name": "אלקסנדר-ווקר בלט: 91:99 לאטלנטה על אורלנדו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1823536.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
+       "season": "NBA - עונות"
+      },
+      {
+       "name": "48 נק' לפלאג: דאלאס ניצחה את שיקגו 107:128",
+       "logo": "https://www.sport5.co.il/Size272x202/Sip_Storage",
+       "url": "&iOSPosterImage=&useAkamai=true",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "&iOSPosterImage=&useAkamai=true",
+       "season": "NBA - עונות"
+      },
+      {
+       "name": "ריבס כיכב בניצון 106:114 של הלייקרס על דנבר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1823538.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
+       "season": "NBA - עונות"
+      },
       {
        "name": "אנטטקומפו הוביל את מיאמי ל-106:117 על הקליפרס",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822950.jpg",
@@ -376,46 +406,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SACOKC_0378_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות"
-      },
-      {
-       "name": "חזרה לנצח: 111:122 ליוסטון על מילווקי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822135.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות"
-      },
-      {
-       "name": "כוכב עולה: קווארד הוביל את ממפיס לניצחון על ההיט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822131.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות"
-      },
-      {
-       "name": "מלך הקלאץ': ברונסון סידר לניקס 113:114 דרמטי בניו אורלינס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1822127.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות"
-      },
-      {
-       "name": "עוד הצגה לוומבי, הספרס גברו על טורונטו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822125.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8",
        "season": "NBA - עונות"
       }
      ]
@@ -629,6 +619,46 @@
      "name": "NBA - עונות - עונות - 2026/27",
      "channels": [
       {
+       "name": "בהארכה: דני ופורטלנד ניצחו את שארלוט 108:119",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823532.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
+       "season": "NBA - עונות - עונות - 2026/27"
+      },
+      {
+       "name": "אלקסנדר-ווקר בלט: 91:99 לאטלנטה על אורלנדו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1823536.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
+       "season": "NBA - עונות - עונות - 2026/27"
+      },
+      {
+       "name": "48 נק' לפלאג: דאלאס ניצחה את שיקגו 107:128",
+       "logo": "https://www.sport5.co.il/Size272x202/Sip_Storage",
+       "url": "&iOSPosterImage=&useAkamai=true",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "&iOSPosterImage=&useAkamai=true",
+       "season": "NBA - עונות - עונות - 2026/27"
+      },
+      {
+       "name": "ריבס כיכב בניצון 106:114 של הלייקרס על דנבר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1823538.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
+       "season": "NBA - עונות - עונות - 2026/27"
+      },
+      {
        "name": "אנטטקומפו הוביל את מיאמי ל-106:117 על הקליפרס",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822950.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LACMIA_0385_RAW/HLS/playlist.m3u8",
@@ -786,46 +816,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SACOKC_0378_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27"
-      },
-      {
-       "name": "חזרה לנצח: 111:122 ליוסטון על מילווקי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822135.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27"
-      },
-      {
-       "name": "כוכב עולה: קווארד הוביל את ממפיס לניצחון על ההיט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822131.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27"
-      },
-      {
-       "name": "מלך הקלאץ': ברונסון סידר לניקס 113:114 דרמטי בניו אורלינס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1822127.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27"
-      },
-      {
-       "name": "עוד הצגה לוומבי, הספרס גברו על טורונטו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822125.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8",
        "season": "NBA - עונות - עונות - 2026/27"
       }
      ]
@@ -2884,6 +2874,46 @@
      "name": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "בהארכה: דני ופורטלנד ניצחו את שארלוט 108:119",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823532.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
+       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "אלקסנדר-ווקר בלט: 91:99 לאטלנטה על אורלנדו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1823536.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
+       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "48 נק' לפלאג: דאלאס ניצחה את שיקגו 107:128",
+       "logo": "https://www.sport5.co.il/Size272x202/Sip_Storage",
+       "url": "&iOSPosterImage=&useAkamai=true",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "&iOSPosterImage=&useAkamai=true",
+       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "ריבס כיכב בניצון 106:114 של הלייקרס על דנבר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1823538.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
+       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "אנטטקומפו הוביל את מיאמי ל-106:117 על הקליפרס",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822950.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LACMIA_0385_RAW/HLS/playlist.m3u8",
@@ -3041,46 +3071,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SACOKC_0378_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "חזרה לנצח: 111:122 ליוסטון על מילווקי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822135.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MILHOU_0379_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "כוכב עולה: קווארד הוביל את ממפיס לניצחון על ההיט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822131.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MIAMEM_0376_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "מלך הקלאץ': ברונסון סידר לניקס 113:114 דרמטי בניו אורלינס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1822127.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_NYKNOP_0377_RAW/HLS/playlist.m3u8",
-       "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "עוד הצגה לוומבי, הספרס גברו על טורונטו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1822125.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_SASTOR_0374_RAW/HLS/playlist.m3u8",
        "season": "NBA - עונות - עונות - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
