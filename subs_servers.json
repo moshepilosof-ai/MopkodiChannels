@@ -1,0 +1,6 @@
+{
+  "subsServers": [
+    { "name": "בית", "url": "http://192.168.1.93:8105" },
+    { "name": "בית (מרחוק)", "url": "https://salonpc.tail2c02ee.ts.net:10000" }
+  ]
+}
