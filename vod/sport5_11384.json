@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "11384",
    "series_id": "11384",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1819240.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1823587.jpg",
    "plot": "",
-   "updated": "2026-12-20 11:39",
+   "updated": "2026-12-20 21:45",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "שער השבת, 19.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1823587.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP743533/HLS/playlist.m3u8",
+       "date": "2026-12-19",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP743533/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12357%26Vi=574033&poster=https://",
+       "season": ""
+      },
       {
        "name": "שער השבת, 12.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1819240.jpg",
@@ -202,22 +212,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP694061/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12051%26Vi=533923&poster=https://",
        "season": ""
-      },
-      {
-       "name": "שער השבת, 01.02.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1668582.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP694060/HLS/playlist.m3u8",
-       "date": "2026-02-01",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP694060/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12051%26Vi=533115&poster=https://",
-       "season": ""
       }
      ]
     },
     {
      "name": "שער השבת - 2026/27",
      "channels": [
+      {
+       "name": "שער השבת, 19.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1823587.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP743533/HLS/playlist.m3u8",
+       "date": "2026-12-19",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP743533/HLS/playlist.m3u8",
+       "season": "שער השבת - 2026/27"
+      },
       {
        "name": "שער השבת, 12.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1819240.jpg",

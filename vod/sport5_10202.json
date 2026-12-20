@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "10202",
    "series_id": "10202",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822662.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1823627.jpg",
    "plot": "",
-   "updated": "2026-12-20 11:20",
+   "updated": "2026-12-20 21:26",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "צפו במהלכים של דני בניצחון על שארלוט",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1823627.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsCharlotteHornets_179773330606/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsCharlotteHornets_179773330606/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.",
+       "season": ""
+      },
+      {
+       "name": "דני אבדיה נגד שארלוט - קושי בקליעה #מעקבדיה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1823629.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/_179776356667/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/_179776356667/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=574053&poster=http",
+       "season": ""
+      },
       {
        "name": "דני אבדיה נגד אינדיאנה - עזרת חבר #מעקבדיה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822662.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/PORPHIL_NEW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=568772&poster=https:",
-       "season": ""
-      },
-      {
-       "name": "דני אבדיה נגד ניו יורק ניקס - מיקאל, זאת אהבה רעילה #מעקבדיה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1808832.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MAAKAVDIA_KNICKS/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MAAKAVDIA_KNICKS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=568589&poster=h",
-       "season": ""
-      },
-      {
-       "name": "שוב ללא דני: פורטלנד ניצחה את מילווקי 114:124",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1807866.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORMIL_0271_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORMIL_0271_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=568334&p",
        "season": ""
       }
      ]
