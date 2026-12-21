@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "2770",
    "series_id": "2770",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822160.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824159.jpg",
    "plot": "",
-   "updated": "2026-12-20 21:45",
+   "updated": "2026-12-21 12:32",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "יציע העיתונות, 20.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824159.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740667/HLS/playlist.m3u8",
+       "date": "2026-12-20",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740667/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12344%26Vi=574158&poster=https://",
+       "season": ""
+      },
       {
        "name": "יציע העיתונות, 16.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822160.jpg",
@@ -202,22 +212,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740645/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12344%26Vi=567378&poster=https://",
        "season": ""
-      },
-      {
-       "name": "יציע העיתונות, 10.11.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1802938.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740644/HLS/playlist.m3u8",
-       "date": "2026-11-10",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740644/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12344%26Vi=567259&poster=https://",
-       "season": ""
       }
      ]
     },
     {
      "name": "יציע העיתונות - 2026/27",
      "channels": [
+      {
+       "name": "יציע העיתונות, 20.12.26",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824159.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740667/HLS/playlist.m3u8",
+       "date": "2026-12-20",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740667/HLS/playlist.m3u8",
+       "season": "יציע העיתונות - 2026/27"
+      },
       {
        "name": "יציע העיתונות, 16.12.26",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1822160.jpg",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740645/HLS/playlist.m3u8",
-       "season": "יציע העיתונות - 2026/27"
-      },
-      {
-       "name": "יציע העיתונות, 10.11.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1802938.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740644/HLS/playlist.m3u8",
-       "date": "2026-11-10",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP740644/HLS/playlist.m3u8",
        "season": "יציע העיתונות - 2026/27"
       }
      ]

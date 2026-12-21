@@ -6,16 +6,66 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297752",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297811",
    "plot": "",
-   "updated": "2026-12-20 21:59",
+   "updated": "2026-12-21 12:44",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: ארסנל – מנצ'סטר יונייטד 1:3",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297752",
+       "name": "תקציר ליגה איטלקית: אטאלנטה – נאפולי 2:2",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297811",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127988/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/serie-a/video/2027968/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: אטאלנטה ונאפולי סיימו ב-2:2, אלגרי יפוטר?",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297811",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127988/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/serie-a/video/2027975/",
+       "season": ""
+      },
+      {
+       "name": "צפו: 90 דקות לסתיו למקין, טוונטה הביסה 1:4 בחוץ את פיינורד",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297796",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127885/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/eredivisie/video/2027898/",
+       "season": ""
+      },
+      {
+       "name": "צפו: נוטינגהאם פורסט גברה 1:2 על אברטון והנחילה לה הפסד ליגה שני רצוף",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297795",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127819/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2027892/",
+       "season": ""
+      },
+      {
+       "name": "צפו: ברייטון חגגה 0:4 על איפסוויץ', צמד נפלא לדייגו גומס",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297794",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127818/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2027880/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: ארסנל ניצחה 2:3 את מנצ'סטר יונייטד, שירדה למקום האחרון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297752",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127892/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -51,56 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2027651/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: חלאילי שגה, פאלאס שמטה יתרון כפול בדקה ה-94 מול סנדרלנד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297727",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127817/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027614/",
-       "season": ""
-      },
-      {
-       "name": "צפו: צוליס הבקיע שער נהדר והעלה את ארסנל ליתרון מוקדם מול יונייטד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297734",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127816/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027612/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: חלאילי שגה, פאלאס שמטה יתרון כפול בדקה ה-94 מול סנדרלנד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297725",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127803/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027554/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: חלאילי שגה, פאלאס שמטה יתרון כפול בדקה ה-94 מול סנדרלנד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297725",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127803/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027558/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: סנדרלנד – קריסטל פלאס 2:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297725",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127801/hls/1300x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027544/",
        "season": ""
       }
      ]

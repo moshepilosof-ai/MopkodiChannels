@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "3783",
    "series_id": "3783",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823362.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823930.jpg",
    "plot": "",
-   "updated": "2026-12-20 21:26",
+   "updated": "2026-12-21 12:13",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "הפתעת העונה? הפועל ב''ש ספגה 3:1 ביתי מול הפועל ר''ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823930.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12420%26Vi=574045&post",
+       "season": ""
+      },
       {
        "name": "בית\"ר ירושלים איבדה יתרון והפסידה 3:1 לנתניה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823362.jpg",
@@ -192,22 +202,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HPT_051226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12417%26Vi=570101&poster=htt",
        "season": ""
-      },
-      {
-       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12415%26Vi=569952&poster=htt",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל - 2026/27",
      "channels": [
+      {
+       "name": "הפתעת העונה? הפועל ב''ש ספגה 3:1 ביתי מול הפועל ר''ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823930.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27"
+      },
       {
        "name": "בית\"ר ירושלים איבדה יתרון והפסידה 3:1 לנתניה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823362.jpg",
@@ -396,16 +406,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HPT_051226/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27"
-      },
-      {
-       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27"
       }
      ]
@@ -2464,6 +2464,16 @@
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "הפתעת העונה? הפועל ב''ש ספגה 3:1 ביתי מול הפועל ר''ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823930.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "בית\"ר ירושלים איבדה יתרון והפסידה 3:1 לנתניה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823362.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NETANYA_191226/HLS/playlist.m3u8",
@@ -2651,16 +2661,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HPT_051226/HLS/playlist.m3u8",
-       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "חזרה בגדול: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1814502.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_031226/HLS/playlist.m3u8",
        "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -8238,6 +8238,16 @@
     {
      "name": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 15",
      "channels": [
+      {
+       "name": "הפתעת העונה? הפועל ב''ש ספגה 3:1 ביתי מול הפועל ר''ג",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823930.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BASH75_201226/HLS/playlist.m3u8",
+       "season": "ליגת העל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 15"
+      },
       {
        "name": "בית\"ר ירושלים איבדה יתרון והפסידה 3:1 לנתניה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823362.jpg",
