@@ -6,13 +6,93 @@
    "source": "sport5",
    "program_url": "147",
    "series_id": "147",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823930.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1824650.jpg",
    "plot": "",
-   "updated": "2026-12-21 11:49",
+   "updated": "2026-12-22 00:27",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "תרים כוסית: 0:1 למכבי ת\"א על מכבי חיפה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1824650.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_MHAIFA_MTA_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_MHAIFA_MTA_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574205&poster",
+       "season": ""
+      },
+      {
+       "name": "שער ענק לעאמר, 2:3 לבני יהודה על כפר שלם",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1824546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574199&poster",
+       "season": ""
+      },
+      {
+       "name": "נשארה במירוץ: 1:2 לאשדוד על יפו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1824548.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574198&poster=htt",
+       "season": ""
+      },
+      {
+       "name": "ללא הכרעה: 1:1 בין מודיעין לכפר סבא",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824569.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574200&po",
+       "season": ""
+      },
+      {
+       "name": "בראיינט הצטיין, 83:84 דרמטי להרצליה על ב''ש/דימונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824663.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574197&poster=https:",
+       "season": ""
+      },
+      {
+       "name": "קונצרט בכתום: נס ציונה דרסה את אילת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824683.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574196&poster=https",
+       "season": ""
+      },
+      {
+       "name": "אחרי 5 הפסדים ברצף: קריית אתא ניצחה את גליל עליון",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824693.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574195&poster=https:",
+       "season": ""
+      },
+      {
+       "name": "כל חדשות היום במקום אחד: צפו במבזק של חמש באוויר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1824270.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574208&poster=https:",
+       "season": ""
+      },
       {
        "name": "הפתעת העונה? הפועל ב''ש ספגה 3:1 ביתי מול הפועל ר''ג",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823930.jpg",
@@ -131,76 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_UTACLE_0403_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574132&pos",
-       "season": ""
-      },
-      {
-       "name": "צפו במהלכים של דני בניצחון על שארלוט",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1823627.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsCharlotteHornets_179773330606/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsCharlotteHornets_179773330606/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.",
-       "season": ""
-      },
-      {
-       "name": "דני אבדיה נגד שארלוט - קושי בקליעה #מעקבדיה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1823629.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/_179776356667/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/_179776356667/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574053&poster=https:",
-       "season": ""
-      },
-      {
-       "name": "בהארכה: דני ופורטלנד ניצחו את שארלוט 108:119",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823532.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PORCHA_0396_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573965&pos",
-       "season": ""
-      },
-      {
-       "name": "בית\"ר ירושלים איבדה יתרון והפסידה 3:1 לנתניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1823362.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NETANYA_191226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NETANYA_191226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573856&poster=h",
-       "season": ""
-      },
-      {
-       "name": "שוב איבדה נקודות: 1:1 להפועל ת\"א מול הפועל חיפה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1823060.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_191226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HTA_191226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573855&poster=https",
-       "season": ""
-      },
-      {
-       "name": "אלקסנדר-ווקר בלט: 91:99 לאטלנטה על אורלנדו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1823536.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_ORLATL_0397_RAW1_179774087055/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%2",
-       "season": ""
-      },
-      {
-       "name": "ריבס כיכב בניצון 106:114 של הלייקרס על דנבר",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1823538.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_LALDEN_0399_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=573962&pos",
        "season": ""
       }
      ]

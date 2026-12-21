@@ -8,7 +8,7 @@
    "series_id": "3785",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1800695.jpg",
    "plot": "",
-   "updated": "2026-12-21 12:33",
+   "updated": "2026-12-22 01:12",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -71,6 +71,36 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASEM_KAFAS_170926/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12347%26Vi=561002&po",
+       "season": ""
+      },
+      {
+       "name": "שער ענק לעאמר, 2:3 לבני יהודה על כפר שלם",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1824546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12348%26Vi=574199&post",
+       "season": ""
+      },
+      {
+       "name": "נשארה במירוץ: 1:2 לאשדוד על יפו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1824548.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12348%26Vi=574198&poster=h",
+       "season": ""
+      },
+      {
+       "name": "ללא הכרעה: 1:1 בין מודיעין לכפר סבא",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824569.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12348%26Vi=574200&",
        "season": ""
       },
       {
@@ -182,36 +212,6 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RISHON_KAFAS_111226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12348%26Vi=571933&p",
        "season": ""
-      },
-      {
-       "name": "חלוקת נקודות: 1:1 בין קריית גת לעכו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1818469.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GAT_ACO_111226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GAT_ACO_111226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12348%26Vi=571931&poster",
-       "season": ""
-      },
-      {
-       "name": "מבול שערים: 3:4 לקריית ים על יפו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1818461.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAM_JAFFO_111226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAM_JAFFO_111226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12348%26Vi=571930&post",
-       "season": ""
-      },
-      {
-       "name": "חזרה למקום השני: בני יהודה הביסה את יפו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1816485.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BNEY_071226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BNEY_071226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12348%26Vi=571437&poster",
-       "season": ""
       }
      ]
     },
@@ -276,6 +276,36 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASEM_KAFAS_170926/HLS/playlist.m3u8",
+       "season": "ליגה לאומית - 2026/27"
+      },
+      {
+       "name": "שער ענק לעאמר, 2:3 לבני יהודה על כפר שלם",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1824546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8",
+       "season": "ליגה לאומית - 2026/27"
+      },
+      {
+       "name": "נשארה במירוץ: 1:2 לאשדוד על יפו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1824548.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8",
+       "season": "ליגה לאומית - 2026/27"
+      },
+      {
+       "name": "ללא הכרעה: 1:1 בין מודיעין לכפר סבא",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824569.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8",
        "season": "ליגה לאומית - 2026/27"
       },
       {
@@ -386,36 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RISHON_KAFAS_111226/HLS/playlist.m3u8",
-       "season": "ליגה לאומית - 2026/27"
-      },
-      {
-       "name": "חלוקת נקודות: 1:1 בין קריית גת לעכו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1818469.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GAT_ACO_111226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GAT_ACO_111226/HLS/playlist.m3u8",
-       "season": "ליגה לאומית - 2026/27"
-      },
-      {
-       "name": "מבול שערים: 3:4 לקריית ים על יפו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1818461.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAM_JAFFO_111226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAM_JAFFO_111226/HLS/playlist.m3u8",
-       "season": "ליגה לאומית - 2026/27"
-      },
-      {
-       "name": "חזרה למקום השני: בני יהודה הביסה את יפו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1816485.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BNEY_071226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BNEY_071226/HLS/playlist.m3u8",
        "season": "ליגה לאומית - 2026/27"
       }
      ]
@@ -2474,6 +2474,36 @@
      "name": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "שער ענק לעאמר, 2:3 לבני יהודה על כפר שלם",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1824546.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8",
+       "season": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "נשארה במירוץ: 1:2 לאשדוד על יפו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1824548.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8",
+       "season": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "ללא הכרעה: 1:1 בין מודיעין לכפר סבא",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824569.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8",
+       "season": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "בבכורה של צרפתי: קרית גת פירקה את ראשון 1:6",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822792.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RISHON_KGAT_181226/HLS/playlist.m3u8",
@@ -2641,36 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_KASEM_071226/HLS/playlist.m3u8",
-       "season": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "נתקעה בבוץ: רק 0:0 לאשדוד מול אחי נצרת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1814834.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ASHDOD_041226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ASHDOD_041226/HLS/playlist.m3u8",
-       "season": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "קריית ים רשמה 0:2 מרשים על הפועל עפולה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1814826.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_QYAM_041226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_QYAM_041226/HLS/playlist.m3u8",
-       "season": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "שקועה למטה: רק 0:0 להפועל עכו מול כפר סבא",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1814836.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KAFAS_041226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KAFAS_041226/HLS/playlist.m3u8",
        "season": "ליגה לאומית - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]

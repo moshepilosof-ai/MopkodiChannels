@@ -6,13 +6,43 @@
    "source": "sport5",
    "program_url": "9775",
    "series_id": "9775",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1823911.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824663.jpg",
    "plot": "",
-   "updated": "2026-12-21 12:31",
+   "updated": "2026-12-22 01:10",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "בראיינט הצטיין, 83:84 דרמטי להרצליה על ב''ש/דימונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824663.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12421%26Vi=574197&poster=http",
+       "season": ""
+      },
+      {
+       "name": "קונצרט בכתום: נס ציונה דרסה את אילת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824683.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12421%26Vi=574196&poster=htt",
+       "season": ""
+      },
+      {
+       "name": "אחרי 5 הפסדים ברצף: קריית אתא ניצחה את גליל עליון",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824693.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12421%26Vi=574195&poster=http",
+       "season": ""
+      },
       {
        "name": "אחרי 2 הארכות! מכבי ת\"א נכנעה 97:90 להעמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1823911.jpg",
@@ -182,42 +212,42 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8&live=False&referrer=https://vod.spo",
        "season": ""
-      },
-      {
-       "name": "בתום מותחן: הפועל ת''א גברה 67:73 על נס ציונה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1815301.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12416%26Vi=570100&po",
-       "season": ""
-      },
-      {
-       "name": "טילמן כיכב, ראשל\"צ גברה 82:94 על גליל עליון",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1809093.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.",
-       "season": ""
-      },
-      {
-       "name": "בראיינט בלט, הרצליה השיגה 79:86 דרמטי על העמק",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1809097.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.",
-       "season": ""
       }
      ]
     },
     {
      "name": "ליגת העל בכדורסל - 2026/27",
      "channels": [
+      {
+       "name": "בראיינט הצטיין, 83:84 דרמטי להרצליה על ב''ש/דימונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824663.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
+      {
+       "name": "קונצרט בכתום: נס ציונה דרסה את אילת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824683.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
+      {
+       "name": "אחרי 5 הפסדים ברצף: קריית אתא ניצחה את גליל עליון",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824693.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27"
+      },
       {
        "name": "אחרי 2 הארכות! מכבי ת\"א נכנעה 97:90 להעמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1823911.jpg",
@@ -386,36 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "בתום מותחן: הפועל ת''א גברה 67:73 על נס ציונה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1815301.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "טילמן כיכב, ראשל\"צ גברה 82:94 על גליל עליון",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1809093.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27"
-      },
-      {
-       "name": "בראיינט בלט, הרצליה השיגה 79:86 דרמטי על העמק",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1809097.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27"
       }
      ]
@@ -2269,6 +2269,36 @@
      "name": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "בראיינט הצטיין, 83:84 דרמטי להרצליה על ב''ש/דימונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824663.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "קונצרט בכתום: נס ציונה דרסה את אילת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824683.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "אחרי 5 הפסדים ברצף: קריית אתא ניצחה את גליל עליון",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824693.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "אחרי 2 הארכות! מכבי ת\"א נכנעה 97:90 להעמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1823911.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MACCABI_NEW_201226/HLS/playlist.m3u8",
@@ -2436,36 +2466,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MACCABIRAMATGANvsHAPOELHOLON-GameHighlights_179650326606/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "בתום מותחן: הפועל ת''א גברה 67:73 על נס ציונה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1815301.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NES_HTA_SAL_051226/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "טילמן כיכב, ראשל\"צ גברה 82:94 על גליל עליון",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1809093.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "בראיינט בלט, הרצליה השיגה 79:86 דרמטי על העמק",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1809097.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/RISHONLEZIONvsGALILELION-GameHighlights_179537889091/HLS/playlist.m3u8",
        "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
@@ -6083,6 +6083,36 @@
     {
      "name": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 10",
      "channels": [
+      {
+       "name": "בראיינט הצטיין, 83:84 דרמטי להרצליה על ב''ש/דימונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824663.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 10"
+      },
+      {
+       "name": "קונצרט בכתום: נס ציונה דרסה את אילת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824683.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NESZ_EILAT/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 10"
+      },
+      {
+       "name": "אחרי 5 הפסדים ברצף: קריית אתא ניצחה את גליל עליון",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824693.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_ATA_GALIL/HLS/playlist.m3u8",
+       "season": "ליגת העל בכדורסל - 2026/27 - 2026/27 - עונה סדירה - עונה סדירה - מחזור 10"
+      },
       {
        "name": "אחרי 2 הארכות! מכבי ת\"א נכנעה 97:90 להעמק",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1823911.jpg",
