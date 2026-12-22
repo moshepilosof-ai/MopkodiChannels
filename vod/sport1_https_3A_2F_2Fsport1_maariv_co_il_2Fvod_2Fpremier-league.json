@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297795",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1297941",
    "plot": "",
-   "updated": "2026-12-22 01:22",
+   "updated": "2026-12-22 12:39",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: נוטינגהאם פורסט – אברטון 1:2",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297795",
+       "name": "תקציר: צ'לסי – אסטון וילה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1297941",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128334/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2029005/",
+       "season": ""
+      },
+      {
+       "name": "צפו: נוטינגהאם פורסט גברה 1:2 על אברטון והנחילה לה הפסד ליגה שני רצוף",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297795",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127819/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2027612/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: חלאילי שגה, פאלאס שמטה יתרון כפול בדקה ה-94 מול סנדרלנד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297725",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127803/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027554/",
        "season": ""
       }
      ]
