@@ -8,7 +8,7 @@
    "series_id": "9776",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822851.jpg",
    "plot": "",
-   "updated": "2026-12-22 12:11",
+   "updated": "2026-12-22 23:13",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -219,6 +219,16 @@
      "name": "יורוליג - 2026/27",
      "channels": [
       {
+       "name": "בכורה מוצלחת: 90:101 להפועל ת\"א על פרטיזן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1825096.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_FULL_221226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_FULL_221226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
        "name": "ניצחון שביעי ברצף: 72:77 למילאנו על אנדולו",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822851.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_efes_milano_1826/HLS/playlist.m3u8",
@@ -406,16 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "קליברן הוביל את פנר לניצחון על הכוכב האדום",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814640.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27"
       }
      ]
@@ -2474,6 +2474,16 @@
      "name": "יורוליג - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "בכורה מוצלחת: 90:101 להפועל ת\"א על פרטיזן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1825096.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_FULL_221226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_FULL_221226/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "ניצחון שביעי ברצף: 72:77 למילאנו על אנדולו",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1822851.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/tak_efes_milano_1826/HLS/playlist.m3u8",
@@ -2661,16 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AnadoluEfes-ValenciaBasket_R15BasketballHighlights2026-27_179633617656/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "קליברן הוביל את פנר לניצחון על הכוכב האדום",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1814640.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/FenerbahceTarfin-CrvenaZvezdaMeridianbet_R15BasketballHighlights2026-27_179633635673/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]
