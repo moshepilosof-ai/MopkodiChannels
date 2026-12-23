@@ -6,13 +6,93 @@
    "source": "sport5",
    "program_url": "147",
    "series_id": "147",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1824908.png",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1825096.jpg",
    "plot": "",
-   "updated": "2026-12-22 22:45",
+   "updated": "2026-12-23 11:16",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "בכורה מוצלחת: 90:101 להפועל ת\"א על פרטיזן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1825096.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_FULL_221226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_HTA_FULL_221226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574356&poster=h",
+       "season": ""
+      },
+      {
+       "name": "29 נק` לפלאג, דאלאס ניצחה אצל הווריירס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1825210.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/nba_recap27_DALGSW_0422_RAW_179801195066/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/nba_recap27_DALGSW_0422_RAW_179801195066/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=14",
+       "season": ""
+      },
+      {
+       "name": "דטרויט ניצחה 117:127 את אוקלוהומה סיטי",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1825172.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/nba_recap27_DETOKC_0421_RAW_179800438634/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/nba_recap27_DETOKC_0421_RAW_179800438634/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=14",
+       "season": ""
+      },
+      {
+       "name": "חזרה לנצח: וושינגטון גברה 102:109 על טורונטו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/4/Size272x202/1825174.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/nba_recap27_TORWAS_0420_RAW_179800438662/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/nba_recap27_TORWAS_0420_RAW_179800438662/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=14",
+       "season": ""
+      },
+      {
+       "name": "פנרבחצ'ה ניצחה את בשיקטאש 71:90 בדרבי הטורקי",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1825139.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FENER_BESIKTAS/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FENER_BESIKTAS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574355&poster=h",
+       "season": ""
+      },
+      {
+       "name": "אולימפיאקוס פירקה את באיירן 71:94",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1825147.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAYERN/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAYERN/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574354&poster=https://w",
+       "season": ""
+      },
+      {
+       "name": "אחרי מותחן: ברצלונה ניצחה את וילרבאן 85:93",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1825143.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BARCELONA/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BARCELONA/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574353&poster=https:",
+       "season": ""
+      },
+      {
+       "name": "פרייז`ר הויל את בולוניה לניצחון 105:113 ענק על ריאל",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1825149.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RAM_BOL/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RAM_BOL/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574352&poster=https://",
+       "season": ""
+      },
       {
        "name": "דני אבדיה נגד ברוקלין - מבחן מנטלי #מעקבדיה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1824908.png",
@@ -131,86 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_DENLAC_0419_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574270&pos",
-       "season": ""
-      },
-      {
-       "name": "קווארד הוביל את ממפיס מול ניו אורלינס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1824782.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/_HLSVideo_8121783_recap27_MEMNOP_0416_RAW_179791492701/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/_HLSVideo_8121783_recap27_MEMNOP_0416_RAW_179791492701/HLS/playlist.m3u8&live=False&referrer=https://vod.sport",
-       "season": ""
-      },
-      {
-       "name": "בן שמעון: \"רואה תרחיש שבו נהיה במרוץ האליפות\"",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1824646.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/BENSHIMON_SY/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/BENSHIMON_SY/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574204&poster=https:/",
-       "season": ""
-      },
-      {
-       "name": "מילר: \"הפסילה? מרגיז, אבל אלו החוקים\"",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824699.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MILLER_SY1_179788550693/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MILLER_SY1_179788550693/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574203&pos",
-       "season": ""
-      },
-      {
-       "name": "דור פרץ: \"הרגיש שמכבי חיפה לא באמת סיכנה אותנו\"",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1824695.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/SYNC_DOR_PERETZ1_179788676766/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/SYNC_DOR_PERETZ1_179788676766/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=5742",
-       "season": ""
-      },
-      {
-       "name": "שער ענק לעאמר, 2:3 לבני יהודה על כפר שלם",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1824546.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KFARSHALM_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574199&poster",
-       "season": ""
-      },
-      {
-       "name": "נשארה במירוץ: 1:2 לאשדוד על יפו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1824548.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YAFFO_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574198&poster=htt",
-       "season": ""
-      },
-      {
-       "name": "ללא הכרעה: 1:1 בין מודיעין לכפר סבא",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824569.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MODIIN_NEW_211226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574200&po",
-       "season": ""
-      },
-      {
-       "name": "בראיינט הצטיין, 83:84 דרמטי להרצליה על ב''ש/דימונה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1824663.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BASH_HERZ/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574197&poster=https:",
        "season": ""
       }
      ]
