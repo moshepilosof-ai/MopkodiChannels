@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "12343",
    "series_id": "12343",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1824650.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1825255.jpg",
    "plot": "",
-   "updated": "2026-12-23 12:01",
+   "updated": "2026-12-23 23:07",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "כל חדשות היום במקום אחד: צפו במבזק של חמש באוויר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1825255.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_2312/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_2312/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12343%26Vi=574421&poster=https:",
+       "season": ""
+      },
       {
        "name": "תרים כוסית: 0:1 למכבי ת\"א על מכבי חיפה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1824650.jpg",
@@ -201,16 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MIVZAK_021126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12343%26Vi=566104&poster=http",
-       "season": ""
-      },
-      {
-       "name": "מבזק 5 באוויר, 1.11.26",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1797805.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/MVZAK_011126/HLS/playlist.m3u8",
-       "date": "2026-11-01",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/MVZAK_011126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12343%26Vi=565979&poster=https",
        "season": ""
       }
      ]
