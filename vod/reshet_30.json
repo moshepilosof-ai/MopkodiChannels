@@ -8,7 +8,7 @@
    "series_id": "30",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d29792f3748e47d497bce9fdecdd75c2/version/14/width/800/height/1200/quality/90",
    "plot": "שנות ה-80 היא סדרה קומית שהפכה לקאלט על ילדותו של שלום אסייג בטירה. בכיכובם של שלום אסייג, דניאל אסייג, עפר שכטר, אוולין הגואל. כותבים: שלום ומני אסייג",
-   "updated": "2026-12-24 11:17",
+   "updated": "2026-12-24 22:13",
    "sub_categories": [
     {
      "name": "עונה 1",
@@ -428,6 +428,16 @@
     {
      "name": "עונה 4",
      "channels": [
+      {
+       "name": "שנות ה-80, עונה 4, פרק 15: אין מוצא",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3745dcdc9515437f815413545489775d/version/0/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_cpmgsfe7/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-12-24",
+       "plot": "במסגרת המתיחה השנתית של 1 באפריל שלום  \"מארגן\" מפגש מעריצים במתנ\"ס עם הזמר הפופולרי אדם ויוצר מהומה. פרוספר מתלווה לטיול השנתי של ליאור ומתעמת עם איג'יקל. קוקו שהחל לעבוד כסדרן בקולנוע מעצבן את קהל הצופים כאשר מספר להם את סוף הסרט",
+       "page": "",
+       "id": "--kaltura--1_cpmgsfe7===",
+       "season": "עונה 4"
+      },
       {
        "name": "שנות ה-80, עונה 4, פרק 20: שירת הסירנה",
        "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/467b1471f6394c9cbaf5cf3555af2b78/version/12/width/1280/height/720/quality/90",
