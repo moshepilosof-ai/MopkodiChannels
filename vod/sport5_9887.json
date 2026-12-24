@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "9887",
    "series_id": "9887",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1825238.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1825715.jpg",
    "plot": "",
-   "updated": "2026-12-23 23:07",
+   "updated": "2026-12-24 12:14",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "הפרויקט של רביבו: הפועל אזור חולמת להיות סינדרלה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1825715.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_AZUR_231226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_AZUR_231226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=574581&poster=ht",
+       "season": ""
+      },
       {
        "name": "סערה בכוס נייר: התגובות בעולם, התקדימים הדומים והמשמעות העתידית",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1825238.jpg",
@@ -201,16 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_GINZBURG_121126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567522&poste",
-       "season": ""
-      },
-      {
-       "name": "בשבת: קוסובו - ישראל. ההכנות של היריבה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1803372.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_NIVHERET_121126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_NIVHERET_121126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567390&poste",
        "season": ""
       }
      ]

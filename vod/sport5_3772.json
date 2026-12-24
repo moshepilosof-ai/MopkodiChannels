@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "3772",
    "series_id": "3772",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1825491.jpg",
    "plot": "",
-   "updated": "2026-12-23 22:49",
+   "updated": "2026-12-24 11:56",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "חזרה לנצח: מכבי תל אביב גברה על אנאדולו אפס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1825491.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_231226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_231226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12365%26Vi=574429&poster=",
+       "season": ""
+      },
       {
        "name": "שוב הפסידה: מכבי ת\"א נכנעה 98:85 לפנרבחצ'ה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
@@ -202,22 +212,22 @@
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_MTA_AND_020426/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12091%26Vi=539026&poster",
        "season": ""
-      },
-      {
-       "name": "מכבי ת\"א גברה על דובאי אחרי דרמה בהארכה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1691983.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_260326/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_SAL_260326/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=12091%26Vi=538398&pos",
-       "season": ""
       }
      ]
     },
     {
      "name": "מכבי ת\"א ביורוליג - 2026/27",
      "channels": [
+      {
+       "name": "חזרה לנצח: מכבי תל אביב גברה על אנאדולו אפס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1825491.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_231226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_231226/HLS/playlist.m3u8",
+       "season": "מכבי ת\"א ביורוליג - 2026/27"
+      },
       {
        "name": "שוב הפסידה: מכבי ת\"א נכנעה 98:85 לפנרבחצ'ה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
@@ -2568,6 +2578,16 @@
     {
      "name": "מכבי ת\"א ביורוליג - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
+      {
+       "name": "חזרה לנצח: מכבי תל אביב גברה על אנאדולו אפס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1825491.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_231226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_231226/HLS/playlist.m3u8",
+       "season": "מכבי ת\"א ביורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
       {
        "name": "שוב הפסידה: מכבי ת\"א נכנעה 98:85 לפנרבחצ'ה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1822452.jpg",
