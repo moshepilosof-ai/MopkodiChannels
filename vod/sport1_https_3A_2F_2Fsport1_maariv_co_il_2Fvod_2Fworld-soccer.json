@@ -8,14 +8,24 @@
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
    "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298062",
    "plot": "",
-   "updated": "2026-12-24 23:21",
+   "updated": "2026-12-25 12:35",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: לאציו גוברת על אינטר וזוכה בסופרקופה האיטלקי",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1298062",
+       "name": "כריסטיאנו רונאלדו במדי אל נאסר",
+       "logo": "https://sport1.maariv.co.il/app/themes/sport1/public/images/play.svg",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128603/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/la-liga/video/2031111/",
+       "season": ""
+      },
+      {
+       "name": "צפו: לאציו זכתה בסופרקופה האיטלקי אחרי 1:2 גדול על אינטר",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298062",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128499/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2027758/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשערים: שער נפלא לצוליס, ארסנל ביתרון 2:3 מול מנצ'סטר יונייטד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297734",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127865/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027692/",
        "season": ""
       }
      ]
