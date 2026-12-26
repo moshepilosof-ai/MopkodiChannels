@@ -6,21 +6,71 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fworld-soccer",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fworld-soccer",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298062",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298420",
    "plot": "",
-   "updated": "2026-12-26 12:07",
+   "updated": "2026-12-26 22:18",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "כריסטיאנו רונאלדו במדי אל נאסר",
-       "logo": "https://sport1.maariv.co.il/app/themes/sport1/public/images/play.svg",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128603/hls/1280x720/index.m3u8",
+       "name": "תקציר: האל – ליברפול 1:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1298420",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129110/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
        "page": "",
-       "id": "/world-soccer/la-liga/video/2031111/",
+       "id": "/world-soccer/premier-league/video/2032258/",
+       "season": ""
+      },
+      {
+       "name": "צפו: טוטנהאם גברה 0:1 על בורנמות' ועברה אותה בטבלה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298403",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129018/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2032121/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: סנדרלנד ברחה מהקו האדום עם 0:2 מול אברטון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298402",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129017/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2032124/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: ברייטון הלוהטת הביסה 0:4 את פולהאם והתקרבה לפסגה",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298399",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129019/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2032113/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: שער עצמי ביזארי של גרוייב, אסטון וילה ניצחה 0:2 את לידס",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298361",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128957/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2031911/",
+       "season": ""
+      },
+      {
+       "name": "צפו: שער עצמי ביזארי של גרוייב העלה את אסטון וילה ל-0:2 מול לידס",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298361",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128931/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2031857/",
        "season": ""
       },
       {
@@ -41,66 +91,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2029005/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: אטאלנטה ונאפולי סיימו ב-2:2, אלגרי יפוטר?",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297811",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127988/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/serie-a/video/2027968/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: אטאלנטה ונאפולי סיימו ב-2:2, אלגרי יפוטר?",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297811",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127988/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/serie-a/video/2027975/",
-       "season": ""
-      },
-      {
-       "name": "צפו: 90 דקות לסתיו למקין, טוונטה הביסה 1:4 בחוץ את פיינורד",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297796",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127885/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/eredivisie/video/2027898/",
-       "season": ""
-      },
-      {
-       "name": "צפו: נוטינגהאם פורסט גברה 1:2 על אברטון והנחילה לה הפסד ליגה שני רצוף",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297795",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127819/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027892/",
-       "season": ""
-      },
-      {
-       "name": "צפו: ברייטון חגגה 0:4 על איפסוויץ', צמד נפלא לדייגו גומס",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297794",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127818/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027880/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: ארסנל ניצחה 2:3 את מנצ'סטר יונייטד, שירדה למקום האחרון",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297752",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127892/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027758/",
        "season": ""
       }
      ]
