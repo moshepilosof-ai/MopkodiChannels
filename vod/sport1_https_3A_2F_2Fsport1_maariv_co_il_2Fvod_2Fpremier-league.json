@@ -6,16 +6,26 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298420",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298435",
    "plot": "",
-   "updated": "2026-12-26 22:18",
+   "updated": "2026-12-27 12:32",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: האל – ליברפול 1:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1298420",
+       "name": "תקציר: ניוקאסל – מנצ'סטר סיטי 2:1",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1298435",
+       "url": "https://armageddon-media-proxy-sport1.walla.cloud/sandbox/35545/original-video.mp4",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2032365/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: שער שנוי במחלוקת להאל, שחילצה 1:1 מול ליברפול",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298420",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129110/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -91,16 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2027892/",
-       "season": ""
-      },
-      {
-       "name": "צפו: ברייטון חגגה 0:4 על איפסוויץ', צמד נפלא לדייגו גומס",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297794",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4127818/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2027880/",
        "season": ""
       }
      ]
