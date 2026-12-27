@@ -8,7 +8,7 @@
    "series_id": "147",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1826955.jpg",
    "plot": "",
-   "updated": "2026-12-27 11:37",
+   "updated": "2026-12-27 21:20",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -71,6 +71,16 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_INDUTA_0440_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574858&pos",
+       "season": ""
+      },
+      {
+       "name": "דני אבדיה נגד וושינגטון - משהו עובר עליו #מעקבדיה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1827007.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/_179836258631/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/_179836258631/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574700&poster=https:",
        "season": ""
       },
       {
@@ -201,16 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RASH_PETAH_251226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574684&poste",
-       "season": ""
-      },
-      {
-       "name": "צלחו את המשימה: 1:3 למכבי פ\"ת על כפר קאסם",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1826278.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASEM_PETAH_M_251226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASEM_PETAH_M_251226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574682&po",
        "season": ""
       }
      ]

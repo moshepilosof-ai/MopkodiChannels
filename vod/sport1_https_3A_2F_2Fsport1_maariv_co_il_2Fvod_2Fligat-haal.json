@@ -6,16 +6,46 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fligat-haal",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fligat-haal",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298431",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298490",
    "plot": "",
-   "updated": "2026-12-27 12:32",
+   "updated": "2026-12-27 22:17",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
-       "name": "תקציר: בית\"ר ירושלים – מ.ס אשדוד 0:3",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1298431",
+       "name": "עימות בין אוהדי מכבי תל אביב לאוהדי הפועל תל אביב",
+       "logo": "https://sport1.maariv.co.il/app/themes/sport1/public/images/play.svg",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129272/hls/394x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2032978/",
+       "season": ""
+      },
+      {
+       "name": "תיקתקנו, 27.12",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298490",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129237/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2032893/",
+       "season": ""
+      },
+      {
+       "name": "שופטי המסך בשיחה עם ספיר ברמן בהחלטה לפסול את השער של איסוף סיסוקו במשחק של מכבי חיפה מול מכבי תל אביב",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298482",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129212/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/israeli-soccer/ligat-haal/video/2032855/",
+       "season": ""
+      },
+      {
+       "name": "צפו בתקציר: אצילי שבר בצורת, בית\"ר ירושלים הביסה 0:3 את אשדוד בגביע",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298431",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129124/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -71,36 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/israeli-soccer/ligat-haal/video/2028762/",
-       "season": ""
-      },
-      {
-       "name": "צפו: בגלל כוס, השער המדהים של איסוף סיסוקו נפסל לאחר בדיקת VAR",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297911",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128228/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2028672/",
-       "season": ""
-      },
-      {
-       "name": "צפו בשער: סוקלר העלה את מכבי ת\"א ליתרון לאחר תרגיל קרן מוצלח",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297908",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128214/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2028652/",
-       "season": ""
-      },
-      {
-       "name": "ירי זיקוק על ידי אוהד בית\"ר ירושלים",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1297896",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4128188/hls/1272x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/israeli-soccer/ligat-haal/video/2028566/",
        "season": ""
       }
      ]
