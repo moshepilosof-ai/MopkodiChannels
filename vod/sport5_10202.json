@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "10202",
    "series_id": "10202",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824779.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1827443.jpg",
    "plot": "",
-   "updated": "2026-12-27 21:45",
+   "updated": "2026-12-28 12:56",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "תקופה קשה: אבדיה קלע 13 נק' בהפסד לדטרויט",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1827443.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsDetroitPistons_179842754474/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsDetroitPistons_179842754474/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il",
+       "season": ""
+      },
       {
        "name": "צפו במהלכיו: 12 נק' לאבדיה, פורטלנד הובסה בברוקלין",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1824779.jpg",
@@ -201,16 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PORTLAND_SPURS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=569052&poster",
-       "season": ""
-      },
-      {
-       "name": "קינג דני! 31 נקודות לאבדיה על לברון ופילי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1809599.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsPhiladelphia76ers_179549344964/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsPhiladelphia76ers_179549344964/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co",
        "season": ""
       }
      ]
