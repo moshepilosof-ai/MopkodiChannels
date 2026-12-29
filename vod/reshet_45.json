@@ -8,24 +8,14 @@
    "series_id": "45",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/58ae67fa6a064806849a62e3c22b669c/version/12/width/800/height/1200/quality/90",
    "plot": "משחק הזוגות המצליח בעולם. מי יהיה זוג מנצח VIP?",
-   "updated": "2026-12-28 12:17",
+   "updated": "2026-12-29 01:56",
    "sub_categories": [
     {
      "name": "עונה 1",
      "channels": [
       {
-       "name": "זוג מנצח VIP, עונה 1, פרק 10",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/988765fef11345aa9eb37c8adcfd6911/version/12/width/1280/height/720/quality/90",
-       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_01tfzxqr/format/applehttp/protocol/https/a.m3u8",
-       "date": "2023-04-03",
-       "plot": "ריאליטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
-       "page": "",
-       "id": "--kaltura--1_01tfzxqr===",
-       "season": "עונה 1"
-      },
-      {
        "name": "זוג מנצח VIP, עונה 1, פרק 12",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/725008ae10f744f192680acfcb593018/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/725008ae10f744f192680acfcb593018/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qgznbwco/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -34,8 +24,18 @@
        "season": "עונה 1"
       },
       {
+       "name": "זוג מנצח VIP, עונה 1, פרק 10",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/988765fef11345aa9eb37c8adcfd6911/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_01tfzxqr/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "ריאליטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
+       "page": "",
+       "id": "--kaltura--1_01tfzxqr===",
+       "season": "עונה 1"
+      },
+      {
        "name": "זוג מנצח VIP, עונה 1, פרק 11",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4a442d6406e040f0acb2d2c6934d0d66/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4a442d6406e040f0acb2d2c6934d0d66/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_hftk9zfq/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -45,7 +45,7 @@
       },
       {
        "name": "זוג מנצח VIP, עונה 1, פרק 9",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/43bfe9fa183546f3862ffbec06da5204/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/43bfe9fa183546f3862ffbec06da5204/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_cx2aisxr/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -54,18 +54,8 @@
        "season": "עונה 1"
       },
       {
-       "name": "זוג מנצח VIP, עונה 1, פרק 2",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/05b3451b5d8c4f30acde8aaf0f9d00de/version/12/width/1280/height/720/quality/90",
-       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_r41blin2/format/applehttp/protocol/https/a.m3u8",
-       "date": "2023-04-03",
-       "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
-       "page": "",
-       "id": "--kaltura--1_r41blin2===",
-       "season": "עונה 1"
-      },
-      {
        "name": "זוג מנצח VIP, עונה 1, פרק 4",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5451dafcd8ae4b0e830ca807a057b537/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5451dafcd8ae4b0e830ca807a057b537/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_t35ftjgk/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -74,18 +64,18 @@
        "season": "עונה 1"
       },
       {
-       "name": "זוג מנצח VIP, עונה 1, פרק 1",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5e1163cf83ac429880f0b703ba415dd7/version/12/width/1280/height/720/quality/90",
-       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_bzia9zkb/format/applehttp/protocol/https/a.m3u8",
+       "name": "זוג מנצח VIP, עונה 1, פרק 2",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/05b3451b5d8c4f30acde8aaf0f9d00de/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_r41blin2/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
        "page": "",
-       "id": "--kaltura--1_bzia9zkb===",
+       "id": "--kaltura--1_r41blin2===",
        "season": "עונה 1"
       },
       {
        "name": "זוג מנצח VIP, עונה 1, פרק 3",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/04daa1a3e71c43d7b8bd56c676656480/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/04daa1a3e71c43d7b8bd56c676656480/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_c7nh6aii/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -94,8 +84,18 @@
        "season": "עונה 1"
       },
       {
+       "name": "זוג מנצח VIP, עונה 1, פרק 1",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5e1163cf83ac429880f0b703ba415dd7/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_bzia9zkb/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
+       "page": "",
+       "id": "--kaltura--1_bzia9zkb===",
+       "season": "עונה 1"
+      },
+      {
        "name": "זוג מנצח VIP, עונה 1, פרק 6",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ad9c94dd2c884b6a8d640a3e236053ae/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ad9c94dd2c884b6a8d640a3e236053ae/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_ot0x9df5/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -105,7 +105,7 @@
       },
       {
        "name": "זוג מנצח VIP, עונה 1, פרק 5",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3c94c56ed00e4eeeb8c478c448d5e4cf/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/3c94c56ed00e4eeeb8c478c448d5e4cf/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_nixj1ky1/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -115,7 +115,7 @@
       },
       {
        "name": "זוג מנצח VIP, עונה 1, פרק 8",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9798b6c85005482aa573bafee1a7844d/version/13/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9798b6c85005482aa573bafee1a7844d/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_82d5hz9i/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "ריאלטי חדש בו 8 סלבריטאים ובני זוגם לוקחים חלק במשימות אתגריות שמעמידות את הזוגיות שלהם במבחן, הם יגורו בוילה אחת, יעברו משימות שיבדקו עד כמה הם מכירים זה את זו ועד כמה הם באמת סומכים אחד על השנייה",
@@ -130,7 +130,7 @@
      "channels": [
       {
        "name": "זוג מנצח VIP, עונה 2, פרק 15: הגמר הגדול!",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9346690701664503b44c94f88ac781b4/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9346690701664503b44c94f88ac781b4/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_9n9gvv79/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "הגמר הגדול של זוג מנצח VIP, בו תגלו מי הזוג המנצח שהולך לקחת את כל הקופה. אז מאיה וג'ובאני או דנית ואליאב מי הולך לנצח?",
@@ -260,7 +260,7 @@
       },
       {
        "name": "זוג מנצח VIP, עונה 2, פרק 9: איפה משה?",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/628d946f9c6649e79cd72094dce8d01f/version/13/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/628d946f9c6649e79cd72094dce8d01f/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_0qeuqce5/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "הם צריכים להבין בלי לשמוע, הן צריכות להספיק לבצע הכול ולמצוא את כל מה שצריך כדי לנצח. קשה להסביר אותו, מסובך להבין אותו אבל אי אפשר להפסיק לצחוק. פרק קורע!",
