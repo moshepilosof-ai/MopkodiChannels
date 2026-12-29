@@ -8,7 +8,7 @@
    "series_id": "3",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6a1fe2cc216b41c28aba71bdf621245e/version/14/width/800/height/1200/quality/90",
    "plot": "מפלצות קטנות היא קומדיה שכתבו ויצרו בני הזוג שני מלמד ניצן ורועי ניצן העוסקת בהורים לילדים בני שנתיים עד ארבע. הילדים בסדרה זו מיוצגים על ידי בובות מפלצות",
-   "updated": "2026-12-29 12:01",
+   "updated": "2026-12-29 23:34",
    "sub_categories": [
     {
      "name": "עונה 1",
@@ -159,16 +159,6 @@
        "season": "עונה 2"
       },
       {
-       "name": "מפלצות קטנות, עונה 2, פרק 7: מסיבת יום העצמאות",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/1cfaa2d80f5c4340a72b3696a7153133/version/14/width/1280/height/720/quality/90",
-       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_rnisth7l/format/applehttp/protocol/https/a.m3u8",
-       "date": "2023-03-27",
-       "plot": "בפרק הסיום של העונה, סודות נחשפים ודברים שאי אפשר להתחרט עלייהם נאמרים, במסיבת העצמאות בשכונה כשבמקביל לילדים נמאס מההורים והם מתכננים נקמה | לצפייה ישירה",
-       "page": "",
-       "id": "--kaltura--0_rnisth7l===",
-       "season": "עונה 2"
-      },
-      {
        "name": "מאחורי הקלעים של \"מפלצות קטנות\"",
        "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c76904d118d548bf9d165357b91c8d5b/version/1/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_e31yt5sk/format/applehttp/protocol/https/a.m3u8",
@@ -176,6 +166,16 @@
        "plot": "רגע לפני העונה החדשה של \"מפלצות קטנות\" בואו לראות איך נראה מאחורי הקלעים של הסדרה!",
        "page": "",
        "id": "--kaltura--1_e31yt5sk===",
+       "season": "עונה 2"
+      },
+      {
+       "name": "מפלצות קטנות, עונה 2, פרק 7: מסיבת יום העצמאות",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/1cfaa2d80f5c4340a72b3696a7153133/version/14/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_rnisth7l/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-03-27",
+       "plot": "בפרק הסיום של העונה, סודות נחשפים ודברים שאי אפשר להתחרט עלייהם נאמרים, במסיבת העצמאות בשכונה כשבמקביל לילדים נמאס מההורים והם מתכננים נקמה | לצפייה ישירה",
+       "page": "",
+       "id": "--kaltura--0_rnisth7l===",
        "season": "עונה 2"
       }
      ]

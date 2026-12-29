@@ -8,7 +8,7 @@
    "series_id": "132",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/63aa90fdc2654f8683ff4015d5b6e19e/version/3/width/800/height/1200/quality/90",
    "plot": "תוכנית בידור קומית, בהנחייתו של שלום אסייג וקומיקאים ישראלים נוספים. לצפייה ישירה בכל הפרקים הכנסו לעמוד הרשמי של התכנית.",
-   "updated": "2026-12-29 12:00",
+   "updated": "2026-12-29 23:33",
    "sub_categories": [
     {
      "name": "עונה 3",
@@ -234,8 +234,28 @@
      "name": "עונה 5",
      "channels": [
       {
+       "name": "צחוק מעבודה, עונה 5, פרק 10",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/78aee8175e2744e6826c42f776ac6f9c/version/1/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_dev8xrab/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-12-29",
+       "plot": "נבחרת הצחוק חוזרת למופע הסטנד אפ הגדול. שלום אסייג שולח את נבחרת הבדרנים להתנסות בעבודות חדשות, בסוף יום העבודה מעלים הבדרנים מופע סטנד-אפ.",
+       "page": "",
+       "id": "--kaltura--1_dev8xrab===",
+       "season": "עונה 5"
+      },
+      {
+       "name": "צחוק מעבודה, עונה 5, פרק 4",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/dbb7eb1a3f7f4a9a9b9643f5b5ffe425/version/4/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_s09g014o/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-12-29",
+       "plot": "נבחרת הצחוק חוזרת למופע הסטנד אפ הגדול. שלום אסייג שולח את נבחרת הבדרנים להתנסות בעבודות חדשות, בסוף יום העבודה מעלים הבדרנים מופע סטנד-אפ.",
+       "page": "",
+       "id": "--kaltura--1_s09g014o===",
+       "season": "עונה 5"
+      },
+      {
        "name": "צחוק מעבודה, עונה 5, פרק 3: יובל המבולבל ואיציק זוהר",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fcea0bf1b79c43bebe2b9d1800213dc5/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fcea0bf1b79c43bebe2b9d1800213dc5/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qfpre8ru/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "הנבחרת עולה על מגרש הסטאנדאפ ביחד עם איציק זוהר",
@@ -245,7 +265,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 1: דודו אהרון - מחזירים את הכבוד למדינת ישראל",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f58e77c91373418d858d63de3cb89fd1/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f58e77c91373418d858d63de3cb89fd1/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_468748kx/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "פעילי השלום אסייג חוזרים להעלות לכם את המורל",
@@ -255,7 +275,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 2: צביקה פיק בהופעת אורח",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/399a34f2a8f14fb3b6aacce67a5edd42/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/399a34f2a8f14fb3b6aacce67a5edd42/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_qwj37mtm/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "המאסטרו עומד על הגריל של הנבחרת. מי יקבל דוז פואה?",
@@ -265,7 +285,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 5: עומרי כספי, אופירה אסייג וחיים רביבו",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c32c7b860d954107aaac26f177ec7098/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c32c7b860d954107aaac26f177ec7098/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_rh9fn47u/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "אצטדיון הצחוק מגיש: אורי וקובי בהתקפה וליטל שוורץ... על הספסל?",
@@ -275,7 +295,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 6: רוני דואני בהופעת אורח",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/91d73e5b8bf64ef48f03657ff54540e4/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/91d73e5b8bf64ef48f03657ff54540e4/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_53wqf1se/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "רוני דואני ונבחרת הצחוק מציגים את ההצחקה הכי טובה בעיר",
@@ -285,7 +305,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 7: ליאור נרקיס ורותם אבוהב",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6a1572737b2f4201a02eae04bcfa3083/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6a1572737b2f4201a02eae04bcfa3083/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_esg3lhzn/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "ליאור נרקיס ורותם אבוהב עושים שמח באולפן הצחוק",
@@ -295,7 +315,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 8: סאבלימינל ועופר לוי",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ec1ca988a1eb472884095163a0fa2610/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ec1ca988a1eb472884095163a0fa2610/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_46rq4w61/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "סאבלימינל, עפר לוי ונבחרת הצחוק הופכת את בימת הסטאנדאפ לשטח הפקר",
@@ -305,7 +325,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 15: חנוך רוזן ומושיק עפיה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/646feb303a8440e3a54ea1b08c5aabd8/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/646feb303a8440e3a54ea1b08c5aabd8/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_uxduki59/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "חנוך רוזן ומושיק עפיה מגיעים לאולפן להופעת אורח.",
@@ -315,7 +335,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 16: ארז דה דרזנר בהופעת אורח",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/88b4cfae2325432fbc22cc8194974def/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/88b4cfae2325432fbc22cc8194974def/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_cag7btwk/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "ארז דה דרזנר מגיע לאולפן",
@@ -324,8 +344,8 @@
        "season": "עונה 5"
       },
       {
-       "name": "חגיגות סוף הקיץ של צחוק מעבודה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b369de3c04c84ad997e553042029c131/version/13/width/1280/height/720/quality/90",
+       "name": "צחוק מעבודה, עונה 5, פרק 9: ליאור כלפון בספיישל סיום הקיץ",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/b369de3c04c84ad997e553042029c131/version/15/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_0mooup0e/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "חגיגות סוף הקיץ של צחוק מעבודה",
@@ -335,7 +355,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 11: שלומי שבת ודניאל אסייג",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f03a90a8611349259a2eda22154f46d5/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f03a90a8611349259a2eda22154f46d5/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_krarvl1a/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "נבחרת הצחוק ושלומי שבת עושים בית ספר על בימת הסטאנדאפ",
@@ -345,7 +365,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 12: אליקו ויאיר ניצני",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/00601e2e1d504df3b70530da78b3731f/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/00601e2e1d504df3b70530da78b3731f/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_1fa0am4u/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "נבחרת צחוק מעבודה במבצע צחוק לחגים. הפרק המלא",
@@ -355,7 +375,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 13: שירי מימון ושמעון בוסקילה בהופעת אורח",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/18ed0bf2425c4ecda4943d188b5201d3/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/18ed0bf2425c4ecda4943d188b5201d3/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_e5g9gvyx/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "נבחרת צחוק מעבודה מסכמת את החופש ומשתפת בסיפורים הכי חמים שהיו לה",
@@ -365,7 +385,7 @@
       },
       {
        "name": "צחוק מעבודה, עונה 5, פרק 17: אנה ארונוב ואביב משה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/79a05c25406e4394a4efbfab5b3a8a88/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/79a05c25406e4394a4efbfab5b3a8a88/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_lu7sgc87/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-05-08",
        "plot": "משפחה לא בוחרים, אבל סטאנדאפיסטים כן. צפו בפרק המלא",

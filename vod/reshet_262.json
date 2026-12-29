@@ -8,7 +8,7 @@
    "series_id": "262",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5146c7c20fef44eca850dcec36752d0a/version/11/width/800/height/1200/quality/90",
    "plot": "נבסו היא קומדיה ישראלית על משפחה מעורבת המורכבת מאב אתיופי, אם אשכנזייה, בתם הקטנה ומשפחתם המורחבת על כל הסיטואציות המצחיקות מרירות שכרוכות במצב זה.",
-   "updated": "2026-12-29 11:59",
+   "updated": "2026-12-29 23:31",
    "sub_categories": [
     {
      "name": "עונה 1",
@@ -44,16 +44,6 @@
        "season": "עונה 1"
       },
       {
-       "name": "רגע לפני: נבסו – מאחורי הקלעים",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/38701332381b47248428b972b3d2dd81/version/7/width/1280/height/720/quality/90",
-       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_1rn9mit6/format/applehttp/protocol/https/a.m3u8",
-       "date": "2023-04-03",
-       "plot": "רגע לפני שהיא חוזרת אל מסך הטלוויזיה, בואו להציץ לצילומי העונה החדשה של \"נבסו\"",
-       "page": "",
-       "id": "--kaltura--1_1rn9mit6===",
-       "season": "עונה 1"
-      },
-      {
        "name": "נבסו, עונה 1, פרק 13: תחרות סבתות",
        "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/83d53b6ef7864dfbb2f3ddcf6a3dda15/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_747dlz4q/format/applehttp/protocol/https/a.m3u8",
@@ -61,6 +51,16 @@
        "plot": "יעקב רוצה לראות כדורגל עם החברים של גילי, אבל גילי עושה הכול כדי להתחמק מכך. שמלש לומד מאורטל איך לאיים על חברות התקשורת בהתנתקות. אלמיטו וניצה מתחרות מי מחנכת את הנכדה טוב יותר",
        "page": "",
        "id": "--kaltura--1_747dlz4q===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "רגע לפני: נבסו – מאחורי הקלעים",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/38701332381b47248428b972b3d2dd81/version/8/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_1rn9mit6/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "רגע לפני שהיא חוזרת אל מסך הטלוויזיה, בואו להציץ לצילומי העונה החדשה של \"נבסו\"",
+       "page": "",
+       "id": "--kaltura--1_1rn9mit6===",
        "season": "עונה 1"
       },
       {

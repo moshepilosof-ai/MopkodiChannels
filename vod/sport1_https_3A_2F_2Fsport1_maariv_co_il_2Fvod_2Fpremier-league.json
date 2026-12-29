@@ -6,16 +6,36 @@
    "source": "sport1",
    "program_url": "https%3A%2F%2Fsport1.maariv.co.il%2Fvod%2Fpremier-league",
    "series_id": "https_3A_2F_2Fsport1_maariv_co_il_2Fvod_2Fpremier-league",
-   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298711",
+   "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1280,h_720/1298851",
    "plot": "",
-   "updated": "2026-12-29 13:09",
+   "updated": "2026-12-30 00:41",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
       {
+       "name": "תקציר: האל סיטי – לידס יונייטד 5:0",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1298851",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129827/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2034811/",
+       "season": ""
+      },
+      {
+       "name": "צפו: מרמוש כבש ורשם החמצת ענק, 1:1 בין טוטנהאם לברייטון",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298841",
+       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129828/hls/1280x720/index.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "/world-soccer/premier-league/video/2034799/",
+       "season": ""
+      },
+      {
        "name": "תקציר: ניוקאסל – מנצ'סטר סיטי 2:1",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_437,h_291/1298711",
+       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298711",
        "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129153/hls/1280x720/index.m3u8",
        "date": "",
        "plot": "",
@@ -81,26 +101,6 @@
        "plot": "",
        "page": "",
        "id": "/world-soccer/premier-league/video/2032365/",
-       "season": ""
-      },
-      {
-       "name": "צפו בתקציר: שער שנוי במחלוקת להאל, שחילצה 1:1 מול ליברפול",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298420",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129110/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2032258/",
-       "season": ""
-      },
-      {
-       "name": "צפו: טוטנהאם גברה 0:1 על בורנמות' ועברה אותה בטבלה",
-       "logo": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_260,h_160/1298403",
-       "url": "https://armageddon-media-proxy.walla.cloud/walla/destination/4129018/hls/1280x720/index.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "/world-soccer/premier-league/video/2032121/",
        "season": ""
       }
      ]

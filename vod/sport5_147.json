@@ -6,13 +6,63 @@
    "source": "sport5",
    "program_url": "147",
    "series_id": "147",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1827788.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1828195.jpg",
    "plot": "",
-   "updated": "2026-12-29 12:12",
+   "updated": "2026-12-29 23:45",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "בתום דרבי מותח ונהדר: 89:91 דרמטי להפועל ת''א מול מכבי ת''א",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1828195.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_291226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575137&poster=",
+       "season": ""
+      },
+      {
+       "name": "גורפינקל כבש בבכורה, בית''ר השיגה 0:2 יקר על בני סכנין",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1828102.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_291226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575135&poster",
+       "season": ""
+      },
+      {
+       "name": "שער בכורה אדיר ללוסקי, 2:5 מלהיב למכבי חיפה על הפועל פ''ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1828086.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HPAT_MHAIFA_291226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HPAT_MHAIFA_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575133&p",
+       "season": ""
+      },
+      {
+       "name": "בתוספת הזמן: הפועל י-ם השיגה 0:1 דרמטי על ק\"ש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1828047.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASH_291226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASH_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575131&poster=http",
+       "season": ""
+      },
+      {
+       "name": "שער ניצחון לכהן ב-1:2 של טבריה על מכבי פ\"ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1828018.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TVERIA_291226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TVERIA_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575129&poster=ht",
+       "season": ""
+      },
       {
        "name": "32 נק' של יוקיץ' לא הספיקו בהפסד 113:101 של דנבר למינסוטה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1827788.jpg",
@@ -161,56 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_OKCHOU_0446_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574873&pos",
-       "season": ""
-      },
-      {
-       "name": "ה-22 ברציפות: 71:92 להפועל ירושלים על קרית אתא",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1827326.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_JER_ATA_271226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_JER_ATA_271226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574872&poster=ht",
-       "season": ""
-      },
-      {
-       "name": "בן משה בלט: אילת ניצחה את העמק 69:74",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1827332.png",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/IRONIEILATvsHAPOELHAEMEK-GameHighlights_179840311068/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/IRONIEILATvsHAPOELHAEMEK-GameHighlights_179840311068/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.",
-       "season": ""
-      },
-      {
-       "name": "23 להנדריקס, ממפיס פירקה את הקליפרס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1826955.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MEMLAC_0445_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MEMLAC_0445_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574864&pos",
-       "season": ""
-      },
-      {
-       "name": "אייזאה ג'ו התפוצץ, דטרויט ניצחה את שיקגו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1826953.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_DETCHI_0443_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_DETCHI_0443_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574863&pos",
-       "season": ""
-      },
-      {
-       "name": "פלאג להט עם 41 נק', דאלאס ניצחה את פיניקס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1826951.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PHXDAL_0444_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PHXDAL_0444_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=574862&pos",
        "season": ""
       }
      ]
