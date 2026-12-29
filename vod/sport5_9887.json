@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "9887",
    "series_id": "9887",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1825715.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1827806.jpg",
    "plot": "",
-   "updated": "2026-12-29 02:51",
+   "updated": "2026-12-29 12:56",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "תצוגה של עוצמה: הפועל ת\"א ניצחה 2:4 את מכבי ת\"א והדיחה אותה מהגביע",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1827806.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_DERBY_281226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_DERBY_281226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=575107&poste",
+       "season": ""
+      },
+      {
+       "name": "מחפשת שקט: פרשת דסה, והייבוש של רטנר, מכבי חיפה נערכת להפועל פ\"ת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1827808.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_MHAIFA_281226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_MHAIFA_281226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=575108&post",
+       "season": ""
+      },
       {
        "name": "הפרויקט של רביבו: הפועל אזור חולמת להיות סינדרלה",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1825715.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_RONALDINIHO_161126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567955",
-       "season": ""
-      },
-      {
-       "name": "יום חג: הפועל ק\"ש חזרה להתאמן באצטדיון הביתי",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1806489.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_KASH_161126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_KASH_161126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567954&poster",
-       "season": ""
-      },
-      {
-       "name": "מאמן חדש כחול - לבן: ננו גינצבורג",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1803887.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_GINZBURG_121126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_GINZBURG_121126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567522&poste",
        "season": ""
       }
      ]
