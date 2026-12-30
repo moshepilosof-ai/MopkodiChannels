@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "10202",
    "series_id": "10202",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1827443.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1828326.jpg",
    "plot": "",
-   "updated": "2026-12-30 00:10",
+   "updated": "2026-12-30 12:28",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "חזר לככב: 34 נקודות לאבדיה בניצחון על ברוקלין",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1828326.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsBrooklynNets_179861150671/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsBrooklynNets_179861150671/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?",
+       "season": ""
+      },
+      {
+       "name": "דני נצץ ולילארד חזר ב-118:132 של פורטלנד על הנטס",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1828330.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_BKNPOR_0468_RAW/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_BKNPOR_0468_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=575215&p",
+       "season": ""
+      },
       {
        "name": "תקופה קשה: אבדיה קלע 13 נק' בהפסד לדטרויט",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1827443.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_MINPOR_0325_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=569767&p",
-       "season": ""
-      },
-      {
-       "name": "26 נק' לאבדיה בניצחון על גולדן סטייט בגביע",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1811416.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsGoldenStateWarriors1_179584330305/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsGoldenStateWarriors1_179584330305/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5",
-       "season": ""
-      },
-      {
-       "name": "ערב ענק לאבדיה: פורטלנד גברה על הספרס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1810677.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PORTLAND_SPURS/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PORTLAND_SPURS/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=10202%26Vi=569052&poster",
        "season": ""
       }
      ]
