@@ -8,7 +8,7 @@
    "series_id": "9776",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1828195.jpg",
    "plot": "",
-   "updated": "2026-12-30 12:32",
+   "updated": "2026-12-30 23:42",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -219,6 +219,26 @@
      "name": "יורוליג - 2026/27",
      "channels": [
       {
+       "name": "ממשיכה לנצח: אולימפיאקוס ניצחה 83:109 את וילרבאן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1828878.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASVEL_Olympiacos/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASVEL_Olympiacos/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
+       "name": "אנאדולו הביסה 75:101 את ברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1828880.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ANA_BARCA/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ANA_BARCA/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27"
+      },
+      {
        "name": "בתום דרבי מותח ונהדר: 89:91 דרמטי להפועל ת''א מול מכבי ת''א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1828195.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_291226/HLS/playlist.m3u8",
@@ -396,26 +416,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_151226/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "באיירן גברה 99:100 על ריאל מדריד בתום דרמה אדירה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1821748.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27"
-      },
-      {
-       "name": "פורנייה הוביל את אולימפיאקוס לניצחון על פריז 64:71",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821640.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27"
       }
      ]
@@ -2474,6 +2474,26 @@
      "name": "יורוליג - 2026/27 - 2026/27 - עונה סדירה",
      "channels": [
       {
+       "name": "ממשיכה לנצח: אולימפיאקוס ניצחה 83:109 את וילרבאן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1828878.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASVEL_Olympiacos/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASVEL_Olympiacos/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
+       "name": "אנאדולו הביסה 75:101 את ברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1828880.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ANA_BARCA/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ANA_BARCA/HLS/playlist.m3u8",
+       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
+      },
+      {
        "name": "בתום דרבי מותח ונהדר: 89:91 דרמטי להפועל ת''א מול מכבי ת''א",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1828195.jpg",
        "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_291226/HLS/playlist.m3u8",
@@ -2651,26 +2671,6 @@
        "plot": "",
        "page": "",
        "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_MTA_151226/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "באיירן גברה 99:100 על ריאל מדריד בתום דרמה אדירה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1821748.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_BAY_OLY/HLS/playlist.m3u8",
-       "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
-      },
-      {
-       "name": "פורנייה הוביל את אולימפיאקוס לניצחון על פריז 64:71",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1821640.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_PARIS_OLY/HLS/playlist.m3u8",
        "season": "יורוליג - 2026/27 - 2026/27 - עונה סדירה"
       }
      ]

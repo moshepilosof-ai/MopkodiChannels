@@ -8,7 +8,7 @@
    "series_id": "150",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4b539992338c49dca68e41ba864cb6a9/version/12/width/800/height/1200/quality/90",
    "plot": "סדרת דוקו ריאליטי בהנחיית השף אסף גרניט. בכל פרק מוזמן השף למסעדה אחרת החווה קשיים פיננסיים וניהוליים ולא מצליחה להתרומם. גרניט בוחן את כל ההיבטים המצריכים שינוי ושיפור ובהמשך מנחה ומלווה באופן מקצועי את בעלי המסעדה אל עבר החלמת העסק.",
-   "updated": "2026-12-30 11:49",
+   "updated": "2026-12-30 22:52",
    "sub_categories": [
     {
      "name": "עונה 1",
@@ -69,8 +69,18 @@
      "name": "עונה 2",
      "channels": [
       {
+       "name": "עונה 2, פרק 10: חבש",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/c4da1af5d8974ed59c8b5ce9eba3ea10/version/1/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_6i739wll/format/applehttp/protocol/https/a.m3u8",
+       "date": "2026-12-30",
+       "plot": "אתם עומדים לראות מסעדה שנראית רע, המטבח לא מפקד והניהול כושל אבל יש בה דבר אחד, בישול עם נשמה! לא ייאמן איך טעימה אחת קטנה של אסף הופכת למהפכה הכי גדולה של העונה. צפו בתכנית המלאה",
+       "page": "",
+       "id": "--kaltura--1_6i739wll===",
+       "season": "עונה 2"
+      },
+      {
        "name": "עונה 2, פרק 1: סערה בקפה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5f803f433f0642f5b85fab5745f2d0ea/version/9/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/5f803f433f0642f5b85fab5745f2d0ea/version/10/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_c4y2ye4k/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "בפרק פתיחת העונה, אסף גרניט מגיע לעשות מהפכה במטבח במסעדת קפוצ'ינו בחדרה",
@@ -80,7 +90,7 @@
       },
       {
        "name": "עונה 2, פרק 2: מסעדה כזו עוד לא ראיתם",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e2da59fe5a1046928cf5088ed0cbf091/version/11/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/e2da59fe5a1046928cf5088ed0cbf091/version/12/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_u9rrwbin/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "אסף גרניט מגיע לעשות מהפכה בקפה גידי ברמת גן ולא מאמין למראה עיניו",
@@ -90,7 +100,7 @@
       },
       {
        "name": "עונה 2, פרק 3: אל תסמוך על ההמבורגר",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d215b6d39d2f45359afb4dd5681a095b/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/d215b6d39d2f45359afb4dd5681a095b/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_hi18nvyl/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "האם אסף יציל את מסעדת ההמבורגרים המשפחתית מקריסה?",
@@ -100,7 +110,7 @@
       },
       {
        "name": "עונה 2, פרק 7: סיפור סיני עתיק",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/51136bad6beb4238b6af530b13e450aa/version/8/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/51136bad6beb4238b6af530b13e450aa/version/9/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_7l28nrlw/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "אסף גרניט מגיע למסעדת \"בטעם הסיני\" בקרית שמונה ונתקל במשבר משפחתי בין אב ובנו",
@@ -110,7 +120,7 @@
       },
       {
        "name": "עונה 2, פרק 5: מהפכה באולם",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/245391c6e0174fa59b9b165a117dad0c/version/8/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/245391c6e0174fa59b9b165a117dad0c/version/9/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_7ds5g9wh/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "אסף גרניט מגיע לעשות מהפכה באולם שמחות ומעמת את הבעלים עם לקוחות מאוכזבים",
@@ -120,7 +130,7 @@
       },
       {
        "name": "עונה 2, פרק 6: מלחמת הגיסים",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9f6d7665491c438589ac56268eb8e5f9/version/8/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9f6d7665491c438589ac56268eb8e5f9/version/9/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_hpss2x8n/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "איזה שינוי חולל אסף גרניט במסעדת בראשית? צפו בפרק המלא",
@@ -130,7 +140,7 @@
       },
       {
        "name": "עונה 2, פרק 8: המהפכה של ג'ינג'י",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9bea9162a4314db18fb08ee564659cb5/version/8/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9bea9162a4314db18fb08ee564659cb5/version/9/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_dskrksd8/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "אסף גרניט מגיע לאום אל-פחם למהפכה מיוחדת במינה. מה יקרה כשבעל המסעדה, ג'ינג'י, יגלה את המהפכה הכפולה שמחכה לו",
@@ -140,7 +150,7 @@
       },
       {
        "name": "עונה 2, פרק 4: עסק משפחתי",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/59e16cd4b3104f1dbb307f25ccb08d00/version/12/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/59e16cd4b3104f1dbb307f25ccb08d00/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_8cpmgjj0/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "האם אסף יצליח לגרום לחיים ובן לעבוד יחד בצורה נכונה?",
@@ -150,7 +160,7 @@
       },
       {
        "name": "עונה 2, פרק 9: מהפכת הקובה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6c80b9cae26e4d8989b5cb42cb6aefc5/version/13/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/6c80b9cae26e4d8989b5cb42cb6aefc5/version/17/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_k6druvpa/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-04-03",
        "plot": "בפרק הסיום, שף אסף גרניט מגיע לקובה של מומו כדי להבין שהבעיה הכי גדולה של המקום, זה הקובה. צפו בתכנית המלאה",
