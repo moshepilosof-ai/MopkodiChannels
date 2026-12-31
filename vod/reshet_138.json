@@ -8,7 +8,7 @@
    "series_id": "138",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fe0a2ab9ebba4a1089ed0345cda33022/version/13/width/800/height/1200/quality/90",
    "plot": "נמרוד הראל, אמן החושים המוביל במדינה, מביא אל המסך מסע דוקומנטרי על-חושי",
-   "updated": "2026-12-30 23:01",
+   "updated": "2026-12-31 11:50",
    "sub_categories": [
     {
      "name": "עונה 1",
@@ -75,7 +75,7 @@
       },
       {
        "name": "פסיכו ספיישל פתיחת עונה - מוכנים להתרגש?",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/44fb14a8947f444582e70e6ffba1e689/version/9/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/44fb14a8947f444582e70e6ffba1e689/version/10/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_6426ors0/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "נמרוד הראל משתמש במטבע כדי לתעל רגשות, לא תאמינו איך זה נגמר",
@@ -124,6 +124,16 @@
        "season": "עונה 1"
       },
       {
+       "name": "פסיכו ספיישל עיניים עצומות לרווחה",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/bda20a9c016c4f5c8a5a571850c3e9fd/version/9/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_h9ywswm2/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-03-30",
+       "plot": "נמרוד הראל משתיל מחשבות לאנשים וגורם להם לראות בעיניים עצומות",
+       "page": "",
+       "id": "--kaltura--1_h9ywswm2===",
+       "season": "עונה 1"
+      },
+      {
        "name": "פרק 11: חיבור בין בני אדם",
        "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/46694b9cc277449c91880f3289894892/version/13/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_q3g0psgg/format/applehttp/protocol/https/a.m3u8",
@@ -134,18 +144,8 @@
        "season": "עונה 1"
       },
       {
-       "name": "פסיכו ספיישל עיניים עצומות לרווחה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/bda20a9c016c4f5c8a5a571850c3e9fd/version/8/width/1280/height/720/quality/90",
-       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_h9ywswm2/format/applehttp/protocol/https/a.m3u8",
-       "date": "2023-03-30",
-       "plot": "נמרוד הראל משתיל מחשבות לאנשים וגורם להם לראות בעיניים עצומות",
-       "page": "",
-       "id": "--kaltura--1_h9ywswm2===",
-       "season": "עונה 1"
-      },
-      {
        "name": "פסיכו ספיישל הכי קרוב לטלפתיה",
-       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/234467b66ae54b05b33d6a88fc9a85d0/version/13/width/1280/height/720/quality/90",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/234467b66ae54b05b33d6a88fc9a85d0/version/14/width/1280/height/720/quality/90",
        "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/1_g1uj52dw/format/applehttp/protocol/https/a.m3u8",
        "date": "2023-03-30",
        "plot": "נמרוד הראל מצליח לגרום למחשבות להישמע גם אם לא יגידו אותן בקול רם",

@@ -6,13 +6,23 @@
    "source": "sport5",
    "program_url": "147",
    "series_id": "147",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1828806.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1829035.jpg",
    "plot": "",
-   "updated": "2026-12-30 23:14",
+   "updated": "2026-12-31 12:04",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "מחשפת שקט: פרשת דסה והייבוש של רטנר",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1829035.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_MHAIFA_281226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_MHAIFA_281226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575387&poste",
+       "season": ""
+      },
       {
        "name": "לבד בפסגה: מכבי ת\"א ניצחה 1:3 את הפועל ב\"ש, שלושער ליחזקאל",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1828806.jpg",
@@ -41,6 +51,26 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HHAIFA_301226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575286&poster",
+       "season": ""
+      },
+      {
+       "name": "ממשיכה לנצח: אולימפיאקוס ניצחה 83:109 את וילרבאן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1828878.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ASVEL_Olympiacos/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ASVEL_Olympiacos/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575283&poster=htt",
+       "season": ""
+      },
+      {
+       "name": "אנאדולו הביסה 75:101 את ברצלונה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1828880.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/ANA_BARCA/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ANA_BARCA/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575281&poster=https://ww",
        "season": ""
       },
       {
@@ -181,36 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_KASH_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575131&poster=http",
-       "season": ""
-      },
-      {
-       "name": "שער ניצחון לכהן ב-1:2 של טבריה על מכבי פ\"ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/8/Size272x202/1828018.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TVERIA_291226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_TVERIA_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575129&poster=ht",
-       "season": ""
-      },
-      {
-       "name": "השביעי ברציפות: פנר גברה על פנאתינאיקוס 72:76",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1828253.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FENER_291226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_FENER_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575128&poster=htt",
-       "season": ""
-      },
-      {
-       "name": "22 נק לטיילור: 93:105 לולנסיה על בסקוניה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1828259.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/Baskonia_Valencia/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/Baskonia_Valencia/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575116&poster=ht",
        "season": ""
       }
      ]

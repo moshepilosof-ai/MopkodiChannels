@@ -8,8 +8,133 @@
    "series_id": "54",
    "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/80c0dc11d3924c459be2ca5092c2cd6d/version/11/width/800/height/1200/quality/90",
    "plot": "קומדיית מצבים ישראלית המתארת את חייהן של ארבע חברות טובות: נועה (ליטל שוורץ), פזית (לירית בלבן), ורד (לירון וייסמן) ושני (מגי אזרזר) הרווקה היחידה מבין חבורת הבנות",
-   "updated": "2026-12-30 22:57",
+   "updated": "2026-12-31 11:49",
    "sub_categories": [
+    {
+     "name": "עונה 1",
+     "channels": [
+      {
+       "name": "חברות, עונה 1, פרק 12",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/aec3cbdc903345dc93276613c64414c5/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_mx82esxm/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_mx82esxm===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 6",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/45ecc13292754a1e80b7d89366c9ec1a/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_92xghj03/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_92xghj03===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 5",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4893d31872c746fd9dbae29e00c6a0e8/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_3m3lgtdy/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_3m3lgtdy===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 4",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/ee5940005e454beba5911912f984b4be/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_833u0mi8/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_833u0mi8===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 2",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/7dcb7ad648bf479f908a185c57c4cab0/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_r92i52y8/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_r92i52y8===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 10",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/f6fc9cadfbbb42329e77400345079b8c/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_pgmjbq53/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_pgmjbq53===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 8",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/0cb79e86d64e4fd8bd7eb909f38eb395/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_kwk49jge/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-04-03",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_kwk49jge===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1 ,פרק 11",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/9ed44ef739524cd7a1accd496892b04e/version/14/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_eo791cbo/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-03-30",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_eo791cbo===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 7",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/4cf932edca804fb7ada732bb81c756a8/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_thali73m/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-03-30",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_thali73m===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 3",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/749ccbf0e521427eb4bfbdf20ec9603d/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_17srdfb4/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-03-30",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_17srdfb4===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 9",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/133ae85aa63f4208a1709436cc7dc961/version/14/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_jgkpwi7k/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-03-30",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_jgkpwi7k===",
+       "season": "עונה 1"
+      },
+      {
+       "name": "חברות, עונה 1, פרק 1",
+       "logo": "https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/92c5459925fb4f3e97557bf033909811/version/13/width/1280/height/720/quality/90",
+       "url": "https://cdnapisec.kaltura.com/p/2748741/sp/274874100/playManifest/entryId/0_jbzwffys/format/applehttp/protocol/https/a.m3u8",
+       "date": "2023-03-30",
+       "plot": "קומדיית מצבים על ארבע חברות: נועה, פזית, ורד ושני. הסדרה מראה בצורה קומית את חייהן וחיי הסובבים אותן",
+       "page": "",
+       "id": "--kaltura--0_jbzwffys===",
+       "season": "עונה 1"
+      }
+     ]
+    },
     {
      "name": "עונה 2",
      "channels": [
