@@ -6,13 +6,33 @@
    "source": "sport5",
    "program_url": "9887",
    "series_id": "9887",
-   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1827806.jpg",
+   "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1829367.jpg",
    "plot": "",
-   "updated": "2027-01-01 00:00",
+   "updated": "2027-01-01 13:05",
    "sub_categories": [
     {
      "name": "פרקים",
      "channels": [
+      {
+       "name": "השנה הגדולה שעברה על פריס סן ז'רמן",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1829367.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/item_psg/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/item_psg/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=575505&poster=https://ww",
+       "season": ""
+      },
+      {
+       "name": "סופרסטאר אמיתי: דני אבדיה בראיון למשדר סיכום השנה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1829350.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/AVDIJA_TIMLUL_311226/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/AVDIJA_TIMLUL_311226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=575496&poste",
+       "season": ""
+      },
       {
        "name": "תצוגה של עוצמה: הפועל ת\"א ניצחה 2:4 את מכבי ת\"א והדיחה אותה מהגביע",
        "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1827806.jpg",
@@ -191,26 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/ITEM_ARGENTINA_181126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=568237&post",
-       "season": ""
-      },
-      {
-       "name": "",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1806491.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_NIVHERET_161126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_NIVHERET_161126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567956&po",
-       "season": ""
-      },
-      {
-       "name": "אגדה שחזרה לדשא: בגיל 46, רונאלדיניו חזר לשחק באיטליה",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/7/Size272x202/1806487.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_RONALDINIHO_161126/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_ITEM_RONALDINIHO_161126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=9887%26Vi=567955",
        "season": ""
       }
      ]
