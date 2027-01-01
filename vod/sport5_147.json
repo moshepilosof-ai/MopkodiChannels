@@ -8,7 +8,7 @@
    "series_id": "147",
    "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1829350.jpg",
    "plot": "",
-   "updated": "2027-01-01 12:24",
+   "updated": "2027-01-01 23:42",
    "sub_categories": [
     {
      "name": "פרקים",
@@ -21,6 +21,66 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/AVDIJA_TIMLUL_311226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575496&poster",
+       "season": ""
+      },
+      {
+       "name": "\"יש מצב בשישי\" 1.1.27",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1829550.jpg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750430/HLS/playlist.m3u8",
+       "date": "2027-01-01",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/HSP750430/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575474&poster=https://ww",
+       "season": ""
+      },
+      {
+       "name": "טירוף בשכונה: 2:3 לבני יהודה על עכו, שער ניצחון לנחמני",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/9/Size272x202/1829539.jpeg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YEHUDA_ACKO_010126/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_YEHUDA_ACKO_010126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575473&post",
+       "season": ""
+      },
+      {
+       "name": "חזרה לנצח: מודיעין גברה 0:2 על קרית גת",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1829542.jpeg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GAT_MODIIN_010126/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_GAT_MODIIN_010126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575471&poste",
+       "season": ""
+      },
+      {
+       "name": "אחי נצרת סחטה נקודה דרמטית ב-1:1 מול יפו",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/3/Size272x202/1829543.jpeg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NAZRAT_YAFFO_010126/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_NAZRAT_YAFFO_010126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575470&pos",
+       "season": ""
+      },
+      {
+       "name": "הפועל עפולה עם ניצחון 0:1 חשוב על הפועל רעננה",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1829540.jpeg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RANANA_AFULA_010126/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_RANANA_AFULA_010126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575468&pos",
+       "season": ""
+      },
+      {
+       "name": "כפר סבא והרצליה נפרדו ב-1:1, יובל אשכנזי כבש",
+       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/1/Size272x202/1829541.jpeg",
+       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZELYIA_KFASS_010126/HLS/playlist.m3u8",
+       "date": "",
+       "plot": "",
+       "page": "",
+       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/TAK_HERZELYIA_KFASS_010126/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575467&",
        "season": ""
       },
       {
@@ -151,66 +211,6 @@
        "plot": "",
        "page": "",
        "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/DeniAvdijaTopPlaysvsBrooklynNets_179861150671/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?",
-       "season": ""
-      },
-      {
-       "name": "דני נצץ ולילארד חזר ב-118:132 של פורטלנד על הנטס",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1828330.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_BKNPOR_0468_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_BKNPOR_0468_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575215&pos",
-       "season": ""
-      },
-      {
-       "name": "בתום דרבי מותח ונהדר: 89:91 דרמטי להפועל ת''א מול מכבי ת''א",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/5/Size272x202/1828195.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_291226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_DERBI_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575137&poster=",
-       "season": ""
-      },
-      {
-       "name": "גורפינקל כבש בבכורה, בית''ר השיגה 0:2 יקר על בני סכנין",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/2/Size272x202/1828102.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_291226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_BEITAR_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575135&poster",
-       "season": ""
-      },
-      {
-       "name": "שער בכורה אדיר ללוסקי, 2:5 מלהיב למכבי חיפה על הפועל פ''ת",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1828086.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HPAT_MHAIFA_291226/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/NM_TAK_HPAT_MHAIFA_291226/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575133&p",
-       "season": ""
-      },
-      {
-       "name": "40 נק' ו-10 אס' לדונצ'יץ' בניצחון הלייקרס מול יוסטון",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/6/Size272x202/1828376.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_HOULAL_0470_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_HOULAL_0470_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575214&pos",
-       "season": ""
-      },
-      {
-       "name": "טריפל דאבל ללברון, הסיקסרס הביסו את סקרמנטו",
-       "logo": "https://www.sport5.co.il/Sip_Storage/FILES/0/Size272x202/1828350.jpg",
-       "url": "https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PHISAC_0469_RAW/HLS/playlist.m3u8",
-       "date": "",
-       "plot": "",
-       "page": "",
-       "id": "https://watch.sport5.co.il?src=https://sport5api.akamaized.net/Redirector/sport5/manifest/recap27_PHISAC_0469_RAW/HLS/playlist.m3u8&live=False&referrer=https://vod.sport5.co.il/?Vc=147%26Vi=575213&pos",
        "season": ""
       }
      ]
